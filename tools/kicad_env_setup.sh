@@ -67,5 +67,14 @@ exec "$FR_JAVA" -jar "$FR_DIR/freerouting.jar" \\
 WRAP
 chmod +x /usr/local/bin/freerouting
 
+# ---- Python readers for review inputs ---------------------------------------
+# Trey's BOMs are legacy Excel 97 .xls files; pandas can't read them without
+# xlrd. The apt package lands in /usr/lib/python3/dist-packages, which is on
+# the path of both the system python3 and the image's /usr/local python3.
+if [ ! -d /usr/lib/python3/dist-packages/xlrd ]; then
+  apt-get update -qq
+  apt-get install -y --no-install-recommends python3-xlrd
+fi
+
 echo "kicad-cli $(kicad-cli version) ready; lib tables in $CFG"
 echo "freerouting $FR_VERSION ready at /usr/local/bin/freerouting (java: $FR_JAVA)"

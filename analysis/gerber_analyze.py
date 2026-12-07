@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
-"""Quick Gerber/drill analysis for the WavetableController board."""
-import re, math, sys, json
+"""Quick Gerber/drill analysis for the WavetableController board.
+
+Usage: gerber_analyze.py [GERBER_DIR]
+GERBER_DIR defaults to the rev-1 fab set, ../Manifold_Gerb_LedFix; pass
+rev5/ManifoldGerbs_V5 for Rev5."""
+import os, re, math, sys, json
 from collections import defaultdict
 
-GDIR = "/Users/kyleriche/Desktop/PCB Analysis/Manifold_Gerb_LedFix"
+GDIR = sys.argv[1] if len(sys.argv) > 1 else os.path.join(
+    os.path.dirname(os.path.abspath(__file__)), "..", "Manifold_Gerb_LedFix")
 PFX = GDIR + "/WavetableController-"
 
 def parse_gerber(path):

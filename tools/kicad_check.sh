@@ -1,13 +1,19 @@
 #!/usr/bin/env bash
 # Smoke-test KiCad 9 against this project: ERC, DRC, netlist, Gerbers, SVG,
 # schematic PDF, and the pcbnew Python API. Output goes to $OUT (default:
-# ./kicad_out, git-ignored). Exit non-zero if any step fails to run.
+# ./kicad_out, or ./kicad_out/<dir> for a design dir; git-ignored). Exit
+# non-zero if any step fails to run.
+# Usage: tools/kicad_check.sh [DESIGN_DIR]   (default: repo root = rev-1;
+#        tools/kicad_check.sh rev5 for Rev5)
 # Note: ERC/DRC *finding* violations is expected for this board (see
 # analysis/FINAL_REPORT.md); this script only checks the tooling runs.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-OUT="${OUT:-kicad_out}"
+DESIGN_DIR="${1:-.}"
+if [ "$DESIGN_DIR" = "." ]; then OUT="${OUT:-kicad_out}"; else OUT="${OUT:-kicad_out/$(basename "$DESIGN_DIR")}"; fi
+OUT="$(realpath -m "$OUT")"
 mkdir -p "$OUT/gerbers"
+cd "$DESIGN_DIR"
 SCH=WavetableController.kicad_sch
 PCB=WavetableController.kicad_pcb
 
