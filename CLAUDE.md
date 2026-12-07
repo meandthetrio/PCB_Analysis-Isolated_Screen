@@ -5,6 +5,11 @@ Design review + rev-2 planning for Trey's WavetableController board (KiCad 9,
 `analysis/FINAL_REPORT.md`. Do not re-derive findings that are already in
 `analysis/FINDINGS.md`.
 
+**Rev5 review in progress (from 2026-12-07):** inputs in `rev5/`, work in
+`analysis/rev5/` (`HIGH_LEVEL_PLAN.md` for status, `FINDINGS.md` for R5-xxx
+and the rev-1 carry-forward table). `analysis/SOURCE_OF_TRUTH.md` §8 governs
+Rev5.
+
 ## Tooling (already installed in Claude Code on the web sessions)
 
 The SessionStart hook runs `tools/kicad_env_setup.sh`, which provides:
@@ -17,6 +22,9 @@ Useful commands:
 
 ```
 tools/kicad_check.sh                         # ERC, DRC, netlist, Gerber, SVG, PDF -> kicad_out/
+tools/kicad_check.sh rev5                    # same for Rev5 -> kicad_out/rev5/
+python3 analysis/gerber_analyze.py rev5/ManifoldGerbs_V5   # Gerber parser (default: rev-1 LedFix)
+python3 analysis/rev5/gerber_geom_diff.py DIR_A DIR_B      # geometric Gerber/drill diff
 kicad-cli sch erc --format json -o erc.json WavetableController.kicad_sch
 kicad-cli pcb drc --format json -o drc.json WavetableController.kicad_pcb
 tools/autoroute.py IN.kicad_pcb OUT.kicad_pcb --passes 20
@@ -29,13 +37,18 @@ these are harmless. Everything else ERC/DRC reports is a real finding.
 
 ## Rules
 
-- The checked-in `.kicad_pcb` is a stale copy with no GND pour. Never
+- The top-level (rev-1) `.kicad_pcb` is a stale copy with no GND pour. Never
   regenerate Gerbers from it and never treat routing on it as a design
-  candidate. `Manifold_Gerb_LedFix/` is fab truth for copper.
+  candidate. `Manifold_Gerb_LedFix/` is fab truth for rev-1 copper.
+- `rev5/` holds Trey's files exactly as received (sha256 in `rev5/README.md`);
+  never edit them. The Rev5 pcb is geometrically identical to
+  `rev5/ManifoldGerbs_V5/`, so for Rev5 the pcb is fab truth too.
+- Commit baseline reports, the scripts behind findings, and every cited
+  datasheet (SOURCE_OF_TRUTH lesson 3); the scratchpad is not durable.
 - Write scratch output to `kicad_out/` (git-ignored) or the session
   scratchpad, never next to the design files.
 - Don't modify the design files unless asked. Rev-2 work should go on a
   branch with a clear commit message per change.
-- The board has a duplicate refdes R21 (a known finding). Tools that require
-  unique refs (Specctra export) need the temporary rename in
-  `tools/autoroute.py`.
+- The rev-1 board has a duplicate refdes R21 (a known finding). Tools that
+  require unique refs (Specctra export) need the temporary rename in
+  `tools/autoroute.py`. Rev5 has no duplicate refs.

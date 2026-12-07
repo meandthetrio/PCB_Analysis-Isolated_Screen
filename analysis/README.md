@@ -10,10 +10,17 @@ Start here: **`FINAL_REPORT.md`** — the tiered red-flag summary, including the
 - `PASS1_FAB_CONSTRAINTS.md` … `PASS6_MECHANICAL.md` — per-pass detail (fab limits, power, connectivity, BOM, signals, mechanical)
 - `REV2_OLED_PLAN.md` — OLED/I2C rev-2 planning
 
+## Rev5 review (`rev5/`, from 2026-12-07)
+- `rev5/HIGH_LEVEL_PLAN.md` — Rev5 pass plan and status
+- `rev5/FINDINGS.md` — Rev5 ledger (R5-xxx), carry-forward table for F-001…F-035, open questions
+- `rev5/PASS0_BASELINE.md` — environment, pcb ↔ Gerber equivalence, parser validation, ERC/DRC baselines, change maps
+- `rev5/baseline/` — raw ERC/DRC JSON and `baseline_summary.txt`
+- `rev5/summarize_baseline.py`, `rev5/gerber_geom_diff.py` — the scripts behind those results
+
 ## Data files (derived, machine-generated)
 Extracted from the fabbed Gerbers, with net names assigned by geometrically cross-referencing copper connectivity against the schematic netlist (anchored at Daisy Seed pins). Net attribution is inferred, not authoritative — `island_*` entries are copper the matcher could not identify.
 - `routing_tracks.csv` — every track segment: layer, endpoints, width, length, net
 - `routing_pads.csv` — pads: layer, position, shape, size, net
 - `routing_vias.csv` — vias: position, drill, pad, net
 - `wavetable_board.svg` — rendered board view from the Gerbers
-- `gerber_analyze.py` — the parser/matcher script that produced the above
+- `gerber_analyze.py` — the parser/matcher script that produced the above (`python3 gerber_analyze.py [GERBER_DIR]`, default the rev-1 LedFix set)

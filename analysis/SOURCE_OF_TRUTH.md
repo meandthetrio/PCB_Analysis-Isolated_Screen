@@ -2,6 +2,7 @@
 **Project:** WavetableController (Electrosmith Daisy Seed wavetable synth controller, 2-layer 165×102mm, KiCad 9)
 **Established:** 2026-08-12
 **Status:** Governing document. Every analysis pass must follow these rules. Re-read before starting each pass.
+**Rev5 review (started 2026-12-07):** §1–§7 describe the rev-1 review and its files; **§8 overrides them for Rev5** (inputs in `rev5/`, outputs in `analysis/rev5/`).
 
 ---
 
@@ -49,6 +50,7 @@ And carries a status: `plausible` → `confirmed` / `refuted`. Nothing is report
 
 1. **The 0.1mm trace error:** first flagged as *below* JLCPCB minimum from memory; fetching the actual capabilities page showed it's exactly *at* the 0.10mm minimum — a zero-margin finding, not a violation. → Rule 1 exists because of this.
 2. **The "all DRC minimums are zero" overstatement:** a closer read showed only `min_track_width` and one clearance are zeroed; via/hole minimums are set. → Partial reads produce overstatements; run complete extractions.
+3. **Evidence kept in a scratchpad is evidence lost:** the rev-1 baselines (`drc_copy/`), helper scripts (`pcb_parse.py`, `pcb_audit.py`) and the archived Daisy v1.0.5 datasheet lived in a session scratchpad and never reached the repo, so those citations can't be re-read. → Commit baseline reports, the scripts that produced a finding, and every datasheet a finding cites (Rev5: `analysis/rev5/baseline/`, `analysis/rev5/*.py`, `rev5/datasheets/`).
 
 ## 6. Process
 
@@ -61,3 +63,43 @@ And carries a status: `plausible` → `confirmed` / `refuted`. Nothing is report
 - Board is on its 2nd JLCPCB proto round; **boards physically work**.
 - USB-C is data-only by design (9V barrel via Schottky bridge) — a deliberate choice after OLED/SSD1309 I2C noise debugging. Don't flag as an oversight.
 - Known prior findings to re-verify against the now-available `.kicad_pcb`: LED 9V-drive bug (LED1/LED2 resistors to +9V_FILT vs 3.3V GPIOs), LEDs missing from BOM, phantom BOM designators S1/S2, 0.1mm traces on +3V3_D (~254mm run), SD, I2C, USB, MIDI, pot/encoder, LED nets.
+
+## 8. Rev5 review (from 2026-12-07)
+
+This section overrides §1, §3 and §7 for Rev5. §2, §4, §5 and §6 apply unchanged.
+
+### 8.1 Ground truth hierarchy (Rev5)
+
+| Rank | Source | Role |
+|------|--------|------|
+| 1 | `rev5/WavetableController.kicad_pcb` = `rev5/ManifoldGerbs_V5/` | Layout **and** fab truth. Verified geometrically identical on 2026-12-07 (R5-001), so there is one truth for copper, not two |
+| 1 | `rev5/WavetableController.kicad_sch` | Connectivity intent |
+| 2 | `rev5/Manifold_BOM_Rev5.xls` + `rev5/WavetableController-bottom-posV5.csv` | Procurement and placement: the independent third source |
+| — | `rev5/prior_V4.1/` | Provenance only: the previous fab outputs. Not a truth source for Rev5 findings |
+| — | Top-level rev-1 files, `Manifold_Gerb_LedFix/`, `analysis/*.md` | The rev-1 record. Read-only for the Rev5 review; cite as "rev-1" |
+
+**Dual-truth rule retired for Rev5.** It existed because the rev-1 pcb lacked the GND pour the Gerbers had (F-006). If a later Rev5 pcb or Gerber set arrives, re-run the equivalence check (`analysis/rev5/gerber_geom_diff.py` against a `--board-plot-params` re-plot) before trusting it as rank 1.
+
+**Fab-confirmed requires a built board.** Which version (if any) is on physical boards is open (Q-R5-1). Until it's answered, no Rev5 finding may be labelled "fab-confirmed" or "proven working"; rev-1's "boards physically work" (§7) does not transfer to Rev5.
+
+### 8.2 Threshold sources (Rev5)
+
+| Claim class | Source | Status |
+|---|---|---|
+| Fab rules | JLCPCB capabilities page | Fetched 2026-12-07 (values in `analysis/rev5/PASS0_BASELINE.md` §8). Re-fetch for any pass run more than a few days later |
+| Daisy pins, VIN, GPIO tolerance | Daisy Seed3 datasheet v2.1, `rev5/datasheets/` (supplied by the user) | Archived. Replaces the unarchived v1.0.5 for Rev5 claims (R5-010). The schematic symbol says Seed Rev4; which module is fitted is Q-R5-2 |
+| New Rev5 parts | TPS62172, NHD-2.7-12864WDW3, MMBT3904, Murata DFE201610P-2R2M | Fetch in the pass that first cites them; archive the PDF in `rev5/datasheets/` |
+| Carried parts | TPA6110A2 (SLOS314B), MAX9814, CLS6B-FKW, H11L1, USBLC6-2P6 | As above |
+| Current capacity, interfaces | IPC-2221 formula; USB 2.0 FS; MIDI 3.3 V practice | Unchanged from §3 |
+
+### 8.3 Where Rev5 work goes
+
+- Plan: `analysis/rev5/HIGH_LEVEL_PLAN.md`. Ledger: `analysis/rev5/FINDINGS.md`, IDs `R5-001`…; pass reports `analysis/rev5/PASSn_*.md`.
+- Rev-1 findings are never edited for Rev5. Their Rev5 status lives in the carry-forward table in `analysis/rev5/FINDINGS.md`. A carry-forward is "not present" only after its assigned pass re-checks it with an independent method.
+- Baselines and the scripts behind findings are committed (lesson 3): `analysis/rev5/baseline/`, `analysis/rev5/*.py`. DRC runs with adjusted rules still use a scratch copy (rule 4). Rev5 baseline method: only `min_track_width` and `min_clearance` set to the fetched JLCPCB 0.10 mm.
+
+### 8.4 Known Rev5 context (2026-12-07)
+
+- Received from Trey via the user on 2026-12-07 (provenance in `rev5/README.md`). Trey plots with KiCad 9.0.4; the container has 9.0.9; file formats are the same.
+- Rev5 reworks the display (SPI Newhaven NHD-2.7-12864WDW3 on its own TPS62172 buck rail, replacing the I2C module), LED drive (Q1–Q6), audio output jack (J7 removed; headphone out on J5) and power-entry nets. Treat rev-1 power and signal conclusions as hypotheses for these areas (R5-011).
+- §7's design intent still applies unless Rev5 contradicts it: USB-C is data-only by design (9V barrel power); don't flag as an oversight.
