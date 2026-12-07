@@ -1,0 +1,10 @@
+line,designators,rating,worst_net,net_bound_V,rating_over_bound,bound_reason
+7,C1 C4 C5 C8 C11 C14 C16 C27,25V,Net-(D2-K),12.0,2.08,"J1 barrel jack: the adapter in use is 9 V (Q-R5-7); 12 V is the jack's own catalogue/datasheet maximum (C114916: 3 A, 12 V DC), so no supply above it is expected"
+32,C25 C28,25V,/+9V_FLAG,12.0,2.08,"J1 barrel jack: the adapter in use is 9 V (Q-R5-7); 12 V is the jack's own catalogue/datasheet maximum (C114916: 3 A, 12 V DC), so no supply above it is expected"
+19,C9 C13,10V,Net-(U4-CG),3.6,2.78,"signals inside the 3.3 V domain (U3 and U4 run from /+3V3_A, encoders and MIDI from 3.3 V)"
+23,C12,10V,AUDIO_MIC_IN_R,3.6,2.78,"signals inside the 3.3 V domain (U3 and U4 run from /+3V3_A, encoders and MIDI from 3.3 V)"
+13,C15 C17 C18 C29,35V,Net-(C15-Pad1),12.0,2.92,"J1 barrel jack: the adapter in use is 9 V (Q-R5-7); 12 V is the jack's own catalogue/datasheet maximum (C114916: 3 A, 12 V DC), so no supply above it is expected"
+38,C6 C7,16V,HEADPHONE_OUT_L,3.6,4.44,"signals inside the 3.3 V domain (U3 and U4 run from /+3V3_A, encoders and MIDI from 3.3 V)"
+12,C2 C3 C10,25V,AUDIO_OUT_L,3.6,6.94,"signals inside the 3.3 V domain (U3 and U4 run from /+3V3_A, encoders and MIDI from 3.3 V)"
+33,C26,25V,/+3V3_OLED,3.6,6.94,"3.3 V rails (U6 output, Seed3 3V3_A/3V3_D) with 10 % margin"
+37,C19 C20 C21 C22,50V,/ENCL_A,3.6,13.89,"signals inside the 3.3 V domain (U3 and U4 run from /+3V3_A, encoders and MIDI from 3.3 V)"

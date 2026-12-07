@@ -1,0 +1,53 @@
+{
+ "bom_lines": 38,
+ "catalogue_entries": 38,
+ "value_check": {
+  "generic symbol, catalogue part fits": 4,
+  "same": 26,
+  "same part": 6,
+  "DIFFERENT PART NAMED": 1,
+  "no value in schematic": 1
+ },
+ "package_check": {
+  "fits": 34,
+  "DOES NOT FIT": 1,
+  "land pattern table": 3
+ },
+ "problems": [
+  [
+   5,
+   "package: 6 signal pads, pitch 2.29 (want 6, 2.54)"
+  ],
+  [
+   15,
+   "DIFFERENT PART NAMED"
+  ]
+ ],
+ "cap_voltage_min_ratio": 2.08,
+ "land_pattern_disagreements": [
+  [
+   "U1",
+   "pin pitch"
+  ],
+  [
+   "U1",
+   "row centre distance"
+  ],
+  [
+   "U1",
+   "pad size (across x along the row)"
+  ],
+  [
+   "U1",
+   "copper gap between neighbouring pads"
+  ],
+  [
+   "U1",
+   "body outline (F.Fab) vs body"
+  ],
+  [
+   "L1",
+   "gap / outer length / pad height"
+  ]
+ ]
+}

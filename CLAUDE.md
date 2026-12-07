@@ -28,6 +28,7 @@ python3 analysis/rev5/gerber_geom_diff.py DIR_A DIR_B      # geometric Gerber/dr
 analysis/rev5/pass1/run_pass1.sh                           # Rev5 Pass 1: JLCPCB DRC + pcbnew + Gerber cross-check
 analysis/rev5/pass2/run_pass2.sh                           # Rev5 Pass 2: power copper, decoupling, thermals, LED drive (pcbnew vs Gerber)
 analysis/rev5/pass3/run_pass3.sh                           # Rev5 Pass 3: sch vs pcb pin nets, copper opens/shorts (pcbnew + DRC vs merged Gerber copper)
+analysis/rev5/pass4/run_pass4.sh                           # Rev5 Pass 4: BOM <-> sch <-> pcb <-> position file; catalogue + maker drawings + Gerber placement
 kicad-cli sch erc --format json -o erc.json WavetableController.kicad_sch
 kicad-cli pcb drc --format json -o drc.json WavetableController.kicad_pcb
 tools/autoroute.py IN.kicad_pcb OUT.kicad_pcb --passes 20

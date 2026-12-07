@@ -1,0 +1,49 @@
+# Pass 4 method A: BOM <-> schematic <-> pcb <-> position file
+BOM: 38 lines, 93 designators (93 unique), 16 comments re-decoded; designators on two lines: none; LCSC numbers on two lines: none
+schematic: 111 symbols, duplicate refs none, flags none
+pcb: 112 footprints, duplicate refs none; {'bottom SMD': 93, 'bottom THT': 6, 'bottom THT no-pos': 4, 'top SMD': 2, 'top THT': 6, 'top other no-pos no-bom': 1}
+position file: 99 rows {'bottom': 99}; vs fresh KiCad export (99 rows): 0 differences
+pcb bottom footprints that should have a position row but don't: none
+BOM refs not in schematic none, not on pcb none, not in position file none
+schematic vs pcb value/footprint differences: none
+
+## Categories
+- SMD NOT IN BOM, no position row (2): LED1 LED2
+- assembled: SMD in BOM and position file (93): C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22 C25 C26 C27 C28 C29 D1 D2 D3 D4 D5 FB2 FB3 FB4 FB5 FB6 J1 L1 P1 P2 Q1 Q2 Q3 Q4 Q5 Q6 R1 R2 R3 R4 R5 R6 R7 R8 R9 R10 R11 R12 R13 R14 R15 R16 R17 R18 R19 R20 R21 R22 R23 R24 R25 R26 R27 R28 R29 R30 R31 R32 R33 R34 R35 R36 R37 R38 R39 R40 R41 U1 U2 U3 U4 U6
+- pcb only, excluded from BOM and position (mechanical) (1): REF**
+- through-hole, hand-solder (10): ENCL1 ENCR1 J3 J4 J5 J6 J8 MK1 TAC_SWITCH_1 TAC_SWITCH_2
+- through-hole, hand-solder (has a position row) (6): A1 C23 C24 SW1 TAC_SHIFT_L1 TAC_SHIFT_R1
+
+## BOM lines: values {'part name (method B)': 11, 'same': 26, 'no value in schematic': 1}; packages {'same': 28, 'equivalent': 7, 'no package in BOM': 3}
+- line 1 C385198 D1: value part name (method B) (schematic value D_Schottky); package same (SOD-323 vs D_SOD-323: same package)
+- line 2 C169541 D2 D3 D4 D5: value part name (method B) (schematic value D_Schottky); package equivalent (SOD-123FL vs D_SOD-123F: KiCad's SOD-123F is the flat-lead SOD-123 (SOD-123FL))
+- line 5 C20082 U1: value part name (method B) (schematic value H11L1); package equivalent (SOP-6-2.54mm vs SOP-6_3.8x4.1mm_P2.54mm(RetroactiveCustom): 6 pins at 2.54 mm in both; body size is not in the BOM text (method B))
+- line 8 C114218 P1: value part name (method B) (schematic value Micro_SD_Card_Det2); package no package in BOM (SMD vs microSD_HC_Hirose_DM3AT-SF-PEJM5: the BOM says only 'SMD'; method B compares the catalogue part with the footprint)
+- line 10 C130212 U3: value part name (method B) (schematic value TPA6110A2DGN); package equivalent (MSOP-8-EP vs HVSSOP-8-1EP_3x3mm_P0.65mm_EP1.57x1.89mm: TI's DGN package: MSOP-8 PowerPAD = HVSSOP-8 with exposed pad)
+- line 13 C3339 C15 C17 C18 C29: value same (BOM 100µF; schematic 100µF); package equivalent (SMD,D6.3xL7.7mm vs CP_Elec_6.3x7.7: same can, 6.3 mm x 7.7 mm)
+- line 14 C53059594 U2: value part name (method B) (schematic value USBLC6-2P6); package same (SOT-666 vs SOT-666: same package)
+- line 15 C393939 P2: value part name (method B) (schematic value USB_C31-S-RA-CS2-SMT-BK-T/R); package no package in BOM (SMD vs USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal: the BOM says only 'SMD'; method B compares the catalogue part with the footprint)
+- line 17 C41714 U4: value part name (method B) (schematic value MAX9814); package equivalent (TDFN-14-EP(3x3) vs DFN-14-1EP_3x3mm_P0.4mm_EP1.78x2.35mm: 14 pins, exposed pad, 3 mm x 3 mm)
+- line 18 C14709 FB2 FB3 FB4 FB5 FB6: value no value in schematic (schematic value 'FerriteBead'; BOM impedance 120Ω@100MHz); package same (0603 vs D_0603_1608Metric: chip size 0603 (metric 1608))
+- line 24 C114916 J1: value part name (method B) (schematic value Barrel_Jack); package no package in BOM (SMD vs Retroactive_SMDBarrelJack_CLIFF: the BOM says only 'SMD'; method B compares the catalogue part with the footprint)
+- line 30 C59873 U6: value part name (method B) (schematic value TPS62172DSG); package equivalent (WSON-8-EP(2x2) vs WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_ThermalVias: 8 pins, exposed pad, 2 mm x 2 mm)
+- line 35 C20526 Q1 Q2 Q3 Q4 Q5 Q6: value part name (method B) (schematic value MMBT3904); package same (SOT-23 vs SOT-23: same package)
+- line 38 C881921 C6 C7: value same (BOM 220µF; schematic 220µF); package equivalent (SMD,6.3x7.7mm vs CP_Elec_6.3x7.7: same can, 6.3 mm x 7.7 mm)
+
+## Through-hole parts (hand-solder)
+- A1 Electrosmith_Daisy_Seed_Rev4 (bottom, Electrosmith_Daisy_Seed_Cuz) pos row
+- C23 100NF (bottom, C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal) pos row
+- C24 100UF (bottom, CP_Radial_D6.3mm_P2.50mm) pos row
+- ENCL1 RotaryEncoder_Switch (top, RotaryEncoder_Alps_Vertical_H20mm) 
+- ENCR1 RotaryEncoder_Switch (top, RotaryEncoder_Alps_Vertical_H20mm) 
+- J3 MIDI OUTPUT (bottom, Jack_3.5mm_CUI_RetroactiveCustom) 
+- J4 AUDIO INPUT (bottom, Jack_3.5mm_CUI_RetroactiveCustom) 
+- J5 AUDIO OUTPUT (bottom, Jack_3.5mm_CUI_RetroactiveCustom) 
+- J6 MIDI INPUT (bottom, Jack_3.5mm_CUI_RetroactiveCustom) 
+- J8 NHD-2.7-12864WDW3 (top, Newhaven2.7_OLED) 
+- MK1 Microphone_Condenser (top, POM-2244P-C3310-2-R) 
+- SW1 Power ON/OFF (bottom, DigiKey_1101A4VQEA_SPDT_Vertical_SlideSwitch) pos row
+- TAC_SHIFT_L1 SW_Push (bottom, Retroactive_90DegSW_Tactile) pos row
+- TAC_SHIFT_R1 SW_Push (bottom, Retroactive_90DegSW_Tactile) pos row
+- TAC_SWITCH_1 SW_MEC_5E (top, Retroactive_THT_TACTSW_6mm_H9.5mm) 
+- TAC_SWITCH_2 SW_MEC_5E (top, Retroactive_THT_TACTSW_6mm_H9.5mm) 

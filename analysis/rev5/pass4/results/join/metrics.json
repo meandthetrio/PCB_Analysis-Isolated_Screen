@@ -1,0 +1,312 @@
+{
+ "bom_lines": 38,
+ "bom_designators": 93,
+ "bom_unique_designators": 93,
+ "bom_designators_on_two_lines": [],
+ "bom_lcsc_on_two_lines": [],
+ "bom_comments_re_decoded_from_mac_roman": 16,
+ "bom_columns": [
+  "Comment",
+  "Designator",
+  "Footprint",
+  "JLCPCB Part #",
+  ""
+ ],
+ "sch_symbols": 111,
+ "sch_duplicate_refs": [],
+ "sch_flags": {
+  "dnp": [],
+  "no_bom": [],
+  "no_board": []
+ },
+ "pcb_footprints": 112,
+ "pcb_duplicate_refs": [],
+ "pcb_by_side_mount": {
+  "bottom SMD": 93,
+  "bottom THT": 6,
+  "bottom THT no-pos": 4,
+  "top SMD": 2,
+  "top THT": 6,
+  "top other no-pos no-bom": 1
+ },
+ "pos_rows": 99,
+ "pos_columns": [
+  "Designator",
+  "Mid X",
+  "Mid Y",
+  "Layer",
+  "Rotation"
+ ],
+ "pos_duplicate_refs": [],
+ "pos_sides": {
+  "bottom": 99
+ },
+ "pos_vs_kicad_export_differences": [],
+ "kicad_export_rows": 99,
+ "value_check": {
+  "part name (method B)": 11,
+  "same": 26,
+  "no value in schematic": 1
+ },
+ "value_check_different_lines": [],
+ "package_check": {
+  "same": 28,
+  "equivalent": 7,
+  "no package in BOM": 3
+ },
+ "package_check_problem_lines": [],
+ "categories": {
+  "SMD NOT IN BOM, no position row": [
+   "LED1",
+   "LED2"
+  ],
+  "assembled: SMD in BOM and position file": [
+   "C1",
+   "C2",
+   "C3",
+   "C4",
+   "C5",
+   "C6",
+   "C7",
+   "C8",
+   "C9",
+   "C10",
+   "C11",
+   "C12",
+   "C13",
+   "C14",
+   "C15",
+   "C16",
+   "C17",
+   "C18",
+   "C19",
+   "C20",
+   "C21",
+   "C22",
+   "C25",
+   "C26",
+   "C27",
+   "C28",
+   "C29",
+   "D1",
+   "D2",
+   "D3",
+   "D4",
+   "D5",
+   "FB2",
+   "FB3",
+   "FB4",
+   "FB5",
+   "FB6",
+   "J1",
+   "L1",
+   "P1",
+   "P2",
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5",
+   "Q6",
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7",
+   "R8",
+   "R9",
+   "R10",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R15",
+   "R16",
+   "R17",
+   "R18",
+   "R19",
+   "R20",
+   "R21",
+   "R22",
+   "R23",
+   "R24",
+   "R25",
+   "R26",
+   "R27",
+   "R28",
+   "R29",
+   "R30",
+   "R31",
+   "R32",
+   "R33",
+   "R34",
+   "R35",
+   "R36",
+   "R37",
+   "R38",
+   "R39",
+   "R40",
+   "R41",
+   "U1",
+   "U2",
+   "U3",
+   "U4",
+   "U6"
+  ],
+  "pcb only, excluded from BOM and position (mechanical)": [
+   "REF**"
+  ],
+  "through-hole, hand-solder": [
+   "ENCL1",
+   "ENCR1",
+   "J3",
+   "J4",
+   "J5",
+   "J6",
+   "J8",
+   "MK1",
+   "TAC_SWITCH_1",
+   "TAC_SWITCH_2"
+  ],
+  "through-hole, hand-solder (has a position row)": [
+   "A1",
+   "C23",
+   "C24",
+   "SW1",
+   "TAC_SHIFT_L1",
+   "TAC_SHIFT_R1"
+  ]
+ },
+ "sch_vs_pcb_value_or_footprint_differences": [],
+ "refs_total": 112,
+ "bom_refs_not_in_sch": [],
+ "bom_refs_not_in_pcb": [],
+ "pos_refs_not_in_pcb": [],
+ "pos_refs_not_in_bom": [
+  "A1",
+  "C23",
+  "C24",
+  "SW1",
+  "TAC_SHIFT_L1",
+  "TAC_SHIFT_R1"
+ ],
+ "bom_refs_not_in_pos": [],
+ "pcb_bottom_pos_footprints_not_in_pos": [],
+ "pos_refs_not_bottom_pos_footprints": [],
+ "hand_solder": [
+  [
+   "A1",
+   "Electrosmith_Daisy_Seed_Rev4",
+   "bottom",
+   "Electrosmith_Daisy_Seed_Cuz",
+   "pos row"
+  ],
+  [
+   "C23",
+   "100NF",
+   "bottom",
+   "C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal",
+   "pos row"
+  ],
+  [
+   "C24",
+   "100UF",
+   "bottom",
+   "CP_Radial_D6.3mm_P2.50mm",
+   "pos row"
+  ],
+  [
+   "ENCL1",
+   "RotaryEncoder_Switch",
+   "top",
+   "RotaryEncoder_Alps_Vertical_H20mm",
+   ""
+  ],
+  [
+   "ENCR1",
+   "RotaryEncoder_Switch",
+   "top",
+   "RotaryEncoder_Alps_Vertical_H20mm",
+   ""
+  ],
+  [
+   "J3",
+   "MIDI OUTPUT",
+   "bottom",
+   "Jack_3.5mm_CUI_RetroactiveCustom",
+   ""
+  ],
+  [
+   "J4",
+   "AUDIO INPUT",
+   "bottom",
+   "Jack_3.5mm_CUI_RetroactiveCustom",
+   ""
+  ],
+  [
+   "J5",
+   "AUDIO OUTPUT",
+   "bottom",
+   "Jack_3.5mm_CUI_RetroactiveCustom",
+   ""
+  ],
+  [
+   "J6",
+   "MIDI INPUT",
+   "bottom",
+   "Jack_3.5mm_CUI_RetroactiveCustom",
+   ""
+  ],
+  [
+   "J8",
+   "NHD-2.7-12864WDW3",
+   "top",
+   "Newhaven2.7_OLED",
+   ""
+  ],
+  [
+   "MK1",
+   "Microphone_Condenser",
+   "top",
+   "POM-2244P-C3310-2-R",
+   ""
+  ],
+  [
+   "SW1",
+   "Power ON/OFF",
+   "bottom",
+   "DigiKey_1101A4VQEA_SPDT_Vertical_SlideSwitch",
+   "pos row"
+  ],
+  [
+   "TAC_SHIFT_L1",
+   "SW_Push",
+   "bottom",
+   "Retroactive_90DegSW_Tactile",
+   "pos row"
+  ],
+  [
+   "TAC_SHIFT_R1",
+   "SW_Push",
+   "bottom",
+   "Retroactive_90DegSW_Tactile",
+   "pos row"
+  ],
+  [
+   "TAC_SWITCH_1",
+   "SW_MEC_5E",
+   "top",
+   "Retroactive_THT_TACTSW_6mm_H9.5mm",
+   ""
+  ],
+  [
+   "TAC_SWITCH_2",
+   "SW_MEC_5E",
+   "top",
+   "Retroactive_THT_TACTSW_6mm_H9.5mm",
+   ""
+  ]
+ ]
+}

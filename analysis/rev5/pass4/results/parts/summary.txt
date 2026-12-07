@@ -1,0 +1,51 @@
+# Pass 4 method B: BOM part numbers vs catalogue, copper and maker drawings
+38 of 38 BOM part numbers found in a catalogue
+values: {'generic symbol, catalogue part fits': 4, 'same': 26, 'same part': 6, 'DIFFERENT PART NAMED': 1, 'no value in schematic': 1}
+packages (from the copper): {'fits': 34, 'DOES NOT FIT': 1, 'land pattern table': 3}
+capacitor voltage: lowest rating / net bound = 2.08
+  line 7 C1 C4 C5 C8 C11 C14 C16 C27: 25V on Net-(D2-K) (≤ 12 V) -> 2.08x
+  line 32 C25 C28: 25V on /+9V_FLAG (≤ 12 V) -> 2.08x
+  line 19 C9 C13: 10V on Net-(U4-CG) (≤ 3.6 V) -> 2.78x
+  line 23 C12: 10V on AUDIO_MIC_IN_R (≤ 3.6 V) -> 2.78x
+  line 13 C15 C17 C18 C29: 35V on Net-(C15-Pad1) (≤ 12 V) -> 2.92x
+problems: [(5, 'package: 6 signal pads, pitch 2.29 (want 6, 2.54)'), (15, 'DIFFERENT PART NAMED')]
+
+## Not plain matches
+- line 1 D1: onsemi NSR1020MW2T3G [SOD-323]: value generic symbol, catalogue part fits (schematic 'D_Schottky' vs catalogue onsemi NSR1020MW2T3G); package fits (2 signal pads, pitch None (want 2, None))
+- line 2 D2 D3 D4 D5: Jingdao Microelectronics 1N5817W [SOD-123FL]: value generic symbol, catalogue part fits (schematic 'D_Schottky' vs catalogue Jingdao Microelectronics 1N5817W); package fits (2 signal pads, pitch None (want 2, None))
+- line 5 U1: onsemi H11L1SR2M [SOP-6-2.54mm]: value same part (schematic 'H11L1' vs catalogue onsemi H11L1SR2M); package DOES NOT FIT (6 signal pads, pitch 2.29 (want 6, 2.54))
+- line 8 P1: HRS DM3AT-SF-PEJM5 [SMD]: value generic symbol, catalogue part fits (schematic 'Micro_SD_Card_Det2' vs catalogue HRS DM3AT-SF-PEJM5); package land pattern table (catalogue package 'SMD': see the land-pattern table)
+- line 10 U3: TI TPA6110A2DGNR [MSOP-8-EP]: value same part (schematic 'TPA6110A2DGN' vs catalogue TI TPA6110A2DGNR); package fits (8 signal pads + exposed pad, pitch 0.65 (want 8 + EP, 0.65))
+- line 14 U2: YTL USBLC6-2P6 [SOT-666]: value same part (schematic 'USBLC6-2P6' vs catalogue YTL USBLC6-2P6); package fits (6 signal pads, pitch 0.54 (want 6, 0.5))
+- line 15 P2: SHOU HAN TYPE-C16PIN [SMD]: value DIFFERENT PART NAMED (schematic 'USB_C31-S-RA-CS2-SMT-BK-T/R' vs catalogue SHOU HAN TYPE-C16PIN); package land pattern table (catalogue package 'SMD': see the land-pattern table)
+- line 17 U4: MAXIM MAX9814ETD+T [TDFN-14-EP(3x3)]: value same part (schematic 'MAX9814' vs catalogue MAXIM MAX9814ETD+T); package fits (14 signal pads + exposed pad, pitch 0.4 (want 14 + EP, 0.4))
+- line 18 FB2 FB3 FB4 FB5 FB6: muRata BLM18PG121SN1D [0603]: value no value in schematic (catalogue BLM18PG121SN1D, 120Ω@100MHz); package fits (pads 0.70-2.45 mm across vs body 1.6 mm)
+- line 24 J1: SOFNG DC-050-T20 [SMD]: value generic symbol, catalogue part fits (schematic 'Barrel_Jack' vs catalogue SOFNG DC-050-T20); package land pattern table (catalogue package 'SMD': see the land-pattern table)
+- line 30 U6: TI TPS62172DSGR [WSON-8-EP(2x2)]: value same part (schematic 'TPS62172DSG' vs catalogue TI TPS62172DSGR); package fits (8 signal pads + exposed pad, pitch 0.5 (want 8 + EP, 0.5))
+- line 35 Q1 Q2 Q3 Q4 Q5 Q6: JSCJ MMBT3904(RANGE:100-300) [SOT-23]: value same part (schematic 'MMBT3904' vs catalogue JSCJ MMBT3904(RANGE:100-300)); package fits (3 signal pads, pitch 0.95 (want 3, 0.95))
+
+## Land patterns vs the maker's drawing
+- P2 slot columns apart: drawing 8.64; footprint 8.64 / 8.64: yes
+- P2 front slots: hole / copper length: drawing 0.60 x 1.40 / 1.80; footprint 0.60 x 1.40 / 1.80: yes
+- P2 rear slots: hole / copper length; distance from front slots: drawing 0.60 x 1.70 / 2.10; 4.18; footprint 0.60 x 1.70 / 2.10; 4.18: yes
+- P2 locating holes: diameter, apart, from front slots: drawing Ø0.65, 5.78, 3.68; footprint Ø0.65, 5.78, 3.68: yes
+- P2 signal pad centres, |x| (0.30 wide: 0.25 0.75 1.25 1.75; 0.60 wide: 2.40 3.20): drawing 0.25 0.75 1.25 1.75 2.40 3.20; footprint 0.25 0.75 1.25 1.75 2.40 3.20: yes
+- P2 signal pad widths: drawing 0.30 (8) / 0.60 (4); footprint [0.3, 0.6]: yes
+- P2 signal pads from front slots (near edge, far edge): drawing 4.17, 5.32; footprint 4.18, 5.33: yes (drawing tolerance ±0.05)
+- P2 pin order left to right, top view: drawing A1/B12 A4/B9 B8 A5 B7 A6 A7 B6 A8 B5 B4/A9 B1/A12; footprint A1 B12 A4 B9 B8 A5 B7 A6 A7 B6 A8 B5 A9 B4 A12 B1: yes
+- U1 pin pitch: drawing 2.54 (BSC); footprint 2.31 2.30 2.31 2.29: NO (outer pins sit 0.21-0.25 mm off the 2.54 grid; each 0.41-0.50 mm lead still lies inside its 2.00 mm pad)
+- U1 row centre distance: drawing 9.01 (land pattern 10.54 outer, 7.49 inner); footprint 7.19: NO (pads reach 5.09 mm from centre; lead tips are at 4.22-4.95 mm (span 8.43-9.90))
+- U1 pad size (across x along the row): drawing 1.52 x 1.78; footprint 3.00 x 2.00: NO
+- U1 copper gap between neighbouring pads: drawing 0.76; footprint 0.29: NO
+- U1 do the leads land on the pads (tips 4.22-4.95 mm out, 0.50 mm wide at 2.54 pitch): drawing yes; footprint yes: yes
+- U1 body outline (F.Fab) vs body: drawing 6.10-6.60 x 8.13-8.89; footprint 3.87 x 6.30: NO (the footprint draws a SOP-6 body about half the real one; the courtyard check in Pass 6 needs the real body)
+- L1 gap / outer length / pad height: drawing 0.8 / 2.4 / 1.8; footprint 0.90 / 2.00 / 1.60: NO (KiCad's stock L_Murata_DFE201610P: pads stop at the 2.0 mm body ends and are 0.2 mm shorter than Murata's)
+- J1 pad columns behind the front edge: drawing 5.0, 11.2; footprint 5.05, 11.05: yes (front edge taken at the F.Fab end at low x)
+- J1 locating holes behind the front edge: drawing 5.0 (Ø1.6), 9.5 (Ø2.0); footprint 5.15, 9.55: yes (holes here: 2.00 x 1.50, 2.00 x 2.00 mm; pegs (drawing) Ø1.5 and Ø1.1)
+- J1 pad rows apart: drawing 10.8; footprint 11.00: yes
+- J1 pad size (along the axis x across): drawing 2.0 x 2.4; footprint 3.00 x 2.00: yes (pads 1 mm longer along the axis, 0.4 mm narrower across)
+- J1 body outline (F.Fab): drawing 14.8 x 8.9; footprint 14.80 x 9.00: yes
+- J1 pin numbers on the pads: drawing not given on the drawing (circuit: 1 centre pin, 2 sleeve, 3 switch); footprint 1@(+3.0,-5.5) 1@(-3.0,-5.5) 2@(-3.0,+5.5) 3@(+3.0,+5.5): n/a (pin 1 on both pads of one row, 2 and 3 on the other; which physical terminal is 2 vs 3 cannot be checked from the drawing)
+- P1 board footprint = KiCad 9 stock footprint, pad for pad: drawing Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5; footprint 14 pads: yes (named after the BOM part (Hirose DM3AT-SF-PEJM5); Hirose's drawing was not archived)
+- P2 board footprint = KiCad 9 stock footprint, pad for pad: drawing Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal; footprint 22 pads: yes (GCT USB4105 pattern; the Shouhan drawing rows above check it against the BOM part)
+- L1 board footprint = KiCad 9 stock footprint, pad for pad: drawing Inductor_SMD:L_Murata_DFE201610P; footprint 2 pads: yes (the Murata row above compares it with Murata's own pattern)

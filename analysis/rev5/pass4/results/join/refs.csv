@@ -1,0 +1,113 @@
+ref,in_sch,in_pcb,bom_line,in_pos,pcb_side,pcb_mount,pcb_pads,pcb_flags,sch_value,pcb_value,sch_footprint,pcb_footprint,category
+A1,y,y,,y,bottom,THT,PTH:40,,Electrosmith_Daisy_Seed_Rev4,Electrosmith_Daisy_Seed_Rev4,Electrosmith_Daisy_Seed_Cuz,Electrosmith_Daisy_Seed_Cuz,"through-hole, hand-solder (has a position row)"
+C1,y,y,7,y,bottom,SMD,SMD:2,,100NF,100NF,C_0603_1608Metric,C_0603_1608Metric,assembled: SMD in BOM and position file
+C2,y,y,12,y,bottom,SMD,SMD:2,,470NF,470NF,C_0603_1608Metric,C_0603_1608Metric,assembled: SMD in BOM and position file
+C3,y,y,12,y,bottom,SMD,SMD:2,,470NF,470NF,C_0603_1608Metric,C_0603_1608Metric,assembled: SMD in BOM and position file
+C4,y,y,7,y,bottom,SMD,SMD:2,,100NF,100NF,C_0603_1608Metric,C_0603_1608Metric,assembled: SMD in BOM and position file
+C5,y,y,7,y,bottom,SMD,SMD:2,,100NF,100NF,C_0603_1608Metric,C_0603_1608Metric,assembled: SMD in BOM and position file
+C6,y,y,38,y,bottom,SMD,SMD:2,,220UF,220UF,CP_Elec_6.3x7.7,CP_Elec_6.3x7.7,assembled: SMD in BOM and position file
+C7,y,y,38,y,bottom,SMD,SMD:2,,220UF,220UF,CP_Elec_6.3x7.7,CP_Elec_6.3x7.7,assembled: SMD in BOM and position file
+C8,y,y,7,y,bottom,SMD,SMD:2,,100NF,100NF,C_0603_1608Metric,C_0603_1608Metric,assembled: SMD in BOM and position file
+C9,y,y,19,y,bottom,SMD,SMD:2,,2.2UF,2.2UF,C_0603_1608Metric,C_0603_1608Metric,assembled: SMD in BOM and position file
+C10,y,y,12,y,bottom,SMD,SMD:2,,470NF,470NF,C_0603_1608Metric,C_0603_1608Metric,assembled: SMD in BOM and position file
+C11,y,y,7,y,bottom,SMD,SMD:2,,100NF,100NF,C_0603_1608Metric,C_0603_1608Metric,assembled: SMD in BOM and position file
+C12,y,y,23,y,bottom,SMD,SMD:2,,4.7UF,4.7UF,C_0603_1608Metric,C_0603_1608Metric,assembled: SMD in BOM and position file
+C13,y,y,19,y,bottom,SMD,SMD:2,,2.2UF,2.2UF,C_0603_1608Metric,C_0603_1608Metric,assembled: SMD in BOM and position file
+C14,y,y,7,y,bottom,SMD,SMD:2,,100NF,100NF,C_0603_1608Metric,C_0603_1608Metric,assembled: SMD in BOM and position file
+C15,y,y,13,y,bottom,SMD,SMD:2,,100UF,100UF,CP_Elec_6.3x7.7,CP_Elec_6.3x7.7,assembled: SMD in BOM and position file
+C16,y,y,7,y,bottom,SMD,SMD:2,,100NF,100NF,C_0603_1608Metric,C_0603_1608Metric,assembled: SMD in BOM and position file
+C17,y,y,13,y,bottom,SMD,SMD:2,,100UF,100UF,CP_Elec_6.3x7.7,CP_Elec_6.3x7.7,assembled: SMD in BOM and position file
+C18,y,y,13,y,bottom,SMD,SMD:2,,100UF,100UF,CP_Elec_6.3x7.7,CP_Elec_6.3x7.7,assembled: SMD in BOM and position file
+C19,y,y,37,y,bottom,SMD,SMD:2,,10NF,10NF,C_0603_1608Metric,C_0603_1608Metric,assembled: SMD in BOM and position file
+C20,y,y,37,y,bottom,SMD,SMD:2,,10NF,10NF,C_0603_1608Metric,C_0603_1608Metric,assembled: SMD in BOM and position file
+C21,y,y,37,y,bottom,SMD,SMD:2,,10NF,10NF,C_0603_1608Metric,C_0603_1608Metric,assembled: SMD in BOM and position file
+C22,y,y,37,y,bottom,SMD,SMD:2,,10NF,10NF,C_0603_1608Metric,C_0603_1608Metric,assembled: SMD in BOM and position file
+C23,y,y,,y,bottom,THT,PTH:2,,100NF,100NF,C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal,C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal,"through-hole, hand-solder (has a position row)"
+C24,y,y,,y,bottom,THT,PTH:2,,100UF,100UF,CP_Radial_D6.3mm_P2.50mm,CP_Radial_D6.3mm_P2.50mm,"through-hole, hand-solder (has a position row)"
+C25,y,y,32,y,bottom,SMD,SMD:2,,10UF,10UF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,assembled: SMD in BOM and position file
+C26,y,y,33,y,bottom,SMD,SMD:2,,22UF,22UF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,assembled: SMD in BOM and position file
+C27,y,y,7,y,bottom,SMD,SMD:2,,100NF,100NF,C_0603_1608Metric,C_0603_1608Metric,assembled: SMD in BOM and position file
+C28,y,y,32,y,bottom,SMD,SMD:2,,10UF,10UF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,assembled: SMD in BOM and position file
+C29,y,y,13,y,bottom,SMD,SMD:2,,100UF,100UF,CP_Elec_6.3x7.7,CP_Elec_6.3x7.7,assembled: SMD in BOM and position file
+D1,y,y,1,y,bottom,SMD,SMD:2,,D_Schottky,D_Schottky,D_SOD-323,D_SOD-323,assembled: SMD in BOM and position file
+D2,y,y,2,y,bottom,SMD,SMD:2,,D_Schottky,D_Schottky,D_SOD-123F,D_SOD-123F,assembled: SMD in BOM and position file
+D3,y,y,2,y,bottom,SMD,SMD:2,,D_Schottky,D_Schottky,D_SOD-123F,D_SOD-123F,assembled: SMD in BOM and position file
+D4,y,y,2,y,bottom,SMD,SMD:2,,D_Schottky,D_Schottky,D_SOD-123F,D_SOD-123F,assembled: SMD in BOM and position file
+D5,y,y,2,y,bottom,SMD,SMD:2,,D_Schottky,D_Schottky,D_SOD-123F,D_SOD-123F,assembled: SMD in BOM and position file
+ENCL1,y,y,,,top,THT,PTH:7,,RotaryEncoder_Switch,RotaryEncoder_Switch,RotaryEncoder_Alps_Vertical_H20mm,RotaryEncoder_Alps_Vertical_H20mm,"through-hole, hand-solder"
+ENCR1,y,y,,,top,THT,PTH:7,,RotaryEncoder_Switch,RotaryEncoder_Switch,RotaryEncoder_Alps_Vertical_H20mm,RotaryEncoder_Alps_Vertical_H20mm,"through-hole, hand-solder"
+FB2,y,y,18,y,bottom,SMD,SMD:2,,FerriteBead,FerriteBead,D_0603_1608Metric,D_0603_1608Metric,assembled: SMD in BOM and position file
+FB3,y,y,18,y,bottom,SMD,SMD:2,,FerriteBead,FerriteBead,D_0603_1608Metric,D_0603_1608Metric,assembled: SMD in BOM and position file
+FB4,y,y,18,y,bottom,SMD,SMD:2,,FerriteBead,FerriteBead,D_0603_1608Metric,D_0603_1608Metric,assembled: SMD in BOM and position file
+FB5,y,y,18,y,bottom,SMD,SMD:2,,FerriteBead,FerriteBead,D_0603_1608Metric,D_0603_1608Metric,assembled: SMD in BOM and position file
+FB6,y,y,18,y,bottom,SMD,SMD:2,,FerriteBead,FerriteBead,D_0603_1608Metric,D_0603_1608Metric,assembled: SMD in BOM and position file
+J1,y,y,24,y,bottom,SMD,NPTH:2 SMD:4,,Barrel_Jack,Barrel_Jack,Retroactive_SMDBarrelJack_CLIFF,Retroactive_SMDBarrelJack_CLIFF,assembled: SMD in BOM and position file
+J3,y,y,,,bottom,THT,NPTH:5 PTH:5,no_pos,MIDI OUTPUT,MIDI OUTPUT,Jack_3.5mm_CUI_RetroactiveCustom,Jack_3.5mm_CUI_RetroactiveCustom,"through-hole, hand-solder"
+J4,y,y,,,bottom,THT,NPTH:5 PTH:5,no_pos,AUDIO INPUT,AUDIO INPUT,Jack_3.5mm_CUI_RetroactiveCustom,Jack_3.5mm_CUI_RetroactiveCustom,"through-hole, hand-solder"
+J5,y,y,,,bottom,THT,NPTH:5 PTH:5,no_pos,AUDIO OUTPUT,AUDIO OUTPUT,Jack_3.5mm_CUI_RetroactiveCustom,Jack_3.5mm_CUI_RetroactiveCustom,"through-hole, hand-solder"
+J6,y,y,,,bottom,THT,NPTH:5 PTH:5,no_pos,MIDI INPUT,MIDI INPUT,Jack_3.5mm_CUI_RetroactiveCustom,Jack_3.5mm_CUI_RetroactiveCustom,"through-hole, hand-solder"
+J8,y,y,,,top,THT,PTH:20,,NHD-2.7-12864WDW3,NHD-2.7-12864WDW3,Newhaven2.7_OLED,Newhaven2.7_OLED,"through-hole, hand-solder"
+L1,y,y,31,y,bottom,SMD,SMD:2,,2.2UH DFE201610P-2R2M=P2,2.2UH DFE201610P-2R2M=P2,L_Murata_DFE201610P,L_Murata_DFE201610P,assembled: SMD in BOM and position file
+LED1,y,y,,,top,SMD,SMD:6,,CLS6B-FKW,CLS6B-FKW,LED_RGB_5050-6_Retroactive Pin Out,LED_RGB_5050-6_Retroactive Pin Out,"SMD NOT IN BOM, no position row"
+LED2,y,y,,,top,SMD,SMD:6,,CLS6B-FKW,CLS6B-FKW,LED_RGB_5050-6_Retroactive Pin Out,LED_RGB_5050-6_Retroactive Pin Out,"SMD NOT IN BOM, no position row"
+MK1,y,y,,,top,THT,PTH:2,,Microphone_Condenser,Microphone_Condenser,POM-2244P-C3310-2-R,POM-2244P-C3310-2-R,"through-hole, hand-solder"
+P1,y,y,8,y,bottom,SMD,SMD:14,,Micro_SD_Card_Det2,Micro_SD_Card_Det2,microSD_HC_Hirose_DM3AT-SF-PEJM5,microSD_HC_Hirose_DM3AT-SF-PEJM5,assembled: SMD in BOM and position file
+P2,y,y,15,y,bottom,SMD,NPTH:2 PTH:4 SMD:16,,USB_C31-S-RA-CS2-SMT-BK-T/R,USB_C31-S-RA-CS2-SMT-BK-T/R,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,assembled: SMD in BOM and position file
+Q1,y,y,35,y,bottom,SMD,SMD:3,,MMBT3904,MMBT3904,SOT-23,SOT-23,assembled: SMD in BOM and position file
+Q2,y,y,35,y,bottom,SMD,SMD:3,,MMBT3904,MMBT3904,SOT-23,SOT-23,assembled: SMD in BOM and position file
+Q3,y,y,35,y,bottom,SMD,SMD:3,,MMBT3904,MMBT3904,SOT-23,SOT-23,assembled: SMD in BOM and position file
+Q4,y,y,35,y,bottom,SMD,SMD:3,,MMBT3904,MMBT3904,SOT-23,SOT-23,assembled: SMD in BOM and position file
+Q5,y,y,35,y,bottom,SMD,SMD:3,,MMBT3904,MMBT3904,SOT-23,SOT-23,assembled: SMD in BOM and position file
+Q6,y,y,35,y,bottom,SMD,SMD:3,,MMBT3904,MMBT3904,SOT-23,SOT-23,assembled: SMD in BOM and position file
+R1,y,y,26,y,bottom,SMD,SMD:2,,10R,10R,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R2,y,y,3,y,bottom,SMD,SMD:2,,0R,0R,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R3,y,y,3,y,bottom,SMD,SMD:2,,0R,0R,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R4,y,y,27,y,bottom,SMD,SMD:2,,33R,33R,R_1210_3225Metric_Pad1.30x2.65mm_HandSolder,R_1210_3225Metric_Pad1.30x2.65mm_HandSolder,assembled: SMD in BOM and position file
+R5,y,y,4,y,bottom,SMD,SMD:2,,220R,220R,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R6,y,y,6,y,bottom,SMD,SMD:2,,270R,270R,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R7,y,y,9,y,bottom,SMD,SMD:2,,47K,47K,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R8,y,y,9,y,bottom,SMD,SMD:2,,47K,47K,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R9,y,y,9,y,bottom,SMD,SMD:2,,47K,47K,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R10,y,y,9,y,bottom,SMD,SMD:2,,47K,47K,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R11,y,y,9,y,bottom,SMD,SMD:2,,47K,47K,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R12,y,y,11,y,bottom,SMD,SMD:2,,22K,22K,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R13,y,y,11,y,bottom,SMD,SMD:2,,22K,22K,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R14,y,y,11,y,bottom,SMD,SMD:2,,22K,22K,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R15,y,y,11,y,bottom,SMD,SMD:2,,22K,22K,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R16,y,y,16,y,bottom,SMD,SMD:2,,5K1,5K1,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R17,y,y,16,y,bottom,SMD,SMD:2,,5K1,5K1,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R18,y,y,20,y,bottom,SMD,SMD:2,,100K,100K,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R19,y,y,21,y,bottom,SMD,SMD:2,,150K,150K,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R20,y,y,22,y,bottom,SMD,SMD:2,,2K2,2K2,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R21,y,y,28,y,bottom,SMD,SMD:2,,390R,390R,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R22,y,y,25,y,bottom,SMD,SMD:2,,10k,10k,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R23,y,y,25,y,bottom,SMD,SMD:2,,10k,10k,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R24,y,y,36,y,bottom,SMD,SMD:2,,510R,510R,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R25,y,y,28,y,bottom,SMD,SMD:2,,390R,390R,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R26,y,y,28,y,bottom,SMD,SMD:2,,390R,390R,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R27,y,y,36,y,bottom,SMD,SMD:2,,510R,510R,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R28,y,y,28,y,bottom,SMD,SMD:2,,390R,390R,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R29,y,y,29,y,bottom,SMD,SMD:2,,3.3R,3.3R,R_2512_6332Metric_Pad1.40x3.35mm_HandSolder,R_2512_6332Metric_Pad1.40x3.35mm_HandSolder,assembled: SMD in BOM and position file
+R30,y,y,29,y,bottom,SMD,SMD:2,,3.3R,3.3R,R_2512_6332Metric_Pad1.40x3.35mm_HandSolder,R_2512_6332Metric_Pad1.40x3.35mm_HandSolder,assembled: SMD in BOM and position file
+R31,y,y,25,y,bottom,SMD,SMD:2,,10k,10k,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R32,y,y,25,y,bottom,SMD,SMD:2,,10k,10k,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R33,y,y,20,y,bottom,SMD,SMD:2,,100K,100K,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R34,y,y,25,y,bottom,SMD,SMD:2,,10k,10k,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R35,y,y,34,y,bottom,SMD,SMD:2,,1K,1K,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R36,y,y,34,y,bottom,SMD,SMD:2,,1K,1K,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R37,y,y,34,y,bottom,SMD,SMD:2,,1K,1K,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R38,y,y,34,y,bottom,SMD,SMD:2,,1K,1K,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R39,y,y,34,y,bottom,SMD,SMD:2,,1K,1K,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R40,y,y,34,y,bottom,SMD,SMD:2,,1K,1K,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+R41,y,y,25,y,bottom,SMD,SMD:2,,10k,10k,R_0603_1608Metric,R_0603_1608Metric,assembled: SMD in BOM and position file
+REF**,,y,,,top,other,NPTH:1,no_bom no_pos,,MountingHole_2.2mm_M2,,MountingHole_2.2mm_M2,"pcb only, excluded from BOM and position (mechanical)"
+SW1,y,y,,y,bottom,THT,PTH:5,,Power ON/OFF,Power ON/OFF,DigiKey_1101A4VQEA_SPDT_Vertical_SlideSwitch,DigiKey_1101A4VQEA_SPDT_Vertical_SlideSwitch,"through-hole, hand-solder (has a position row)"
+TAC_SHIFT_L1,y,y,,y,bottom,THT,PTH:4,,SW_Push,SW_Push,Retroactive_90DegSW_Tactile,Retroactive_90DegSW_Tactile,"through-hole, hand-solder (has a position row)"
+TAC_SHIFT_R1,y,y,,y,bottom,THT,PTH:4,,SW_Push,SW_Push,Retroactive_90DegSW_Tactile,Retroactive_90DegSW_Tactile,"through-hole, hand-solder (has a position row)"
+TAC_SWITCH_1,y,y,,,top,THT,PTH:4,,SW_MEC_5E,SW_MEC_5E,Retroactive_THT_TACTSW_6mm_H9.5mm,Retroactive_THT_TACTSW_6mm_H9.5mm,"through-hole, hand-solder"
+TAC_SWITCH_2,y,y,,,top,THT,PTH:4,,SW_MEC_5E,SW_MEC_5E,Retroactive_THT_TACTSW_6mm_H9.5mm,Retroactive_THT_TACTSW_6mm_H9.5mm,"through-hole, hand-solder"
+U1,y,y,5,y,bottom,SMD,SMD:6,,H11L1,H11L1,SOP-6_3.8x4.1mm_P2.54mm(RetroactiveCustom),SOP-6_3.8x4.1mm_P2.54mm(RetroactiveCustom),assembled: SMD in BOM and position file
+U2,y,y,14,y,bottom,SMD,SMD:6,,USBLC6-2P6,USBLC6-2P6,SOT-666,SOT-666,assembled: SMD in BOM and position file
+U3,y,y,10,y,bottom,SMD,SMD:13,,TPA6110A2DGN,TPA6110A2DGN,HVSSOP-8-1EP_3x3mm_P0.65mm_EP1.57x1.89mm,HVSSOP-8-1EP_3x3mm_P0.65mm_EP1.57x1.89mm,assembled: SMD in BOM and position file
+U4,y,y,17,y,bottom,SMD,SMD:19,,MAX9814,MAX9814,DFN-14-1EP_3x3mm_P0.4mm_EP1.78x2.35mm,DFN-14-1EP_3x3mm_P0.4mm_EP1.78x2.35mm,assembled: SMD in BOM and position file
+U6,y,y,30,y,bottom,SMD,PTH:2 SMD:12,,TPS62172DSG,TPS62172DSG,WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_ThermalVias,WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_ThermalVias,assembled: SMD in BOM and position file

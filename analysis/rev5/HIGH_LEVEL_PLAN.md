@@ -54,12 +54,16 @@ Governed by `../SOURCE_OF_TRUTH.md` (§8 for Rev5). Same pass structure as the r
 - **Deliverable:** `PASS3_CONNECTIVITY.md`
 - **Handoffs:** TPA6110A2 SHDN polarity closed here (SLOS314B p2, U3.3 = GND → always on). P2's BOM/value `USB_C31-S-RA-CS2-SMT-BK-T/R` vs its GCT USB4105 footprint → Pass 4. C(B)·230 kΩ vs Ci·Ri start-up rule (SLOS314B eq. 6) and encoder-click pull-ups in firmware → Pass 5. C4 island fix check and the 2 leftover vias → any V6 re-review
 
-## Pass 4 — Three-way BOM cross-check
-**Status: NOT STARTED**
-- [ ] Full join: 38 BOM lines / 93 designators ↔ 111 sch ↔ 112 pcb ↔ 99 position rows; values and LCSC part numbers vs schematic
-- [ ] R5-009 LEDs (needs Q-R5-3; part is the Würth 150505M173300, R5-019); F-003, F-025, F-026 confirmations
-- [ ] From Pass 3: P2 value/BOM `USB_C31-S-RA-CS2-SMT-BK-T/R` vs the GCT USB4105 16-pin footprint
-- **Deliverable:** `PASS4_BOM.md`
+## Pass 4 — Three-way BOM cross-check (check against: LCSC/JLCPCB catalogue and the BOM parts' own drawings; copper from the V5 and built V4.1 Gerbers)
+**Status: COMPLETE (2026-12-07)** — `PASS4_BOM.md`; evidence in `pass4/results/` (rebuild: `pass4/run_pass4.sh`)
+- [x] Full join: 38 BOM lines / 93 designators ↔ 111 sch ↔ 112 pcb ↔ 99 position rows (= KiCad export, 0 differences); no duplicate references anywhere; all 26 R/C/L values match two ways (BOM text, catalogue); 38/38 LCSC numbers found (C22369937 on JLCPCB's page)
+- [x] Two methods: A (BOM text ↔ schematic ↔ pcbnew ↔ KiCad pos export) and B (catalogue + makers' drawings + measured copper; position rows vs Gerber pads, V5 and V4.1); 15 cross-check rows, 0 disagreements
+- [x] R5-009 confirmed by both methods (LED1/LED2 the only paste-bearing parts with no BOM line; F paste 12 = 6 + 6); intent still Q-R5-3. F-003 ✅ not present, F-013/F-025 ✅ not present, F-026 ✅ still present (16 THT, 6 with position rows)
+- [x] From Pass 3: P2's value names neither the BOM part nor the footprint's; the land pattern matches the Shouhan drawing 9/9 → R5-024 (with J1's `_CLIFF` footprint, which fits the SOFNG jack)
+- [x] Packages measured from the copper: 34 fit; U1 land pattern far from onsemi's → R5-025; L1 smaller than Murata's → R5-026; P2 position row 1.14 mm off its pad centre → R5-027. Capacitor ratings ≥ 2.08 × net bound
+- [x] Datasheets archived: Shouhan TYPE-C16PIN, onsemi H11L1M, SOFNG DC-050-T20; catalogue record in `pass4/catalogue/`
+- **Deliverable:** `PASS4_BOM.md` · rebuild: `pass4/run_pass4.sh`
+- **Handoffs:** H11L1 VCC 3–15 V on /+3V3_D (MIDI input) and the DM3AT card-detect question (catalogue "Card Detection: No" vs DET pads, with F-022) → Pass 5. U1's real body (6.6 × 8.9 mm) vs neighbours' courtyards, U1/L1 land patterns and U1 paste reduction, J1 opening vs the board edge → Pass 6. Q-R5-8 (how V4.1 was assembled) asked
 
 ## Pass 5 — Signal-specific
 **Status: NOT STARTED**
@@ -68,6 +72,7 @@ Governed by `../SOURCE_OF_TRUTH.md` (§8 for Rev5). Same pass structure as the r
 - [ ] USB FS pair (F-028), MIDI (F-029), SD; confirm no I2C remains (F-027)
 - [ ] From Pass 2: MAX9814 GAIN pin and supply current; NHD R/W, E, BS0/BS1 straps (TPA6110A2 SHDN polarity closed in Pass 3)
 - [ ] From Pass 3: TPA6110A2 start-up rule C(B)·230 kΩ ≥ Ci·Ri (SLOS314B eq. 6) with C4 grounded; encoder clicks rely on internal pull-ups
+- [ ] From Pass 4: H11L1 (U1) supply 3–15 V (onsemi p5) vs /+3V3_D and the MIDI input current; P1 DM3AT-SF-PEJM5 card-detect switch (Hirose drawing) with F-022
 - **Deliverable:** `PASS5_SIGNALS.md`
 
 ## Pass 6 — Mechanical & assembly (check against: Gerbers)
@@ -76,6 +81,7 @@ Governed by `../SOURCE_OF_TRUTH.md` (§8 for Rev5). Same pass structure as the r
 - [ ] J8 display module placement and mounting vs the Newhaven drawing; panel-component positions vs V4.1 (TAC_SHIFT moved)
 - [ ] Silk (441 warnings, F-033), paste/mask, courtyards
 - [ ] From Pass 2: LED1/LED2 land pattern vs Würth 150505M173300 recommended pattern (p1) and pin-1/cathode mark; U6 exposed-pad thermal relief (R5-022)
+- [ ] From Pass 4: U1 real body (6.10–6.60 × 8.13–8.89 mm) vs neighbouring courtyards, U1 paste/land pattern (R5-025), L1 land pattern (R5-026), J1 opening vs the board edge
 - **Deliverable:** `PASS6_MECHANICAL.md`
 
 ## Final — Synthesis

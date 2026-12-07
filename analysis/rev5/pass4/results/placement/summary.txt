@@ -1,0 +1,25 @@
+# Pass 4 method B: position file vs Gerber copper (V5 and built V4.1)
+V5: 99 rows; no copper for none; side differs none; origin more than 0.25 mm from the pad centre: 7
+  A1: 25.30 mm
+  SW1: 8.89 mm
+  C23: 3.75 mm
+  TAC_SHIFT_L1: 2.64 mm
+  TAC_SHIFT_R1: 2.64 mm
+  C24: 1.25 mm
+  P2: 1.14 mm
+V4.1: 99 rows; no copper for none; side differs none; origin more than 0.25 mm from the pad centre: 8
+  A1: 25.30 mm
+  SW1: 8.89 mm
+  C23: 3.75 mm
+  Headphones1: 2.79 mm
+  TAC_SHIFT_L1: 2.64 mm
+  TAC_SHIFT_R1: 2.64 mm
+  C24: 1.25 mm
+  P2: 1.14 mm
+rotation vs pin 1 (V5): bottom side follows 'pin-1 angle = constant + rotation'; 24 pad patterns, 7 with more than one rotation (80 parts); rows that break the relation: none (rows breaking each candidate relation: {'+rotation': 0, '-rotation': 26})
+V4.1 -> V5 rows: {'same row': 94, 'V5 only': 1, 'V4.1 only': 1, 'changed': 4}; changed: R22 R23 TAC_SHIFT_L1 TAC_SHIFT_R1; row change vs copper change disagree: none
+copper pattern changed since V4.1 (all parts): ['TAC_SHIFT_R1']; parts new in V5: ['C29']; gone: ['Headphones1', 'J7']
+  R22: row moved +0.000,-12.750 rot +0.0; copper moved +0.000,-12.750, pin 1 turned -0.0; pattern same: agree
+  R23: row moved +0.000,-12.750 rot +0.0; copper moved +0.000,-12.750, pin 1 turned -0.0; pattern same: agree
+  TAC_SHIFT_L1: row moved -6.250,+0.500 rot +0.0; copper moved -6.250,+0.500, pin 1 turned +0.0; pattern same: agree
+  TAC_SHIFT_R1: row moved +6.250,+0.750 rot +0.0; copper moved +6.250,+0.750, pin 1 turned +0.0; pattern DIFFERENT: agree

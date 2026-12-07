@@ -1,0 +1,31 @@
+{
+ "retrieved": "2026-12-07",
+ "source": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C1590 (one curl request; identity and parameters kept, stock and prices dropped)",
+ "record": {
+  "productCode": "C1590",
+  "productModel": "CL10B104KA8NNNC",
+  "brandNameEn": "Samsung Electro-Mechanics",
+  "encapStandard": "0603",
+  "productIntroEn": "100nF ±10% 25V Ceramic Capacitor X7R 0603",
+  "catalogName": "Ceramic Capacitors",
+  "productCycle": "normal",
+  "paramVOList": [
+   {
+    "paramNameEn": "Capacitance",
+    "paramValueEn": "100nF"
+   },
+   {
+    "paramNameEn": "Temperature Coefficient",
+    "paramValueEn": "X7R"
+   },
+   {
+    "paramNameEn": "Tolerance",
+    "paramValueEn": "±10%"
+   },
+   {
+    "paramNameEn": "Voltage Rating",
+    "paramValueEn": "25V"
+   }
+  ]
+ }
+}
