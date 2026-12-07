@@ -20,8 +20,8 @@ Governed by `../SOURCE_OF_TRUTH.md` (§8 for Rev5). Same pass structure as the r
 - **Deliverable:** ✅ baselines + R5-001…R5-012 + carry-forward table + Q-R5-1…3
 - **Headline:** Rev5's pcb is fab truth, so the rev-1 dual-truth problem is gone. Rev5 reworks the display (SPI Newhaven module on its own buck rail), LED drive, audio output jack and power entry, so most power/signal carry-forwards need fresh checks
 
-## Pass 1 — Fab constraints (check against: pcb = V5 Gerbers)
-**Status: NOT STARTED**
+## Pass 1 — Fab constraints (check against: pcb = V5 Gerbers; built-board context from V4.1 Gerbers)
+**Status: IN PROGRESS** (started 2026-12-07)
 - [ ] Full extraction from V5 Gerbers/drills: widths, vias, drill inventory, PTH annular rings, hole-to-hole, copper-to-edge (rerun `gerber_analyze.py rev5/ManifoldGerbs_V5` and extend)
 - [ ] R5-002: list the nets carrying the 68 × 0.10 mm segments
 - [ ] R5-005 U6 thermal vias (0.25 mm); R5-006 edge clearance; F-005, F-008, F-009, F-016 carry-forwards

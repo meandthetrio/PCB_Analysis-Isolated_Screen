@@ -75,19 +75,22 @@ This section overrides §1, §3 and §7 for Rev5. §2, §4, §5 and §6 apply un
 | 1 | `rev5/WavetableController.kicad_pcb` = `rev5/ManifoldGerbs_V5/` | Layout **and** fab truth. Verified geometrically identical on 2026-12-07 (R5-001), so there is one truth for copper, not two |
 | 1 | `rev5/WavetableController.kicad_sch` | Connectivity intent |
 | 2 | `rev5/Manifold_BOM_Rev5.xls` + `rev5/WavetableController-bottom-posV5.csv` | Procurement and placement: the independent third source |
-| — | `rev5/prior_V4.1/` | Provenance only: the previous fab outputs. Not a truth source for Rev5 findings |
+| — | `rev5/prior_V4.1/` | Fab truth for the **built** boards (V4.1, see below). Used to say whether a V5 condition was also on the built boards; not the subject of Rev5 findings |
 | — | Top-level rev-1 files, `Manifold_Gerb_LedFix/`, `analysis/*.md` | The rev-1 record. Read-only for the Rev5 review; cite as "rev-1" |
 
 **Dual-truth rule retired for Rev5.** It existed because the rev-1 pcb lacked the GND pour the Gerbers had (F-006). If a later Rev5 pcb or Gerber set arrives, re-run the equivalence check (`analysis/rev5/gerber_geom_diff.py` against a `--board-plot-params` re-plot) before trusting it as rank 1.
 
-**Fab-confirmed requires a built board.** Which version (if any) is on physical boards is open (Q-R5-1). Until it's answered, no Rev5 finding may be labelled "fab-confirmed" or "proven working"; rev-1's "boards physically work" (§7) does not transfer to Rev5.
+**Built vs next build (Q-R5-1, answered by the user 2026-12-07).** The physical boards were built from **V4.1**; V5 has not been built. So:
+- `rev5/prior_V4.1/ManifoldGerbs_V4.1/` is the fab truth for the boards that exist. There is no V4.1 pcb, so V4.1 evidence is Gerber/drill-level only.
+- V5 (= the Rev5 pcb) is the design for the next build, and the subject of the Rev5 findings.
+- A Rev5 finding may say "also on the built V4.1 boards" (or "fabbed once") only if a Gerber-level measurement of V4.1 shows the same geometry. Whether the V4.1 boards work hasn't been stated, so nothing may be called "proven working"; rev-1's "boards physically work" (§7) does not transfer.
 
 ### 8.2 Threshold sources (Rev5)
 
 | Claim class | Source | Status |
 |---|---|---|
 | Fab rules | JLCPCB capabilities page | Fetched 2026-12-07 (values in `analysis/rev5/PASS0_BASELINE.md` §8). Re-fetch for any pass run more than a few days later |
-| Daisy pins, VIN, GPIO tolerance | Daisy Seed3 datasheet v2.1, `rev5/datasheets/` (supplied by the user) | Archived. Replaces the unarchived v1.0.5 for Rev5 claims (R5-010). The schematic symbol says Seed Rev4; which module is fitted is Q-R5-2 |
+| Daisy pins, VIN, GPIO tolerance | Daisy Seed3 datasheet v2.1, `rev5/datasheets/` (supplied by the user) | Archived. Replaces the unarchived v1.0.5 for Rev5 claims (R5-010). A Seed3 is fitted (user, 2026-12-07; Q-R5-2); the schematic symbol's "Seed Rev4" name is a label only |
 | New Rev5 parts | TPS62172, NHD-2.7-12864WDW3, MMBT3904, Murata DFE201610P-2R2M | Fetch in the pass that first cites them; archive the PDF in `rev5/datasheets/` |
 | Carried parts | TPA6110A2 (SLOS314B), MAX9814, CLS6B-FKW, H11L1, USBLC6-2P6 | As above |
 | Current capacity, interfaces | IPC-2221 formula; USB 2.0 FS; MIDI 3.3 V practice | Unchanged from §3 |
