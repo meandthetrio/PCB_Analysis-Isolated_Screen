@@ -41,19 +41,24 @@ Governed by `../SOURCE_OF_TRUTH.md` (§8 for Rev5). Same pass structure as the r
 - [x] R5-004 starved thermals (closed, acceptable); F-019, F-020, F-021 against Seed3 datasheet (R5-010): all ✅
 - [x] Pass 1 handoff: /+3V3_A 0.10 mm neck reaches only U4.10 GAIN (no supply current); input path narrowest copper → R5-023
 - **Deliverable:** `PASS2_POWER.md`
-- **Handoffs:** MAX9814 datasheet (GAIN input, supply current; analog.com refused the fetch), TPA6110A2 SHDN-to-GND polarity, NHD R/W, E, BS0/BS1 straps → Pass 5. LED land pattern vs Würth's recommendation, LED pin-1/cathode mark, U6 exposed-pad thermal relief → Pass 6. LED BOM line must name the Würth part → Pass 4. Q-R5-6 (V4.1 display noise) and Q-R5-7 (adapter voltage) open
+- **Handoffs:** MAX9814 datasheet (GAIN input, supply current; analog.com refused the fetch), TPA6110A2 SHDN-to-GND polarity, NHD R/W, E, BS0/BS1 straps → Pass 5. LED land pattern vs Würth's recommendation, LED pin-1/cathode mark, U6 exposed-pad thermal relief → Pass 6. LED BOM line must name the Würth part → Pass 4. Q-R5-6 (V4.1 display noise) and Q-R5-7 (adapter) were answered on 2026-12-07 and recorded in Pass 3
 
-## Pass 3 — Connectivity (check against: KiCad files)
-**Status: NOT STARTED**
-- [ ] Full sch ↔ pcb netlist diff (independent of DRC parity); F-014 LED2 confirmation
-- [ ] R5-003 GND pour islands; R5-007 ERC dispositions; R5-008 parity items
-- [ ] F-007 encoder clicks routed?; F-022 SWA; F-023 dangling vias
+## Pass 3 — Connectivity (check against: KiCad files; copper re-checked from the V5 and built V4.1 Gerbers)
+**Status: COMPLETE (2026-12-07)** — `PASS3_CONNECTIVITY.md`; evidence in `pass3/results/` (rebuild: `pass3/run_pass3.sh`)
+- [x] Full sch ↔ pcb netlist diff (independent of DRC parity): 365 pins same, 0 different, 0 nets split or merged (pcbnew and Gerber X2 pad nets); F-014 LED2 ✅ not present
+- [x] Copper connectivity, two methods: pcbnew copper groups (stored and refilled fill) + KiCad DRC, and the Gerber copper merged with nets ignored (V5 and V4.1); 12 cross-check rows, 0 disagreements
+- [x] R5-003 GND pour islands → VIOLATION: C4 (U3 BYPASS cap) has no ground on V5; grounded on V4.1. R5-007 ERC dispositions (none a defect); R5-008 parity items (harmless)
+- [x] F-007 encoder clicks ✅ routed (V5 and V4.1); F-022 SWA still half-wired; F-023 2 leftover single-layer vias (harmless)
+- [x] Embedded symbols vs stock libraries: 22 of 26 identical pins; CLS6B (R5-019) and SW_MEC_5E (correct for the custom 6 mm footprint) differ
+- [x] Q-R5-6 and Q-R5-7 answers recorded (R5-022, R5-021)
 - **Deliverable:** `PASS3_CONNECTIVITY.md`
+- **Handoffs:** TPA6110A2 SHDN polarity closed here (SLOS314B p2, U3.3 = GND → always on). P2's BOM/value `USB_C31-S-RA-CS2-SMT-BK-T/R` vs its GCT USB4105 footprint → Pass 4. C(B)·230 kΩ vs Ci·Ri start-up rule (SLOS314B eq. 6) and encoder-click pull-ups in firmware → Pass 5. C4 island fix check and the 2 leftover vias → any V6 re-review
 
 ## Pass 4 — Three-way BOM cross-check
 **Status: NOT STARTED**
 - [ ] Full join: 38 BOM lines / 93 designators ↔ 111 sch ↔ 112 pcb ↔ 99 position rows; values and LCSC part numbers vs schematic
 - [ ] R5-009 LEDs (needs Q-R5-3; part is the Würth 150505M173300, R5-019); F-003, F-025, F-026 confirmations
+- [ ] From Pass 3: P2 value/BOM `USB_C31-S-RA-CS2-SMT-BK-T/R` vs the GCT USB4105 16-pin footprint
 - **Deliverable:** `PASS4_BOM.md`
 
 ## Pass 5 — Signal-specific
@@ -61,7 +66,8 @@ Governed by `../SOURCE_OF_TRUTH.md` (§8 for Rev5). Same pass structure as the r
 - [ ] Display SPI bus (CS/DC/RES/SCLK/SD_IN) vs NHD-2.7-12864WDW3 interface requirements and Seed3 pin tolerance
 - [ ] Audio: new output path (U3 → C6/C7 → J5), TPA6110A2 bulk cap (F-031), MAX9814 mic path, run lengths (F-030)
 - [ ] USB FS pair (F-028), MIDI (F-029), SD; confirm no I2C remains (F-027)
-- [ ] From Pass 2: MAX9814 GAIN pin and supply current; TPA6110A2 SHDN tied to GND (polarity); NHD R/W, E, BS0/BS1 straps
+- [ ] From Pass 2: MAX9814 GAIN pin and supply current; NHD R/W, E, BS0/BS1 straps (TPA6110A2 SHDN polarity closed in Pass 3)
+- [ ] From Pass 3: TPA6110A2 start-up rule C(B)·230 kΩ ≥ Ci·Ri (SLOS314B eq. 6) with C4 grounded; encoder clicks rely on internal pull-ups
 - **Deliverable:** `PASS5_SIGNALS.md`
 
 ## Pass 6 — Mechanical & assembly (check against: Gerbers)

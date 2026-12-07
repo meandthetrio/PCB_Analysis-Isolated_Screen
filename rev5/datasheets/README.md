@@ -18,6 +18,7 @@ input: `rev5/`'s design files are listed in `../README.md`.
 | `Cree_CLS6B-FKW_CLD-CT1475-Rev5.pdf` | Cree CLS6B-FKW, CLD-CT1475 rev. 5 | fetched 2026-12-07, https://downloads.cree-led.com/files/ds/h/HB-CLS6B-FKW.pdf | — | The part the schematic names for LED1/LED2, not the fitted part (R5-019) |
 | `Wurth_150505M173300_WL-SFTW.pdf` | Würth Elektronik 150505M173300 WL-SFTW, rev. 003.000 | supplied by the user, 2026-12-07 ("we are using wurth LEDs"; DigiKey 732-12000-ND) | 2022-10-25 | LED1/LED2 as fitted: pinout, ratings, land pattern (R5-019, R5-020, R5-021) |
 | `ST_STM32H750xB_DS12556-Rev8.pdf` | ST STM32H750xB, DS12556 rev. 8 (the Seed3's MCU) | fetched 2026-12-07, https://www.st.com/resource/en/datasheet/stm32h750vb.pdf | 2026-01 | GPIO output current and injection limits (R5-020) |
+| `TI_TPA6110A2_SLOS314B.pdf` | TI TPA6110A2, SLOS314B (rev. March 2011) | fetched 2026-12-07, https://www.ti.com/lit/ds/symlink/tpa6110a2.pdf | 2011-03 | U3: BYPASS pin and C(B) role (R5-003), SHUTDOWN polarity (Pass 3) |
 
 The user also supplied a Cree CLQ6A-FKW datasheet and STEP model on
 2026-12-07. It is not the fitted part and no finding cites it, so it is not
@@ -35,4 +36,5 @@ a27b3aa8822c9df2f05298b36226bf8d76e1a7a5eb1af0b0a5476a37a51d6196  Murata_BLM18_s
 11b4734231c52e3daca92f814a1b5fadc5bf0d67b789daf436bfbda078817a4f  Cree_CLS6B-FKW_CLD-CT1475-Rev5.pdf
 5077c5000992ca3e76143950c1a1356413e499bd00d1b3755dea39acf09cb939  Wurth_150505M173300_WL-SFTW.pdf
 40d31484a7c50adc849c455f7b80f29d6a99dc11e3913f2fd92ef346ece7bb53  ST_STM32H750xB_DS12556-Rev8.pdf
+5d3b999270b0e205ba28f5eb3034a15f960139bf15e82a29c469f82c96612eba  TI_TPA6110A2_SLOS314B.pdf
 ```

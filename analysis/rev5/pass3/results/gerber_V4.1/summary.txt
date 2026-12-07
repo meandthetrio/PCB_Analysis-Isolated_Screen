@@ -1,0 +1,71 @@
+# Pass 3 method B: rev5/prior_V4.1/ManifoldGerbs_V4.1
+objects: F.Cu 865, B.Cu 1280; plated holes 391
+copper islands: F.Cu 215, B.Cu 277
+connected copper pieces (both layers): 131
+
+## Intent = x2: 102 nets with pins; opens 0, shorts 0
+
+## Intent = sch: 100 nets with pins; opens 4, shorts 2
+    OPEN AUDIO_OUT_L: piece with 1 pads: A1.18
+    OPEN AUDIO_OUT_L: piece with 1 pads: C2.1
+    OPEN AUDIO_OUT_R: piece with 1 pads: A1.19
+    OPEN AUDIO_OUT_R: piece with 1 pads: C3.1
+    OPEN HEADPHONE_OUT_L: piece with 2 pads: C6.2 R22.1
+    OPEN HEADPHONE_OUT_L: piece with 1 pads: J5.T
+    OPEN HEADPHONE_OUT_R: piece with 2 pads: C7.2 R23.2
+    OPEN HEADPHONE_OUT_R: piece with 1 pads: J5.R
+    SHORT piece 75: ['AUDIO_OUT_L', 'HEADPHONE_OUT_L']
+    SHORT piece 59: ['AUDIO_OUT_R', 'HEADPHONE_OUT_R']
+    intent pins with no pad flash: ['C29.1', 'C29.2']
+## Pad net attribute vs schematic: 40 differences
+    ('C2.1', 'Net-(C2-Pad1)', 'AUDIO_OUT_L')
+    ('C29.1', None, '/+3V3_A')
+    ('C29.2', None, 'GND')
+    ('C3.1', 'Net-(C3-Pad1)', 'AUDIO_OUT_R')
+    ('ENCL1.MP', 'N/C', None)
+    ('ENCR1.MP', 'N/C', None)
+    ('Headphones1.1', 'AUDIO_OUT_L', None)
+    ('Headphones1.2', 'Net-(C2-Pad1)', None)
+    ('Headphones1.3', 'GND', None)
+    ('Headphones1.4', 'AUDIO_OUT_R', None)
+    ('Headphones1.5', 'Net-(C3-Pad1)', None)
+    ('Headphones1.6', 'GND', None)
+    ('J1.3', 'N/C', None)
+    ('J3.RN', 'N/C', None)
+    ('J3.TN', 'N/C', None)
+    ('J4.RN', 'N/C', None)
+    ('J4.TN', 'N/C', None)
+    ('J5.R', 'AUDIO_OUT_R', 'HEADPHONE_OUT_R')
+    ('J5.RN', 'N/C', None)
+    ('J5.T', 'AUDIO_OUT_L', 'HEADPHONE_OUT_L')
+    ('J5.TN', 'N/C', None)
+    ('J6.RN', 'N/C', None)
+    ('J6.TN', 'N/C', None)
+    ('J7.R', 'HEADPHONE_OUT_R', None)
+    ('J7.RN', 'N/C', None)
+    ('J7.S', 'GND', None)
+    ('J7.T', 'HEADPHONE_OUT_L', None)
+    ('J7.TN', 'N/C', None)
+    ('P2.A10', None, 'unconnected-(P2-RX2--PadA10)')
+    ('P2.A11', None, 'unconnected-(P2-RX2+-PadA11)')
+    ('P2.A2', None, 'unconnected-(P2-TX1+-PadA2)')
+    ('P2.A3', None, 'unconnected-(P2-TX1--PadA3)')
+    ('P2.B10', None, 'unconnected-(P2-RX1--PadB10)')
+    ('P2.B11', None, 'unconnected-(P2-RX1+-PadB11)')
+    ('P2.B2', None, 'unconnected-(P2-TX2+-PadB2)')
+    ('P2.B3', None, 'unconnected-(P2-TX2--PadB3)')
+    ('SW1.', 'N/C', None)
+    ('SW1.3', 'N/C', None)
+    ('TAC_SHIFT_L1.', 'N/C', None)
+    ('TAC_SHIFT_R1.', 'N/C', None)
+
+## Pads with no net (N/C): 17: ENCL1.MP ENCR1.MP J1.3 J3.RN J3.TN J4.RN J4.TN J5.RN J5.TN J6.RN J6.TN J7.RN J7.TN SW1. SW1.3 TAC_SHIFT_L1. TAC_SHIFT_R1.; any sharing copper with a net: []
+
+## Copper pieces with no pad: 0
+
+## GND copper falls into 1 piece(s)
+    piece 1: 88 pads; pour regions 20 (20775.90 mm2); bbox 90.08, 61.60, 254.18, 162.20
+
+## Via flashes: 253; touching nothing else on one layer: 2
+    /LED_2_B at (168.534, 145.743): other objects on F 0, on B 8
+    /LED_2_R at (167.75, 145.9): other objects on F 0, on B 7

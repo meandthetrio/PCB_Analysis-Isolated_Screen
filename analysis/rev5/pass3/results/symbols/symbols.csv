@@ -1,0 +1,27 @@
+lib_id,embedded_name,refs,status,differences
+Amplifier_Audio:MAX9814,Amplifier_Audio:MAX9814,U4,pins identical,
+Amplifier_Audio:TPA6110A2DGN,Amplifier_Audio:TPA6110A2DGN,U3,pins identical,
+Connector:Barrel_Jack,Connector:Barrel_Jack,J1,pins identical,
+Connector:Conn_01x20_Pin,Connector:Conn_01x20_Pin,J8,pins identical,
+Connector:Micro_SD_Card_Det2,Connector:Micro_SD_Card_Det2,P1,pins identical,
+Connector:USB_C_Receptacle,Connector:USB_C_Receptacle,P2,pins identical,
+Connector_Audio:AudioJack3,Connector_Audio:AudioJack3,J3 J4 J5 J6,pins identical,
+Device:C,Device:C,C1 C10 C11 C12 C13 C14 C16 C19 C2 C20 C21 C22 C23 C25 C26 C27 C28 C3 C4 C5 C8 C9,pins identical,
+Device:C_US,Device:C_US,C15 C17 C18 C24 C29 C6 C7,pins identical,
+Device:D_Schottky,Device:D_Schottky,D1 D2 D3 D4 D5,pins identical,
+Device:FerriteBead,Device:FerriteBead,FB2 FB3 FB4 FB5 FB6,pins identical,
+Device:L_Iron,Device:L_Iron,L1,pins identical,
+Device:Microphone_Condenser,Device:Microphone_Condenser,MK1,pins identical,
+Device:R,Device:R,R1 R10 R11 R12 R13 R14 R15 R16 R17 R18 R19 R2 R20 R21 R22 R23 R24 R25 R26 R27 R28 R29 R3 R30 R31 R32 R33 R34 R35 R36 R37 R38 R39 R4 R40 R41 R5 R6 R7 R8 R9,pins identical,
+Device:RotaryEncoder_Switch,Device:RotaryEncoder_Switch,ENCL1 ENCR1,pins identical,
+Isolator:H11L1,Isolator:H11L1,U1,pins identical,
+LED:CLS6B-FKW,CLS6B-FKW_1,LED2,6 pin(s) differ,"pin 1: here ('AR', 'passive') at ('-7.62', '2.54'), stock ('AB', 'passive') at ('-7.62', '-2.54'); pin 2: here ('KR', 'passive') at ('7.62', '2.54'), stock ('KB', 'passive') at ('7.62', '-2.54'); pin 3: here ('AG', 'passive') at ('-7.62', '0'), stock ('AR', 'passive') at ('-7.62', '2.54'); pin 4: here ('KR', 'passive') at ('7.62', '0'), stock ('KR', 'passive') at ('7.62', '2.54'); pin 5: here ('AB', 'passive') at ('-7.62', '-2.54'), stock ('AG', 'passive') at ('-7.62', '0'); pin 6: here ('KB', 'passive') at ('7.62', '-2.54'), stock ('KR', 'passive') at ('7.62', '0')"
+LED:CLS6B-FKW,CLS6B-FKW_2,LED1,6 pin(s) differ,"pin 1: here ('AR', 'passive') at ('-7.62', '2.54'), stock ('AB', 'passive') at ('-7.62', '-2.54'); pin 2: here ('KR', 'passive') at ('7.62', '2.54'), stock ('KB', 'passive') at ('7.62', '-2.54'); pin 3: here ('AG', 'passive') at ('-7.62', '0'), stock ('AR', 'passive') at ('-7.62', '2.54'); pin 4: here ('KR', 'passive') at ('7.62', '0'), stock ('KR', 'passive') at ('7.62', '2.54'); pin 5: here ('AB', 'passive') at ('-7.62', '-2.54'), stock ('AG', 'passive') at ('-7.62', '0'); pin 6: here ('KB', 'passive') at ('7.62', '-2.54'), stock ('KR', 'passive') at ('7.62', '0')"
+MCU_Module:Electrosmith_Daisy_Seed_Rev4,MCU_Module:Electrosmith_Daisy_Seed_Rev4,A1,pins identical,
+Power_Protection:USBLC6-2P6,Power_Protection:USBLC6-2P6,U2,pins identical,
+Regulator_Switching:TPS62172DSG,Regulator_Switching:TPS62172DSG,U6,pins identical,
+Switch:SW_MEC_5E,SW_MEC_5E_1,TAC_SWITCH_1,2 pin(s) differ,"pin 2: here ('A', 'passive') at ('5.08', '2.54'), stock ('2', 'passive') at ('-5.08', '0'); pin 4: here ('2', 'passive') at ('-5.08', '0'), stock ('A', 'passive') at ('5.08', '2.54')"
+Switch:SW_MEC_5E,Switch:SW_MEC_5E,TAC_SWITCH_2,2 pin(s) differ,"pin 2: here ('A', 'passive') at ('5.08', '2.54'), stock ('2', 'passive') at ('-5.08', '0'); pin 4: here ('2', 'passive') at ('-5.08', '0'), stock ('A', 'passive') at ('5.08', '2.54')"
+Switch:SW_Push,Switch:SW_Push,TAC_SHIFT_L1 TAC_SHIFT_R1,pins identical,
+Switch:SW_SPST,Switch:SW_SPST,SW1,pins identical,
+Transistor_BJT:MMBT3904,Transistor_BJT:MMBT3904,Q1 Q2 Q3 Q4 Q5 Q6,pins identical,

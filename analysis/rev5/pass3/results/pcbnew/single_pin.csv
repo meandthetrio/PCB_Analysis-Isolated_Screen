@@ -1,0 +1,25 @@
+side,net,pin,pinfunction,pintype,other_side_net
+schematic,/SWA,P1.10,DET_A,passive,/SWA
+schematic,unconnected-(J8-Pin_15-Pad15),J8.15,Pin_15,passive,unconnected-(J8-Pin_15-Pad15)
+schematic,unconnected-(J8-Pin_18-Pad18),J8.18,Pin_18,passive,unconnected-(J8-Pin_18-Pad18)
+schematic,unconnected-(J8-Pin_3-Pad3),J8.3,Pin_3,passive,unconnected-(J8-Pin_3-Pad3)
+schematic,unconnected-(J8-Pin_9-Pad9),J8.9,Pin_9,passive,unconnected-(J8-Pin_9-Pad9)
+schematic,unconnected-(P2-RX1+-PadB11),P2.B11,RX1+,bidirectional,<no pad>
+schematic,unconnected-(P2-RX1--PadB10),P2.B10,RX1-,bidirectional,<no pad>
+schematic,unconnected-(P2-RX2+-PadA11),P2.A11,RX2+,bidirectional,<no pad>
+schematic,unconnected-(P2-RX2--PadA10),P2.A10,RX2-,bidirectional,<no pad>
+schematic,unconnected-(P2-SBU1-PadA8),P2.A8,SBU1,bidirectional,unconnected-(P2-SBU1-PadA8)
+schematic,unconnected-(P2-SBU2-PadB8),P2.B8,SBU2,bidirectional,unconnected-(P2-SBU2-PadB8)
+schematic,unconnected-(P2-TX1+-PadA2),P2.A2,TX1+,bidirectional,<no pad>
+schematic,unconnected-(P2-TX1--PadA3),P2.A3,TX1-,bidirectional,<no pad>
+schematic,unconnected-(P2-TX2+-PadB2),P2.B2,TX2+,bidirectional,<no pad>
+schematic,unconnected-(P2-TX2--PadB3),P2.B3,TX2-,bidirectional,<no pad>
+schematic,unconnected-(U1-Pad3),U1.3,,no_connect,unconnected-(U1-Pad3)
+pcb,/SWA,P1.10,DET_A,passive,/SWA
+pcb,unconnected-(J8-Pin_15-Pad15),J8.15,Pin_15,passive,unconnected-(J8-Pin_15-Pad15)
+pcb,unconnected-(J8-Pin_18-Pad18),J8.18,Pin_18,passive,unconnected-(J8-Pin_18-Pad18)
+pcb,unconnected-(J8-Pin_3-Pad3),J8.3,Pin_3,passive,unconnected-(J8-Pin_3-Pad3)
+pcb,unconnected-(J8-Pin_9-Pad9),J8.9,Pin_9,passive,unconnected-(J8-Pin_9-Pad9)
+pcb,unconnected-(P2-SBU1-PadA8),P2.A8,SBU1,bidirectional,unconnected-(P2-SBU1-PadA8)
+pcb,unconnected-(P2-SBU2-PadB8),P2.B8,SBU2,bidirectional,unconnected-(P2-SBU2-PadB8)
+pcb,unconnected-(U1-Pad3),U1.3,,no_connect,unconnected-(U1-Pad3)

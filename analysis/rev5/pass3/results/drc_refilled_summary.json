@@ -1,0 +1,41 @@
+{
+ "kicad_version": "9.0.9",
+ "note": "KiCad DRC of a scratch copy of rev5/WavetableController.kicad_pcb after pcbnew ZONE_FILLER refilled every zone; Trey's own rule settings",
+ "unconnected_items": [
+  {
+   "description": "Missing connection between items",
+   "items": [
+    {
+     "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+     "pos": {
+      "x": 267.0,
+      "y": 51.25
+     },
+     "uuid": "832b3355-65eb-4352-8565-b0c3be81c54c"
+    },
+    {
+     "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+     "pos": {
+      "x": 267.0,
+      "y": 51.25
+     },
+     "uuid": "832b3355-65eb-4352-8565-b0c3be81c54c"
+    }
+   ],
+   "severity": "error",
+   "type": "unconnected_items"
+  }
+ ],
+ "violation_counts": {
+  "clearance": 17,
+  "copper_edge_clearance": 5,
+  "drill_out_of_range": 2,
+  "lib_footprint_issues": 17,
+  "lib_footprint_mismatch": 75,
+  "silk_edge_clearance": 43,
+  "silk_over_copper": 199,
+  "silk_overlap": 199,
+  "starved_thermal": 10,
+  "via_dangling": 2
+ }
+}

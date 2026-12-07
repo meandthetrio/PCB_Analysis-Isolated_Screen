@@ -1,0 +1,432 @@
+{
+ "sch_symbols": 111,
+ "sch_nets": 115,
+ "sch_pins": 373,
+ "pcb_footprints": 112,
+ "pcb_nets": 107,
+ "pcb_pads": 377,
+ "sym_not_on_pcb": [],
+ "fp_not_in_sch": [
+  "REF**"
+ ],
+ "unnumbered_pads": [
+  [
+   "TAC_SHIFT_L1",
+   "",
+   [
+    109.75,
+    69.175
+   ]
+  ],
+  [
+   "TAC_SHIFT_L1",
+   "",
+   [
+    102.75,
+    69.175
+   ]
+  ],
+  [
+   "TAC_SHIFT_R1",
+   "",
+   [
+    242.0,
+    69.175
+   ]
+  ],
+  [
+   "TAC_SHIFT_R1",
+   "",
+   [
+    235.0,
+    69.175
+   ]
+  ],
+  [
+   "SW1",
+   "",
+   [
+    133.5,
+    62.76
+   ]
+  ],
+  [
+   "SW1",
+   "",
+   [
+    137.95,
+    62.76
+   ]
+  ]
+ ],
+ "pin_status": {
+  "same": 365,
+  "pcb only": 12,
+  "schematic only": 8
+ },
+ "pin_mismatch": [],
+ "sch_only_pins": [
+  "P2.A10",
+  "P2.A11",
+  "P2.A2",
+  "P2.A3",
+  "P2.B10",
+  "P2.B11",
+  "P2.B2",
+  "P2.B3"
+ ],
+ "pcb_only_pads": [
+  "ENCL1.MP",
+  "ENCR1.MP",
+  "J1.3",
+  "J3.RN",
+  "J3.TN",
+  "J4.RN",
+  "J4.TN",
+  "J5.RN",
+  "J5.TN",
+  "J6.RN",
+  "J6.TN",
+  "SW1.3"
+ ],
+ "sch_nets_split_on_pcb": [],
+ "pcb_nets_merging_sch_nets": [],
+ "single_pin_sch": [
+  "/SWA",
+  "unconnected-(J8-Pin_15-Pad15)",
+  "unconnected-(J8-Pin_18-Pad18)",
+  "unconnected-(J8-Pin_3-Pad3)",
+  "unconnected-(J8-Pin_9-Pad9)",
+  "unconnected-(P2-RX1+-PadB11)",
+  "unconnected-(P2-RX1--PadB10)",
+  "unconnected-(P2-RX2+-PadA11)",
+  "unconnected-(P2-RX2--PadA10)",
+  "unconnected-(P2-SBU1-PadA8)",
+  "unconnected-(P2-SBU2-PadB8)",
+  "unconnected-(P2-TX1+-PadA2)",
+  "unconnected-(P2-TX1--PadA3)",
+  "unconnected-(P2-TX2+-PadB2)",
+  "unconnected-(P2-TX2--PadB3)",
+  "unconnected-(U1-Pad3)"
+ ],
+ "single_pin_pcb": [
+  "/SWA",
+  "unconnected-(J8-Pin_15-Pad15)",
+  "unconnected-(J8-Pin_18-Pad18)",
+  "unconnected-(J8-Pin_3-Pad3)",
+  "unconnected-(J8-Pin_9-Pad9)",
+  "unconnected-(P2-SBU1-PadA8)",
+  "unconnected-(P2-SBU2-PadB8)",
+  "unconnected-(U1-Pad3)"
+ ],
+ "nets_with_copper": 107,
+ "opens": [
+  [
+   "GND",
+   [
+    [
+     "A1.20",
+     "A1.40",
+     "C1.2",
+     "C10.1",
+     "C13.1",
+     "C14.2",
+     "C15.2",
+     "C16.2",
+     "C17.2",
+     "C18.2",
+     "C19.1",
+     "C20.1",
+     "C21.1",
+     "C22.1",
+     "C23.1",
+     "C24.2",
+     "C25.2",
+     "C26.2",
+     "C27.1",
+     "C28.1",
+     "C29.2",
+     "C5.2",
+     "C8.1",
+     "C9.1",
+     "D4.2",
+     "D5.2",
+     "ENCL1.C",
+     "ENCL1.S2",
+     "ENCR1.C",
+     "ENCR1.S2",
+     "J3.S",
+     "J4.R",
+     "J4.S",
+     "J5.S",
+     "J6.S",
+     "J8.1",
+     "J8.10",
+     "J8.11",
+     "J8.12",
+     "J8.13",
+     "J8.14",
+     "J8.19",
+     "J8.20",
+     "J8.5",
+     "J8.6",
+     "MK1.1",
+     "P1.11",
+     "P1.6",
+     "P1.9",
+     "P2.A1",
+     "P2.A12",
+     "P2.B1",
+     "P2.B12",
+     "P2.S1",
+     "Q1.2",
+     "Q2.2",
+     "Q3.2",
+     "Q4.2",
+     "Q5.2",
+     "Q6.2",
+     "R16.2",
+     "R17.2",
+     "R18.1",
+     "R22.2",
+     "R23.1",
+     "TAC_SHIFT_L1.1",
+     "TAC_SHIFT_R1.1",
+     "TAC_SWITCH_1.2",
+     "TAC_SWITCH_1.3",
+     "TAC_SWITCH_2.2",
+     "TAC_SWITCH_2.3",
+     "U1.5",
+     "U2.2",
+     "U3.2",
+     "U3.3",
+     "U3.9",
+     "U4.11",
+     "U4.15",
+     "U4.4",
+     "U4.7",
+     "U4.9",
+     "U6.1",
+     "U6.4",
+     "U6.5",
+     "U6.9"
+    ],
+    [
+     "C4.2"
+    ]
+   ]
+  ]
+ ],
+ "floating_groups": [],
+ "gnd_zone_islands": [
+  [
+   "GND zone island F.Cu #0",
+   88.25,
+   "232.40,99.88,236.10,124.85",
+   85
+  ],
+  [
+   "GND zone island F.Cu #1",
+   6656.88,
+   "90.08,61.60,254.18,162.20",
+   85
+  ],
+  [
+   "GND zone island F.Cu #2",
+   809.36,
+   "91.65,104.65,130.60,161.45",
+   85
+  ],
+  [
+   "GND zone island F.Cu #3",
+   0.88,
+   "161.93,145.68,163.55,146.85",
+   85
+  ],
+  [
+   "GND zone island F.Cu #4",
+   33.02,
+   "163.89,144.10,181.20,146.85",
+   85
+  ],
+  [
+   "GND zone island F.Cu #5",
+   1.02,
+   "161.78,144.10,163.55,145.34",
+   85
+  ],
+  [
+   "GND zone island F.Cu #6",
+   11.97,
+   "132.66,136.42,135.87,144.19",
+   85
+  ],
+  [
+   "GND zone island F.Cu #7",
+   44.36,
+   "160.40,133.40,186.14,136.73",
+   85
+  ],
+  [
+   "GND zone island F.Cu #8",
+   271.45,
+   "181.67,81.43,189.50,124.85",
+   85
+  ],
+  [
+   "GND zone island F.Cu #9",
+   259.81,
+   "189.29,104.65,203.10,124.85",
+   85
+  ],
+  [
+   "GND zone island F.Cu #10",
+   926.11,
+   "100.96,72.90,154.10,103.35",
+   85
+  ],
+  [
+   "GND zone island F.Cu #11",
+   437.36,
+   "156.90,81.43,177.83,103.35",
+   85
+  ],
+  [
+   "GND zone island B.Cu #0",
+   4.38,
+   "132.66,132.71,134.85,136.08",
+   85
+  ],
+  [
+   "GND zone island B.Cu #1",
+   24.08,
+   "232.40,96.94,245.30,99.62",
+   85
+  ],
+  [
+   "GND zone island B.Cu #2",
+   12582.25,
+   "90.08,61.60,254.18,162.20",
+   85
+  ],
+  [
+   "GND zone island B.Cu #3",
+   1.11,
+   "115.63,160.92,117.48,162.20",
+   85
+  ],
+  [
+   "GND zone island B.Cu #4",
+   4.6,
+   "212.33,152.85,215.80,157.11",
+   1
+  ]
+ ],
+ "gnd_groups": [
+  [
+   "A1.20",
+   "A1.40",
+   "C1.2",
+   "C10.1",
+   "C13.1",
+   "C14.2",
+   "C15.2",
+   "C16.2",
+   "C17.2",
+   "C18.2",
+   "C19.1",
+   "C20.1",
+   "C21.1",
+   "C22.1",
+   "C23.1",
+   "C24.2",
+   "C25.2",
+   "C26.2",
+   "C27.1",
+   "C28.1",
+   "C29.2",
+   "C5.2",
+   "C8.1",
+   "C9.1",
+   "D4.2",
+   "D5.2",
+   "ENCL1.C",
+   "ENCL1.S2",
+   "ENCR1.C",
+   "ENCR1.S2",
+   "J3.S",
+   "J4.R",
+   "J4.S",
+   "J5.S",
+   "J6.S",
+   "J8.1",
+   "J8.10",
+   "J8.11",
+   "J8.12",
+   "J8.13",
+   "J8.14",
+   "J8.19",
+   "J8.20",
+   "J8.5",
+   "J8.6",
+   "MK1.1",
+   "P1.11",
+   "P1.6",
+   "P1.9",
+   "P2.A1",
+   "P2.A12",
+   "P2.B1",
+   "P2.B12",
+   "P2.S1",
+   "Q1.2",
+   "Q2.2",
+   "Q3.2",
+   "Q4.2",
+   "Q5.2",
+   "Q6.2",
+   "R16.2",
+   "R17.2",
+   "R18.1",
+   "R22.2",
+   "R23.1",
+   "TAC_SHIFT_L1.1",
+   "TAC_SHIFT_R1.1",
+   "TAC_SWITCH_1.2",
+   "TAC_SWITCH_1.3",
+   "TAC_SWITCH_2.2",
+   "TAC_SWITCH_2.3",
+   "U1.5",
+   "U2.2",
+   "U3.2",
+   "U3.3",
+   "U3.9",
+   "U4.11",
+   "U4.15",
+   "U4.4",
+   "U4.7",
+   "U4.9",
+   "U6.1",
+   "U6.4",
+   "U6.5",
+   "U6.9"
+  ],
+  [
+   "C4.2"
+  ]
+ ],
+ "vias": 249,
+ "vias_one_layer": [
+  [
+   "/LED_2_R",
+   "via@167.750,145.900",
+   "B.Cu",
+   "F.Cu:  | B.Cu: track 0.20"
+  ],
+  [
+   "/LED_2_B",
+   "via@168.534,145.743",
+   "B.Cu",
+   "F.Cu:  | B.Cu: track 0.20"
+  ]
+ ]
+}

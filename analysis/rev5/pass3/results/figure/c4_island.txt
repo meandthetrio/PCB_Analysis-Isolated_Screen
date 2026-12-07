@@ -1,0 +1,6 @@
+## V5 (Rev5, next build)
+C4.2 sits on a GND pour island of 4.60 mm2, bbox (212.33, 152.85)-(215.80, 157.11)
+copper within 0.8 mm of the island: AUDIO_OUT_L pad C2.1; AUDIO_OUT_L track 0.20 mm; AUDIO_OUT_R pad C3.1; AUDIO_OUT_R track 0.30 mm; Net-(U3-BYPASS) pad C4.1; Net-(U3-BYPASS) pad U3.1; Net-(U3-BYPASS) track 0.20 mm
+a 0.6 mm GND via fits inside the island over F.Cu GND pour: 0.38 mm2 of room, e.g. at (212.83, 155.36)
+## V4.1 (built boards)
+C4.2 reaches the GND pour piece of 12789 mm2 (the main pour): no small island

@@ -1,0 +1,29 @@
+# zones refilled in memory and saved to WavetableController.kicad_pcb
+# Pass 3 method A: WavetableController.kicad_pcb + schematic netlist
+schematic: 111 symbols, 115 nets, 373 pins
+pcb: 112 footprints, 107 nets on pads, 377 numbered pads (+6 unnumbered copper pads)
+symbols not on pcb: []; footprints not in schematic: ['REF**']
+
+## Pin-level: {'same': 365, 'pcb only': 12, 'schematic only': 8}
+  schematic-only pins: ['P2.A10', 'P2.A11', 'P2.A2', 'P2.A3', 'P2.B10', 'P2.B11', 'P2.B2', 'P2.B3']
+  pcb-only pads: ['ENCL1.MP', 'ENCR1.MP', 'J1.3', 'J3.RN', 'J3.TN', 'J4.RN', 'J4.TN', 'J5.RN', 'J5.TN', 'J6.RN', 'J6.TN', 'SW1.3']
+## Partition: schematic nets carried by >1 pcb net: []; pcb nets spanning >1 schematic net: []
+## Single-pin nets: schematic 16, pcb 8: ['/SWA', 'unconnected-(J8-Pin_15-Pad15)', 'unconnected-(J8-Pin_18-Pad18)', 'unconnected-(J8-Pin_3-Pad3)', 'unconnected-(J8-Pin_9-Pad9)', 'unconnected-(P2-SBU1-PadA8)', 'unconnected-(P2-SBU2-PadB8)', 'unconnected-(U1-Pad3)']
+
+## Copper groups (refilled): 107 nets with copper
+  nets whose pads sit in more than one copper group (opens): 1
+    GND group 0: 85 pads: A1.20 A1.40 C1.2 C10.1 C13.1 C14.2 C15.2 C16.2 C17.2 C18.2 C19.1 C20.1 ...
+    GND group 1: 1 pads: C4.2
+  copper groups with no pad: 0
+
+## GND: 2 copper group(s); zone islands per layer: Counter({'F.Cu': 12, 'B.Cu': 5})
+    smallest islands: ['GND zone island F.Cu #3', 0.88, '161.93,145.68,163.55,146.85', 85]
+    smallest islands: ['GND zone island F.Cu #5', 1.02, '161.78,144.10,163.55,145.34', 85]
+    smallest islands: ['GND zone island B.Cu #3', 1.11, '115.63,160.92,117.48,162.20', 85]
+    smallest islands: ['GND zone island B.Cu #0', 4.38, '132.66,132.71,134.85,136.08', 85]
+    smallest islands: ['GND zone island B.Cu #4', 4.6, '212.33,152.85,215.80,157.11', 1]
+    smallest islands: ['GND zone island F.Cu #6', 11.97, '132.66,136.42,135.87,144.19', 85]
+
+## Vias: 249; connected on fewer than two layers: 2
+    /LED_2_R via@167.750,145.900 connected on B.Cu (F.Cu:  | B.Cu: track 0.20)
+    /LED_2_B via@168.534,145.743 connected on B.Cu (F.Cu:  | B.Cu: track 0.20)

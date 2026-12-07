@@ -19,8 +19,10 @@ Start here: **`FINAL_REPORT.md`** — the tiered red-flag summary, including the
 - `rev5/PASS1_FAB_CONSTRAINTS.md` — Rev5 fab limits vs JLCPCB, with a built-V4.1 column
 - `rev5/pass1/` — Pass 1 scripts (JLCPCB DRC rule files, pcbnew extraction, Gerber verifier, cross-check; `run_pass1.sh` rebuilds all) and `results/` (DRC JSON, CSV tables, cross-check)
 - `rev5/PASS2_POWER.md` — Rev5 power distribution: rail map, U6 buck, LED drive (Würth 150505M173300), input budget, copper, decoupling, GND thermals
+- `rev5/PASS3_CONNECTIVITY.md` — Rev5 connectivity: schematic vs pcb pin by pin, copper opens/shorts/islands (C4 has no ground, R5-003), ERC dispositions, symbol-vs-library pins
 - `rev5/gerber_x2.py` — shared Gerber X2 / Excellon parser used by the Pass 1 and Pass 2 Gerber scripts
 - `rev5/pass2/` — Pass 2 scripts (`pass2_power.py` pcbnew + schematic, `pass2_gerber.py` Gerber re-measure, `pass2_crosscheck.py`; `run_pass2.sh` rebuilds all) and `results/` (rail map, copper paths, decoupling, thermals, LED drive, input budget, cross-check)
+- `rev5/pass3/` — Pass 3 scripts (`pass3_pcb.py` pcbnew + netlist, `pass3_gerber.py` merged-copper connectivity from Gerbers, `pass3_symbols.py`, `pass3_c4_figure.py`, `pass3_crosscheck.py`; `run_pass3.sh` rebuilds all) and `results/` (pin nets, copper groups/pieces, vias, symbols, C4 figure, cross-check)
 
 ## Data files (derived, machine-generated)
 Extracted from the fabbed Gerbers, with net names assigned by geometrically cross-referencing copper connectivity against the schematic netlist (anchored at Daisy Seed pins). Net attribution is inferred, not authoritative — `island_*` entries are copper the matcher could not identify.
