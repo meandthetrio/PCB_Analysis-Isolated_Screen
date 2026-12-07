@@ -1,0 +1,16 @@
+net,layer,segments,length_mm
+/+3V3_A,B.Cu,3,4.833
+/USART1_TX,F.Cu,3,5.893
+/USB_IN_MCU_N,B.Cu,2,1.128
+/USB_IN_N,B.Cu,3,3.106
+GND,B.Cu,16,14.395
+Net-(U4-BIAS),B.Cu,2,2.376
+Net-(U4-CG),B.Cu,2,4.066
+Net-(U4-CT),B.Cu,3,6.439
+Net-(U4-MICBIAS),B.Cu,8,6.701
+Net-(U4-MICIN),B.Cu,4,2.49
+Net-(U4-MICIN),F.Cu,1,1.55
+Net-(U4-MICOUT),B.Cu,3,4.004
+Net-(U4-TH),B.Cu,9,5.986
+Net-(U4-VDD),B.Cu,8,10.152
+Net-(U4-VDD),F.Cu,1,1.75

@@ -1,0 +1,2146 @@
+layer,kind,net,item,edge_gap_mm
+F.Cu,pad,,SW1.,0.4105
+F.Cu,pad,,SW1.,0.4105
+B.Cu,pad,,SW1.,0.4105
+B.Cu,pad,,SW1.,0.4105
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,0.451
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,0.451
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,0.451
+F.Cu,zone,GND,zone GND F.Cu,0.5005
+B.Cu,zone,GND,zone GND B.Cu,0.5005
+B.Cu,zone,GND,zone GND B.Cu,0.5005
+B.Cu,track,Net-(U3-VO2),track 0.30mm B.Cu,0.6694
+B.Cu,track,Net-(U3-VO2),track 0.30mm B.Cu,0.6694
+B.Cu,track,Net-(U3-VO2),track 0.30mm B.Cu,0.7754
+F.Cu,pad,GND,P2.S1,1.0
+F.Cu,pad,GND,P2.S1,1.0
+B.Cu,pad,GND,P2.S1,1.0
+B.Cu,pad,GND,P2.S1,1.0
+F.Cu,pad,/+3V3_A,A1.21,1.1
+F.Cu,pad,/ENCL_CLICK,A1.22,1.1
+F.Cu,pad,/TAC_SHIFT_L,A1.23,1.1
+F.Cu,pad,/LED_2_R,A1.24,1.1
+F.Cu,pad,/LED_1_B,A1.25,1.1
+F.Cu,pad,/LED_1_G,A1.26,1.1
+F.Cu,pad,/LED_1_R,A1.27,1.1
+F.Cu,pad,/DC_SPI,A1.28,1.1
+F.Cu,pad,/ENCR_CLICK,A1.29,1.1
+F.Cu,pad,/LED_2_B,A1.30,1.1
+F.Cu,pad,/LED_2_G,A1.31,1.1
+F.Cu,pad,/ENCL_B,A1.32,1.1
+F.Cu,pad,/ENCL_A,A1.33,1.1
+F.Cu,pad,/TAC_SWITCH_1,A1.34,1.1
+F.Cu,pad,/TAC_SWITCH_2,A1.35,1.1
+F.Cu,pad,/USB_IN_MCU_N,A1.36,1.1
+F.Cu,pad,/USB_IN_MCU_P,A1.37,1.1
+F.Cu,pad,/+3V3_D,A1.38,1.1
+F.Cu,pad,/DSY_VIN,A1.39,1.1
+F.Cu,pad,GND,A1.40,1.1
+B.Cu,pad,/+3V3_A,A1.21,1.1
+B.Cu,pad,/ENCL_CLICK,A1.22,1.1
+B.Cu,pad,/TAC_SHIFT_L,A1.23,1.1
+B.Cu,pad,/LED_2_R,A1.24,1.1
+B.Cu,pad,/LED_1_B,A1.25,1.1
+B.Cu,pad,/LED_1_G,A1.26,1.1
+B.Cu,pad,/LED_1_R,A1.27,1.1
+B.Cu,pad,/DC_SPI,A1.28,1.1
+B.Cu,pad,/ENCR_CLICK,A1.29,1.1
+B.Cu,pad,/LED_2_B,A1.30,1.1
+B.Cu,pad,/LED_2_G,A1.31,1.1
+B.Cu,pad,/ENCL_B,A1.32,1.1
+B.Cu,pad,/ENCL_A,A1.33,1.1
+B.Cu,pad,/TAC_SWITCH_1,A1.34,1.1
+B.Cu,pad,/TAC_SWITCH_2,A1.35,1.1
+B.Cu,pad,/USB_IN_MCU_N,A1.36,1.1
+B.Cu,pad,/USB_IN_MCU_P,A1.37,1.1
+B.Cu,pad,/+3V3_D,A1.38,1.1
+B.Cu,pad,/DSY_VIN,A1.39,1.1
+B.Cu,pad,GND,A1.40,1.1
+F.Cu,zone,GND,zone GND F.Cu,1.2515
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,1.2694
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,1.2694
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,1.2694
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,1.2694
+B.Cu,track,Net-(U3-VO2),track 0.30mm B.Cu,1.55
+B.Cu,track,Net-(U3-VO2),track 0.30mm B.Cu,1.55
+B.Cu,track,Net-(U3-VO2),track 0.30mm B.Cu,1.55
+F.Cu,track,/+3V3_A,track 0.50mm F.Cu,1.7
+F.Cu,track,/DSY_VIN,track 0.50mm F.Cu,1.7
+F.Cu,track,/ENCL_CLICK,track 0.30mm F.Cu,1.8
+F.Cu,track,/USB_IN_MCU_N,track 0.30mm F.Cu,1.8
+F.Cu,track,/USB_IN_MCU_P,track 0.30mm F.Cu,1.8
+F.Cu,track,/TAC_SHIFT_L,track 0.30mm F.Cu,1.8
+B.Cu,track,/ENCR_CLICK,track 0.30mm B.Cu,1.8
+B.Cu,track,/TAC_SWITCH_1,track 0.30mm B.Cu,1.8
+B.Cu,track,/ENCL_A,track 0.30mm B.Cu,1.8
+B.Cu,track,/ENCL_B,track 0.30mm B.Cu,1.8
+B.Cu,track,/DC_SPI,track 0.30mm B.Cu,1.8
+B.Cu,pad,/SWA,P1.10,1.8144
+B.Cu,pad,GND,P1.11,1.8144
+B.Cu,pad,GND,P1.11,1.8144
+F.Cu,track,/LED_1_R,track 0.20mm F.Cu,1.85
+F.Cu,track,/LED_1_B,track 0.20mm F.Cu,1.85
+F.Cu,track,/TAC_SWITCH_2,track 0.20mm F.Cu,1.85
+F.Cu,track,/LED_1_G,track 0.20mm F.Cu,1.85
+F.Cu,track,/LED_2_G,track 0.20mm F.Cu,1.85
+F.Cu,track,/LED_2_R,track 0.20mm F.Cu,1.85
+F.Cu,track,/LED_2_B,track 0.20mm F.Cu,1.85
+F.Cu,via,/+3V3_D,"via @(91.750,149.750)",1.8694
+B.Cu,via,/+3V3_D,"via @(91.750,149.750)",1.8694
+B.Cu,track,/ENCR_CLICK,track 0.30mm B.Cu,1.95
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,2.0194
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,2.0194
+B.Cu,track,Net-(U3-VO2),track 0.30mm B.Cu,2.06
+B.Cu,track,Net-(U3-VO2),track 0.30mm B.Cu,2.0779
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,2.0944
+B.Cu,track,Net-(U3-VO2),track 0.30mm B.Cu,2.125
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,2.2806
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,2.2806
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,2.2806
+B.Cu,pad,Net-(U3-IN2-),R15.1,2.475
+B.Cu,pad,Net-(U3-VO2),R15.2,2.475
+B.Cu,pad,Net-(U3-IN2-),U3.4,2.695
+B.Cu,pad,Net-(U3-VO2),U3.5,2.695
+B.Cu,track,/+5V_USB,track 0.30mm B.Cu,2.75
+B.Cu,track,/+5V_USB,track 0.30mm B.Cu,2.75
+B.Cu,track,/+5V_USB,track 0.30mm B.Cu,2.75
+B.Cu,track,Net-(U3-IN2-),track 0.20mm B.Cu,2.845
+B.Cu,track,Net-(U3-IN2-),track 0.20mm B.Cu,2.845
+B.Cu,track,Net-(U3-IN2-),track 0.20mm B.Cu,2.85
+B.Cu,pad,GND,P1.9,2.9144
+B.Cu,pad,GND,U3.9,2.975
+F.Cu,via,/+3V3_D,"via @(251.250,96.250)",3.1306
+B.Cu,via,/+3V3_D,"via @(251.250,96.250)",3.1306
+B.Cu,pad,/+3V3_A,C5.1,3.1758
+B.Cu,track,/+5V_USB,track 0.30mm B.Cu,3.25
+B.Cu,track,/+5V_USB,track 0.30mm B.Cu,3.251
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,3.2806
+F.Cu,via,/+3V3_A,"via @(187.750,159.074)",3.3258
+F.Cu,via,/+3V3_A,"via @(197.750,159.074)",3.3258
+B.Cu,via,/+3V3_A,"via @(187.750,159.074)",3.3258
+B.Cu,via,/+3V3_A,"via @(197.750,159.074)",3.3258
+B.Cu,pad,GND,U3.3,3.345
+B.Cu,pad,/+3V3_A,U3.6,3.345
+F.Cu,via,/+3V3_D,"via @(93.250,95.750)",3.3694
+F.Cu,via,/+3V3_D,"via @(93.250,101.250)",3.3694
+B.Cu,via,/+3V3_D,"via @(93.250,95.750)",3.3694
+B.Cu,via,/+3V3_D,"via @(93.250,101.250)",3.3694
+F.Cu,track,/+3V3_A,track 0.50mm F.Cu,3.3758
+F.Cu,track,/+3V3_A,track 0.50mm F.Cu,3.3758
+B.Cu,track,/+3V3_A,track 0.50mm B.Cu,3.3758
+B.Cu,track,/+3V3_A,track 0.50mm B.Cu,3.3758
+F.Cu,via,/+3V3_D,"via @(251.000,101.000)",3.3806
+B.Cu,via,/+3V3_D,"via @(251.000,101.000)",3.3806
+B.Cu,pad,GND,C27.1,3.4444
+B.Cu,pad,/+3V3_D,C27.2,3.4444
+B.Cu,track,GND,track 0.30mm B.Cu,3.445
+B.Cu,track,/+3V3_A,track 0.30mm B.Cu,3.445
+B.Cu,track,/+3V3_A,track 0.20mm B.Cu,3.495
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,3.5194
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,3.5194
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,3.5194
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,3.5194
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,3.5194
+B.Cu,pad,Net-(U3-VO2),C7.1,3.5306
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,3.5306
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,3.5306
+F.Cu,pad,GND,J3.S,3.55
+F.Cu,pad,GND,J4.S,3.55
+F.Cu,pad,GND,J6.S,3.55
+B.Cu,pad,GND,J3.S,3.55
+B.Cu,pad,GND,J4.S,3.55
+B.Cu,pad,GND,J6.S,3.55
+B.Cu,pad,Net-(D2-A),J1.1,3.55
+B.Cu,pad,Net-(SW1-A),J1.2,3.55
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,3.567
+B.Cu,track,/+3V3_A,track 0.10mm B.Cu,3.5758
+F.Cu,pad,GND,J5.S,3.6
+B.Cu,pad,GND,J5.S,3.6
+B.Cu,pad,/+3V3_D,R7.1,3.6944
+B.Cu,pad,/SD_D1,R7.2,3.6944
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,3.7694
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,3.7694
+B.Cu,track,GND,track 0.30mm B.Cu,3.77
+B.Cu,pad,/SD_D1,P1.8,3.8644
+F.Cu,via,/SD_D1,"via @(93.750,147.000)",3.8694
+B.Cu,via,/SD_D1,"via @(93.750,147.000)",3.8694
+F.Cu,via,/SD_D1,"via @(93.795,142.250)",3.9144
+B.Cu,via,/SD_D1,"via @(93.795,142.250)",3.9144
+F.Cu,track,/DSY_VIN,track 0.50mm F.Cu,3.95
+F.Cu,pad,GND,TAC_SHIFT_R1.1,3.975
+F.Cu,pad,/TAC_SHIFT_R,TAC_SHIFT_R1.2,3.975
+B.Cu,pad,GND,TAC_SHIFT_R1.1,3.975
+B.Cu,pad,/TAC_SHIFT_R,TAC_SHIFT_R1.2,3.975
+B.Cu,pad,Net-(C3-Pad2),R13.1,3.975
+B.Cu,pad,Net-(U3-IN2-),R13.2,3.975
+B.Cu,track,/DC_SPI,track 0.30mm B.Cu,3.99
+B.Cu,pad,GND,U3.2,3.995
+B.Cu,pad,Net-(U3-VO1),U3.7,3.995
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,4.0194
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,4.0194
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,4.0306
+B.Cu,track,/SD_D1,track 0.30mm B.Cu,4.0644
+B.Cu,track,/SD_D1,track 0.30mm B.Cu,4.0644
+B.Cu,track,/SD_D1,track 0.30mm B.Cu,4.0644
+F.Cu,track,/SD_D1,track 0.20mm F.Cu,4.0694
+B.Cu,track,/SD_D1,track 0.20mm B.Cu,4.0694
+B.Cu,track,/SD_D1,track 0.20mm B.Cu,4.0694
+B.Cu,track,GND,track 0.30mm B.Cu,4.095
+B.Cu,track,Net-(U3-VO1),track 0.30mm B.Cu,4.095
+B.Cu,track,Net-(U3-VO1),track 0.30mm B.Cu,4.095
+F.Cu,pad,GND,TAC_SHIFT_L1.1,4.225
+F.Cu,pad,/TAC_SHIFT_L,TAC_SHIFT_L1.2,4.225
+B.Cu,pad,Net-(U4-MICOUT),C12.1,4.225
+B.Cu,pad,AUDIO_MIC_IN_R,C12.2,4.225
+B.Cu,pad,GND,TAC_SHIFT_L1.1,4.225
+B.Cu,pad,/TAC_SHIFT_L,TAC_SHIFT_L1.2,4.225
+B.Cu,track,/USB_IN_N,track 0.30mm B.Cu,4.25
+B.Cu,track,/USB_IN_N,track 0.30mm B.Cu,4.25
+B.Cu,track,/USB_IN_N,track 0.30mm B.Cu,4.25
+B.Cu,track,Net-(D2-A),track 0.50mm B.Cu,4.3
+B.Cu,track,Net-(SW1-A),track 0.50mm B.Cu,4.3
+B.Cu,track,/DC_SPI,track 0.30mm B.Cu,4.3
+B.Cu,track,/DC_SPI,track 0.30mm B.Cu,4.3
+B.Cu,track,Net-(C3-Pad2),track 0.20mm B.Cu,4.35
+B.Cu,track,Net-(C3-Pad2),track 0.20mm B.Cu,4.3578
+F.Cu,via,/DC_SPI,"via @(162.750,158.000)",4.4
+B.Cu,via,/DC_SPI,"via @(162.750,158.000)",4.4
+B.Cu,pad,Net-(U3-VO1),R14.2,4.475
+B.Cu,track,/USB_IN_N,track 0.30mm B.Cu,4.5
+B.Cu,track,/USB_IN_N,track 0.30mm B.Cu,4.5
+F.Cu,track,/DC_SPI,track 0.30mm F.Cu,4.55
+F.Cu,track,/DC_SPI,track 0.30mm F.Cu,4.55
+B.Cu,track,/+5V_USB,track 0.30mm B.Cu,4.5667
+B.Cu,track,AUDIO_MIC_IN_R,track 0.20mm B.Cu,4.6
+F.Cu,via,/SD_D1,"via @(94.500,138.000)",4.6194
+B.Cu,via,/SD_D1,"via @(94.500,138.000)",4.6194
+B.Cu,pad,Net-(U3-BYPASS),U3.1,4.645
+B.Cu,pad,Net-(U3-IN1-),U3.8,4.645
+B.Cu,track,Net-(U4-MICOUT),track 0.10mm B.Cu,4.65
+F.Cu,track,/TAC_SHIFT_R,track 0.30mm F.Cu,4.675
+B.Cu,pad,/+3V3_A,FB2.1,4.725
+B.Cu,track,Net-(U3-VO1),track 0.30mm B.Cu,4.725
+B.Cu,track,Net-(U3-VO1),track 0.30mm B.Cu,4.725
+B.Cu,pad,GND,C5.2,4.7258
+F.Cu,track,/SD_D1,track 0.30mm F.Cu,4.7694
+B.Cu,track,Net-(U3-IN1-),track 0.20mm B.Cu,4.795
+B.Cu,track,Net-(U3-BYPASS),track 0.20mm B.Cu,4.795
+B.Cu,track,/ENCR_CLICK,track 0.30mm B.Cu,4.8
+B.Cu,track,/+5V_USB,track 0.30mm B.Cu,4.8177
+B.Cu,track,Net-(U3-BYPASS),track 0.20mm B.Cu,4.86
+F.Cu,track,/TAC_SHIFT_L,track 0.30mm F.Cu,4.925
+F.Cu,track,/DSY_VIN,track 0.50mm F.Cu,4.95
+F.Cu,track,/DSY_VIN,track 0.50mm F.Cu,4.95
+B.Cu,pad,/SD_D0,P1.7,4.9644
+F.Cu,via,/SD_D0,"via @(94.895,142.250)",5.0144
+B.Cu,via,/SD_D0,"via @(94.895,142.250)",5.0144
+F.Cu,pad,GND,P2.S1,5.03
+F.Cu,pad,GND,P2.S1,5.03
+B.Cu,pad,GND,P2.S1,5.03
+B.Cu,pad,GND,P2.S1,5.03
+B.Cu,track,/ENCR_CLICK,track 0.30mm B.Cu,5.05
+B.Cu,track,/ENCR_CLICK,track 0.30mm B.Cu,5.05
+F.Cu,pad,GND,J7.S,5.1
+B.Cu,pad,GND,J7.S,5.1
+B.Cu,track,AUDIO_MIC_IN_R,track 0.20mm B.Cu,5.125
+B.Cu,track,GND,track 0.10mm B.Cu,5.15
+B.Cu,track,/SD_D0,track 0.30mm B.Cu,5.1644
+B.Cu,track,/SD_D0,track 0.30mm B.Cu,5.1644
+B.Cu,track,/SD_D0,track 0.30mm B.Cu,5.1644
+B.Cu,pad,/+3V3_D,R8.1,5.1944
+B.Cu,pad,/SD_D0,R8.2,5.1944
+F.Cu,track,/SD_D0,track 0.20mm F.Cu,5.2144
+B.Cu,pad,GND,C9.1,5.225
+F.Cu,track,AUDIO_OUT_R,track 0.30mm F.Cu,5.25
+F.Cu,track,AUDIO_OUT_R,track 0.30mm F.Cu,5.25
+F.Cu,track,AUDIO_OUT_R,track 0.30mm F.Cu,5.25
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,5.2694
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,5.2819
+F.Cu,track,/DC_SPI,track 0.30mm F.Cu,5.3
+F.Cu,track,/SD_D0,track 0.20mm F.Cu,5.3194
+F.Cu,track,/SD_D0,track 0.20mm F.Cu,5.3194
+F.Cu,via,/SD_D0,"via @(95.250,147.000)",5.3694
+B.Cu,via,/SD_D0,"via @(95.250,147.000)",5.3694
+F.Cu,via,/ENCR_CLICK,"via @(163.250,157.000)",5.4
+B.Cu,via,/ENCR_CLICK,"via @(163.250,157.000)",5.4
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,5.5194
+F.Cu,track,/ENCR_CLICK,track 0.30mm F.Cu,5.55
+F.Cu,track,/ENCR_CLICK,track 0.30mm F.Cu,5.55
+F.Cu,track,/DC_SPI,track 0.30mm F.Cu,5.55
+B.Cu,track,Net-(U3-VO1),track 0.30mm B.Cu,5.55
+B.Cu,track,/ENCR_CLICK,track 0.30mm B.Cu,5.55
+B.Cu,pad,Net-(C3-Pad1),C3.1,5.56
+B.Cu,pad,Net-(C3-Pad2),C3.2,5.56
+F.Cu,track,/SD_D0,track 0.20mm F.Cu,5.5694
+B.Cu,track,/SD_D0,track 0.20mm B.Cu,5.5694
+B.Cu,track,GND,track 0.10mm B.Cu,5.5798
+F.Cu,via,AUDIO_MIC_IN_R,"via @(193.500,156.750)",5.65
+B.Cu,via,AUDIO_MIC_IN_R,"via @(193.500,156.750)",5.65
+B.Cu,pad,/MIC_HOT,C11.1,5.7357
+B.Cu,pad,Net-(U4-MICIN),C11.2,5.7357
+B.Cu,track,Net-(SW1-A),track 0.50mm B.Cu,5.75
+F.Cu,track,/ENCR_CLICK,track 0.30mm F.Cu,5.8
+F.Cu,track,AUDIO_OUT_R,track 0.30mm F.Cu,5.85
+F.Cu,track,AUDIO_MIC_IN_R,track 0.20mm F.Cu,5.85
+B.Cu,track,Net-(C3-Pad1),track 0.30mm B.Cu,5.885
+F.Cu,via,Net-(U4-MICIN),"via @(188.300,156.500)",5.9
+F.Cu,via,Net-(U4-MICIN),"via @(186.750,156.500)",5.9
+B.Cu,via,Net-(U4-MICIN),"via @(188.300,156.500)",5.9
+B.Cu,via,Net-(U4-MICIN),"via @(186.750,156.500)",5.9
+F.Cu,track,/DSY_VIN,track 0.50mm F.Cu,5.95
+B.Cu,track,/+5V_USB,track 0.30mm B.Cu,5.9667
+B.Cu,track,/+5V_USB,track 0.30mm B.Cu,5.9667
+B.Cu,track,/MIC_HOT,track 0.30mm B.Cu,6.0607
+B.Cu,track,/MIC_HOT,track 0.30mm B.Cu,6.0607
+B.Cu,pad,GND,P1.6,6.0644
+B.Cu,pad,GND,P2.A1,6.08
+B.Cu,pad,/+5V_USB,P2.A4,6.08
+B.Cu,pad,Net-(P2-CC1),P2.A5,6.08
+B.Cu,pad,/USB_IN_P,P2.A6,6.08
+B.Cu,pad,/USB_IN_N,P2.A7,6.08
+B.Cu,pad,unconnected-(P2-SBU1-PadA8),P2.A8,6.08
+B.Cu,pad,/+5V_USB,P2.A9,6.08
+B.Cu,pad,GND,P2.A12,6.08
+B.Cu,pad,GND,P2.B1,6.08
+B.Cu,pad,/+5V_USB,P2.B4,6.08
+B.Cu,pad,Net-(P2-CC2),P2.B5,6.08
+B.Cu,pad,/USB_IN_P,P2.B6,6.08
+B.Cu,pad,/USB_IN_N,P2.B7,6.08
+B.Cu,pad,unconnected-(P2-SBU2-PadB8),P2.B8,6.08
+B.Cu,pad,/+5V_USB,P2.B9,6.08
+B.Cu,pad,GND,P2.B12,6.08
+B.Cu,pad,GND,U4.7,6.094
+B.Cu,pad,Net-(U4-MICIN),U4.8,6.094
+B.Cu,track,Net-(U3-IN1-),track 0.20mm B.Cu,6.11
+B.Cu,pad,Net-(U3-IN1-),R14.1,6.125
+B.Cu,track,Net-(U4-MICOUT),track 0.10mm B.Cu,6.125
+F.Cu,zone,GND,zone GND F.Cu,6.1409
+F.Cu,via,/MIC_HOT,"via @(182.500,156.250)",6.15
+F.Cu,track,Net-(U4-MICIN),track 0.10mm F.Cu,6.15
+B.Cu,via,/MIC_HOT,"via @(182.500,156.250)",6.15
+B.Cu,track,Net-(U4-MICIN),track 0.10mm B.Cu,6.15
+B.Cu,track,Net-(U4-MICIN),track 0.10mm B.Cu,6.15
+B.Cu,track,Net-(U4-MICIN),track 0.10mm B.Cu,6.15
+B.Cu,track,Net-(U4-MICIN),track 0.10mm B.Cu,6.1607
+F.Cu,pad,,TAC_SHIFT_R1.,6.225
+F.Cu,pad,,TAC_SHIFT_R1.,6.225
+B.Cu,pad,,TAC_SHIFT_R1.,6.225
+B.Cu,pad,,TAC_SHIFT_R1.,6.225
+B.Cu,pad,GND,U4.15,6.244
+F.Cu,track,/USB_IN_MCU_P,track 0.30mm F.Cu,6.3
+F.Cu,track,/USB_IN_MCU_P,track 0.30mm F.Cu,6.3
+F.Cu,track,/MIC_HOT,track 0.30mm F.Cu,6.3
+B.Cu,pad,Net-(U4-VDD),FB2.2,6.3
+F.Cu,via,Net-(SW1-A),"via @(154.750,67.750)",6.35
+B.Cu,via,Net-(SW1-A),"via @(154.750,67.750)",6.35
+F.Cu,track,Net-(SW1-A),track 0.50mm F.Cu,6.4
+F.Cu,track,Net-(SW1-A),track 0.50mm F.Cu,6.4
+F.Cu,track,/TAC_SHIFT_L,track 0.30mm F.Cu,6.425
+B.Cu,track,Net-(U3-IN1-),track 0.20mm B.Cu,6.425
+B.Cu,track,Net-(U3-IN1-),track 0.20mm B.Cu,6.425
+B.Cu,track,Net-(U3-IN1-),track 0.20mm B.Cu,6.4256
+F.Cu,pad,,TAC_SHIFT_L1.,6.475
+F.Cu,pad,,TAC_SHIFT_L1.,6.475
+B.Cu,pad,,TAC_SHIFT_L1.,6.475
+B.Cu,pad,,TAC_SHIFT_L1.,6.475
+B.Cu,pad,Net-(U4-MICOUT),U4.6,6.494
+B.Cu,pad,GND,U4.9,6.494
+F.Cu,track,AUDIO_OUT_L,track 0.30mm F.Cu,6.5
+F.Cu,track,AUDIO_OUT_L,track 0.30mm F.Cu,6.5
+F.Cu,track,AUDIO_OUT_L,track 0.30mm F.Cu,6.5
+B.Cu,track,/+5V_USB,track 0.30mm B.Cu,6.505
+B.Cu,track,Net-(P2-CC1),track 0.30mm B.Cu,6.505
+B.Cu,track,Net-(P2-CC2),track 0.30mm B.Cu,6.505
+B.Cu,track,/USB_IN_P,track 0.30mm B.Cu,6.505
+B.Cu,track,/USB_IN_P,track 0.30mm B.Cu,6.505
+B.Cu,track,GND,track 0.10mm B.Cu,6.569
+B.Cu,track,GND,track 0.10mm B.Cu,6.569
+B.Cu,track,Net-(U4-MICOUT),track 0.10mm B.Cu,6.569
+B.Cu,track,/USB_IN_N,track 0.10mm B.Cu,6.605
+B.Cu,track,Net-(U4-VDD),track 0.10mm B.Cu,6.6875
+B.Cu,pad,GND,C28.1,6.6944
+B.Cu,pad,/+3V3_D,C28.2,6.6944
+B.Cu,pad,/+3V3_D,R41.1,6.7056
+B.Cu,pad,GND,C22.1,6.7056
+B.Cu,pad,GND,C21.1,6.7056
+B.Cu,pad,/+3V3_D,R34.1,6.707
+B.Cu,track,Net-(J3-PadR),track 0.30mm B.Cu,6.75
+B.Cu,track,Net-(J3-PadR),track 0.30mm B.Cu,6.75
+B.Cu,track,Net-(J3-PadR),track 0.30mm B.Cu,6.75
+B.Cu,pad,Net-(U4-CG),C9.2,6.775
+B.Cu,track,Net-(C3-Pad1),track 0.30mm B.Cu,6.8172
+F.Cu,via,Net-(SW1-A),"via @(136.000,68.250)",6.85
+B.Cu,via,Net-(SW1-A),"via @(136.000,68.250)",6.85
+F.Cu,via,/SD_D0,"via @(96.750,136.500)",6.8694
+B.Cu,via,/SD_D0,"via @(96.750,136.500)",6.8694
+B.Cu,pad,Net-(U4-VDD),U4.5,6.894
+B.Cu,pad,/+3V3_A,U4.10,6.894
+F.Cu,via,Net-(U4-VDD),"via @(194.500,155.500)",6.9
+F.Cu,via,Net-(C3-Pad1),"via @(214.000,155.500)",6.9
+B.Cu,via,Net-(U4-VDD),"via @(194.500,155.500)",6.9
+B.Cu,via,Net-(C3-Pad1),"via @(214.000,155.500)",6.9
+B.Cu,track,/+3V3_A,track 0.10mm B.Cu,6.9
+B.Cu,track,Net-(SW1-A),track 0.50mm B.Cu,6.9
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,6.957
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,6.957
+B.Cu,track,/+3V3_A,track 0.10mm B.Cu,6.969
+B.Cu,track,Net-(U4-VDD),track 0.10mm B.Cu,6.969
+B.Cu,track,Net-(U4-VDD),track 0.10mm B.Cu,6.969
+F.Cu,track,/ENCL_CLICK,track 0.30mm F.Cu,6.98
+F.Cu,track,/SD_D0,track 0.30mm F.Cu,7.0194
+B.Cu,track,/SD_D0,track 0.30mm B.Cu,7.0194
+F.Cu,track,/USB_IN_MCU_N,track 0.30mm F.Cu,7.05
+F.Cu,track,/USB_IN_MCU_N,track 0.30mm F.Cu,7.05
+F.Cu,track,/USB_IN_MCU_N,track 0.30mm F.Cu,7.05
+F.Cu,track,Net-(C3-Pad1),track 0.30mm F.Cu,7.05
+F.Cu,track,Net-(C3-Pad1),track 0.30mm F.Cu,7.05
+F.Cu,via,Net-(C3-Pad1),"via @(229.750,155.250)",7.15
+F.Cu,track,Net-(U4-VDD),track 0.10mm F.Cu,7.15
+B.Cu,via,Net-(C3-Pad1),"via @(229.750,155.250)",7.15
+B.Cu,pad,/SD_CK,P1.5,7.1644
+B.Cu,track,Net-(U4-CG),track 0.10mm B.Cu,7.175
+B.Cu,track,Net-(SW1-A),track 0.50mm B.Cu,7.175
+B.Cu,track,Net-(J3-PadR),track 0.30mm B.Cu,7.25
+B.Cu,track,Net-(J3-PadR),track 0.30mm B.Cu,7.25
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,7.2694
+B.Cu,pad,GND,U4.4,7.294
+B.Cu,pad,GND,U4.11,7.294
+F.Cu,track,/ENCL_CLICK,track 0.30mm F.Cu,7.3
+F.Cu,track,/ENCL_CLICK,track 0.30mm F.Cu,7.3
+F.Cu,track,/USB_IN_MCU_P,track 0.30mm F.Cu,7.3
+B.Cu,track,Net-(C3-Pad1),track 0.30mm B.Cu,7.3
+B.Cu,pad,GND,C10.1,7.3366
+B.Cu,pad,Net-(U4-BIAS),C10.2,7.3366
+B.Cu,track,/SD_CK,track 0.30mm B.Cu,7.3644
+B.Cu,track,GND,track 0.10mm B.Cu,7.369
+B.Cu,track,GND,track 0.10mm B.Cu,7.369
+F.Cu,via,/SD_CK,"via @(97.250,142.250)",7.3694
+B.Cu,via,/SD_CK,"via @(97.250,142.250)",7.3694
+F.Cu,track,/SD_CK,track 0.30mm F.Cu,7.5194
+B.Cu,track,/SD_CK,track 0.30mm B.Cu,7.5194
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,7.5306
+F.Cu,track,/USB_IN_MCU_N,track 0.30mm F.Cu,7.55
+F.Cu,via,/TAC_SWITCH_1,"via @(121.250,154.750)",7.65
+B.Cu,via,/TAC_SWITCH_1,"via @(121.250,154.750)",7.65
+B.Cu,pad,Net-(U4-CG),U4.3,7.694
+B.Cu,pad,Net-(U4-BIAS),U4.12,7.694
+B.Cu,pad,GND,C13.1,7.725
+B.Cu,pad,Net-(U4-VDD),C13.2,7.725
+B.Cu,track,Net-(U4-BIAS),track 0.10mm B.Cu,7.7616
+B.Cu,track,Net-(U4-CG),track 0.10mm B.Cu,7.769
+B.Cu,track,Net-(U4-BIAS),track 0.10mm B.Cu,7.769
+F.Cu,track,/TAC_SWITCH_1,track 0.30mm F.Cu,7.8
+F.Cu,track,/TAC_SWITCH_1,track 0.30mm F.Cu,7.8
+B.Cu,track,/TAC_SWITCH_1,track 0.30mm B.Cu,7.8
+F.Cu,track,/SD_CK,track 0.30mm F.Cu,7.8944
+F.Cu,pad,N/C,J3.TN,7.9
+F.Cu,pad,N/C,J4.TN,7.9
+F.Cu,pad,N/C,J6.TN,7.9
+B.Cu,pad,N/C,J3.TN,7.9
+B.Cu,pad,N/C,J4.TN,7.9
+B.Cu,pad,N/C,J6.TN,7.9
+F.Cu,track,/TAC_SHIFT_L,track 0.30mm F.Cu,7.94
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,7.9444
+F.Cu,pad,N/C,J5.TN,7.95
+B.Cu,pad,N/C,J5.TN,7.95
+F.Cu,pad,N/C,J3.RN,8.0
+F.Cu,pad,N/C,J4.RN,8.0
+F.Cu,pad,N/C,J6.RN,8.0
+B.Cu,pad,N/C,J3.RN,8.0
+B.Cu,pad,N/C,J4.RN,8.0
+B.Cu,pad,N/C,J6.RN,8.0
+B.Cu,track,/USB_IN_P,track 0.30mm B.Cu,8.0
+B.Cu,track,/USB_IN_P,track 0.30mm B.Cu,8.0
+F.Cu,pad,Net-(J3-PadR),J3.R,8.05
+F.Cu,pad,Net-(J3-PadT),J3.T,8.05
+F.Cu,pad,N/C,J5.RN,8.05
+F.Cu,pad,GND,J4.R,8.05
+F.Cu,pad,AUDIO_IN_L,J4.T,8.05
+F.Cu,pad,/MIDI_IN_RING,J6.R,8.05
+F.Cu,pad,/MIDI_IN_TIP,J6.T,8.05
+B.Cu,pad,Net-(J3-PadR),J3.R,8.05
+B.Cu,pad,Net-(J3-PadT),J3.T,8.05
+B.Cu,pad,N/C,J5.RN,8.05
+B.Cu,pad,GND,J4.R,8.05
+B.Cu,pad,AUDIO_IN_L,J4.T,8.05
+B.Cu,pad,/MIDI_IN_RING,J6.R,8.05
+B.Cu,pad,/MIDI_IN_TIP,J6.T,8.05
+B.Cu,pad,Net-(U4-VDD),U4.2,8.094
+B.Cu,pad,Net-(U4-MICBIAS),U4.13,8.094
+F.Cu,pad,AUDIO_OUT_R,J5.R,8.1
+F.Cu,pad,AUDIO_OUT_L,J5.T,8.1
+F.Cu,via,/USB_IN_P,"via @(124.250,69.500)",8.1
+B.Cu,pad,AUDIO_OUT_R,J5.R,8.1
+B.Cu,pad,AUDIO_OUT_L,J5.T,8.1
+B.Cu,via,/USB_IN_P,"via @(124.250,69.500)",8.1
+B.Cu,track,Net-(U4-VDD),track 0.10mm B.Cu,8.125
+B.Cu,track,Net-(U4-VDD),track 0.10mm B.Cu,8.15
+B.Cu,track,Net-(U4-MICBIAS),track 0.10mm B.Cu,8.15
+B.Cu,track,Net-(U4-MICBIAS),track 0.10mm B.Cu,8.15
+B.Cu,track,Net-(U4-MICBIAS),track 0.10mm B.Cu,8.15
+B.Cu,track,Net-(U4-VDD),track 0.10mm B.Cu,8.169
+B.Cu,track,Net-(U4-VDD),track 0.10mm B.Cu,8.169
+B.Cu,track,Net-(U4-VDD),track 0.10mm B.Cu,8.169
+B.Cu,track,/USB_IN_P,track 0.30mm B.Cu,8.25
+B.Cu,pad,/ENCR_B,C22.2,8.2556
+B.Cu,pad,/ENCR_A,C21.2,8.2556
+B.Cu,pad,/+3V3_D,P1.4,8.2644
+F.Cu,track,/USB_IN_P,track 0.20mm F.Cu,8.3
+B.Cu,pad,/ENCR_B,R41.2,8.3556
+B.Cu,pad,/ENCR_A,R34.2,8.357
+B.Cu,track,Net-(U4-MICBIAS),track 0.10mm B.Cu,8.4
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,8.4644
+B.Cu,pad,Net-(U3-BYPASS),C4.1,8.475
+B.Cu,pad,GND,C4.2,8.475
+B.Cu,pad,Net-(U4-CT),U4.1,8.494
+B.Cu,pad,Net-(U4-TH),U4.14,8.494
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,8.5194
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,8.5194
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,8.5194
+F.Cu,track,/USB_IN_P,track 0.20mm F.Cu,8.55
+F.Cu,track,/TAC_SHIFT_L,track 0.30mm F.Cu,8.55
+F.Cu,track,/TAC_SHIFT_L,track 0.30mm F.Cu,8.55
+B.Cu,track,/ENCR_A,track 0.30mm B.Cu,8.5556
+B.Cu,track,/ENCR_B,track 0.30mm B.Cu,8.5556
+B.Cu,track,/ENCR_B,track 0.30mm B.Cu,8.5556
+B.Cu,track,/ENCR_B,track 0.30mm B.Cu,8.5556
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,8.5569
+B.Cu,track,Net-(U4-CT),track 0.10mm B.Cu,8.569
+B.Cu,track,Net-(U4-TH),track 0.10mm B.Cu,8.569
+B.Cu,track,Net-(U4-TH),track 0.10mm B.Cu,8.569
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,8.5944
+B.Cu,track,/USB_IN_N,track 0.10mm B.Cu,8.6
+B.Cu,track,/ENCR_A,track 0.30mm B.Cu,8.607
+B.Cu,track,/ENCR_A,track 0.30mm B.Cu,8.607
+F.Cu,via,/ENCL_A,"via @(121.250,153.750)",8.65
+F.Cu,via,Net-(U4-VDD),"via @(194.500,153.750)",8.65
+B.Cu,via,/ENCL_A,"via @(121.250,153.750)",8.65
+B.Cu,via,Net-(U4-VDD),"via @(194.500,153.750)",8.65
+B.Cu,track,Net-(U4-TH),track 0.10mm B.Cu,8.65
+B.Cu,pad,GND,R23.1,8.7056
+F.Cu,track,/TAC_SWITCH_1,track 0.30mm F.Cu,8.8
+F.Cu,track,/ENCL_A,track 0.30mm F.Cu,8.8
+F.Cu,track,/ENCL_A,track 0.30mm F.Cu,8.8
+B.Cu,track,/ENCL_A,track 0.30mm B.Cu,8.8
+F.Cu,track,/LED_1_G,track 0.20mm F.Cu,8.87
+F.Cu,via,/MIC_HOT,"via @(182.500,153.500)",8.9
+B.Cu,via,/MIC_HOT,"via @(182.500,153.500)",8.9
+B.Cu,pad,HEADPHONE_OUT_R,C7.2,8.9306
+B.Cu,track,/MIDI_IN_TIP,track 0.30mm B.Cu,9.0
+B.Cu,track,/MIDI_IN_RING,track 0.30mm B.Cu,9.0
+B.Cu,track,Net-(J3-PadT),track 0.30mm B.Cu,9.0
+B.Cu,track,/MIDI_IN_TIP,track 0.30mm B.Cu,9.0197
+B.Cu,track,/MIDI_IN_RING,track 0.30mm B.Cu,9.0201
+B.Cu,track,/MIC_HOT,track 0.30mm B.Cu,9.05
+B.Cu,track,Net-(J3-PadT),track 0.30mm B.Cu,9.073
+F.Cu,via,/USB_IN_N,"via @(123.700,70.500)",9.1
+B.Cu,via,/USB_IN_N,"via @(123.700,70.500)",9.1
+F.Cu,via,/LED_1_G,"via @(152.960,153.272)",9.1281
+B.Cu,via,/LED_1_G,"via @(152.960,153.272)",9.1281
+F.Cu,track,AUDIO_IN_L,track 0.30mm F.Cu,9.15
+B.Cu,track,Net-(U4-MICBIAS),track 0.10mm B.Cu,9.15
+B.Cu,pad,/+3V3_D,R9.1,9.1944
+B.Cu,pad,/SD_CMD,R9.2,9.1944
+F.Cu,via,/LED_1_G,"via @(156.747,153.195)",9.2047
+B.Cu,via,/LED_1_G,"via @(156.747,153.195)",9.2047
+B.Cu,pad,GND,C8.1,9.225
+B.Cu,pad,Net-(U4-CT),C8.2,9.225
+B.Cu,pad,/MIC_HOT,R20.1,9.225
+B.Cu,pad,Net-(U4-MICBIAS),R20.2,9.225
+F.Cu,track,AUDIO_OUT_L,track 0.30mm F.Cu,9.25
+F.Cu,track,AUDIO_OUT_R,track 0.30mm F.Cu,9.25
+B.Cu,track,Net-(U4-TH),track 0.10mm B.Cu,9.2747
+F.Cu,track,/USB_IN_N,track 0.20mm F.Cu,9.3
+F.Cu,track,/ENCL_A,track 0.30mm F.Cu,9.3
+F.Cu,track,/LED_1_G,track 0.20mm F.Cu,9.3281
+B.Cu,track,/LED_1_G,track 0.20mm B.Cu,9.3281
+B.Cu,track,Net-(U4-CT),track 0.10mm B.Cu,9.3298
+F.Cu,track,/LED_1_R,track 0.20mm F.Cu,9.33
+B.Cu,track,/USB_IN_N,track 0.10mm B.Cu,9.35
+B.Cu,pad,/SD_CMD,P1.3,9.3644
+F.Cu,via,/USB_IN_MCU_P,"via @(99.250,102.500)",9.3694
+F.Cu,via,/USB_IN_MCU_P,"via @(99.250,105.250)",9.3694
+B.Cu,via,/USB_IN_MCU_P,"via @(99.250,102.500)",9.3694
+B.Cu,via,/USB_IN_MCU_P,"via @(99.250,105.250)",9.3694
+B.Cu,zone,GND,zone GND B.Cu,9.3834
+F.Cu,track,/LED_1_G,track 0.20mm F.Cu,9.4047
+F.Cu,track,/LED_1_G,track 0.20mm F.Cu,9.4047
+B.Cu,track,/LED_1_G,track 0.20mm B.Cu,9.4047
+F.Cu,pad,N/C,J7.TN,9.45
+B.Cu,pad,N/C,J7.TN,9.45
+F.Cu,track,/USB_IN_MCU_P,track 0.30mm F.Cu,9.5194
+F.Cu,track,/USB_IN_MCU_P,track 0.30mm F.Cu,9.5194
+F.Cu,track,/USB_IN_MCU_P,track 0.30mm F.Cu,9.5194
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,9.5194
+B.Cu,track,/SD_CMD,track 0.30mm B.Cu,9.5194
+B.Cu,track,/USB_IN_MCU_P,track 0.30mm B.Cu,9.5194
+F.Cu,pad,N/C,J7.RN,9.55
+B.Cu,pad,N/C,J7.RN,9.55
+B.Cu,pad,Net-(D2-A),J1.1,9.55
+B.Cu,pad,N/C,J1.3,9.55
+B.Cu,track,/MIC_HOT,track 0.30mm B.Cu,9.55
+B.Cu,track,/MIC_HOT,track 0.30mm B.Cu,9.55
+B.Cu,track,/SD_CMD,track 0.30mm B.Cu,9.5644
+B.Cu,track,/SD_CMD,track 0.30mm B.Cu,9.5644
+B.Cu,track,/SD_CMD,track 0.30mm B.Cu,9.5644
+F.Cu,pad,HEADPHONE_OUT_R,J7.R,9.6
+F.Cu,pad,HEADPHONE_OUT_L,J7.T,9.6
+F.Cu,via,/USB_IN_MCU_N,"via @(110.750,71.000)",9.6
+F.Cu,via,/USB_IN_MCU_N,"via @(113.500,71.000)",9.6
+B.Cu,pad,HEADPHONE_OUT_R,J7.R,9.6
+B.Cu,pad,HEADPHONE_OUT_L,J7.T,9.6
+B.Cu,via,/USB_IN_MCU_N,"via @(110.750,71.000)",9.6
+B.Cu,via,/USB_IN_MCU_N,"via @(113.500,71.000)",9.6
+B.Cu,track,Net-(U4-CT),track 0.10mm B.Cu,9.65
+B.Cu,track,Net-(U4-MICBIAS),track 0.10mm B.Cu,9.65
+B.Cu,track,Net-(U4-MICBIAS),track 0.10mm B.Cu,9.65
+B.Cu,track,Net-(U4-MICBIAS),track 0.10mm B.Cu,9.6611
+F.Cu,track,/USB_IN_MCU_N,track 0.30mm F.Cu,9.75
+F.Cu,track,/USB_IN_MCU_N,track 0.30mm F.Cu,9.75
+F.Cu,track,/USB_IN_MCU_N,track 0.30mm F.Cu,9.75
+B.Cu,pad,Net-(P2-CC2),R17.1,9.75
+B.Cu,track,/USB_IN_MCU_N,track 0.30mm B.Cu,9.75
+B.Cu,track,/USB_IN_MCU_N,track 0.30mm B.Cu,9.75
+F.Cu,track,/LED_1_R,track 0.20mm F.Cu,9.85
+F.Cu,track,/LED_1_R,track 0.20mm F.Cu,9.85
+F.Cu,via,/LED_1_R,"via @(152.750,152.500)",9.9
+F.Cu,via,/ENCL_B,"via @(121.250,152.500)",9.9
+B.Cu,via,/LED_1_R,"via @(152.750,152.500)",9.9
+B.Cu,via,/ENCL_B,"via @(121.250,152.500)",9.9
+B.Cu,pad,Net-(P2-CC1),R16.1,9.925
+B.Cu,track,Net-(U4-TH),track 0.10mm B.Cu,9.951
+B.Cu,track,Net-(U4-TH),track 0.10mm B.Cu,9.951
+B.Cu,pad,Net-(C2-Pad2),R12.1,9.9511
+B.Cu,pad,Net-(U3-IN1-),R12.2,9.9511
+B.Cu,pad,Net-(C2-Pad1),C2.1,9.975
+B.Cu,pad,Net-(C2-Pad2),C2.2,9.975
+F.Cu,track,/USB_IN_MCU_N,track 0.30mm F.Cu,10.0
+F.Cu,track,/USB_IN_MCU_N,track 0.30mm F.Cu,10.0
+F.Cu,track,/USB_IN_MCU_N,track 0.30mm F.Cu,10.0
+F.Cu,via,/LED_1_R,"via @(156.758,152.395)",10.0046
+B.Cu,via,/LED_1_R,"via @(156.758,152.395)",10.0046
+F.Cu,track,/ENCL_B,track 0.30mm F.Cu,10.05
+F.Cu,track,/ENCL_B,track 0.30mm F.Cu,10.05
+B.Cu,track,/ENCL_B,track 0.30mm B.Cu,10.05
+F.Cu,via,/USB_IN_MCU_N,"via @(100.500,71.500)",10.1
+B.Cu,via,/USB_IN_MCU_N,"via @(100.500,71.500)",10.1
+B.Cu,track,/LED_1_R,track 0.20mm B.Cu,10.1
+F.Cu,via,/ENCR_CLICK,"via @(244.250,83.750)",10.1306
+B.Cu,via,/ENCR_CLICK,"via @(244.250,83.750)",10.1306
+F.Cu,via,Net-(C2-Pad2),"via @(210.750,152.250)",10.15
+F.Cu,via,Net-(C2-Pad2),"via @(207.500,152.250)",10.15
+B.Cu,via,Net-(C2-Pad2),"via @(210.750,152.250)",10.15
+B.Cu,via,Net-(C2-Pad2),"via @(207.500,152.250)",10.15
+B.Cu,track,Net-(U4-TH),track 0.10mm B.Cu,10.1639
+F.Cu,track,/LED_1_R,track 0.20mm F.Cu,10.2046
+F.Cu,track,/LED_1_R,track 0.20mm F.Cu,10.2046
+B.Cu,track,/LED_1_R,track 0.20mm B.Cu,10.2046
+B.Cu,track,/USB_IN_MCU_N,track 0.30mm B.Cu,10.25
+F.Cu,track,/USB_IN_MCU_P,track 0.30mm F.Cu,10.2694
+F.Cu,track,/ENCR_CLICK,track 0.30mm F.Cu,10.2806
+F.Cu,track,/ENCR_CLICK,track 0.30mm F.Cu,10.2806
+B.Cu,track,/ENCR_CLICK,track 0.30mm B.Cu,10.2806
+F.Cu,track,/ENCL_B,track 0.30mm F.Cu,10.3
+B.Cu,track,Net-(D2-A),track 0.50mm B.Cu,10.3
+B.Cu,track,Net-(C2-Pad1),track 0.30mm B.Cu,10.3
+B.Cu,track,Net-(C2-Pad1),track 0.30mm B.Cu,10.3
+B.Cu,track,Net-(C2-Pad2),track 0.20mm B.Cu,10.3261
+B.Cu,track,Net-(C2-Pad2),track 0.20mm B.Cu,10.3261
+F.Cu,track,Net-(C2-Pad2),track 0.20mm F.Cu,10.35
+B.Cu,track,Net-(C2-Pad2),track 0.20mm B.Cu,10.35
+B.Cu,pad,HEADPHONE_OUT_R,R23.2,10.3556
+F.Cu,track,/LED_1_B,track 0.20mm F.Cu,10.41
+B.Cu,pad,/+3V3_D,R32.1,10.4444
+B.Cu,pad,/+3V3_D,R31.1,10.4444
+B.Cu,pad,GND,C20.1,10.4444
+B.Cu,pad,GND,C19.1,10.4444
+B.Cu,pad,/SD_D3,P1.2,10.4644
+B.Cu,track,HEADPHONE_OUT_R,track 0.30mm B.Cu,10.5306
+B.Cu,track,HEADPHONE_OUT_R,track 0.30mm B.Cu,10.5306
+B.Cu,track,HEADPHONE_OUT_R,track 0.30mm B.Cu,10.5306
+B.Cu,track,HEADPHONE_OUT_R,track 0.30mm B.Cu,10.5306
+B.Cu,track,HEADPHONE_OUT_L,track 0.30mm B.Cu,10.55
+B.Cu,track,Net-(C2-Pad1),track 0.30mm B.Cu,10.55
+F.Cu,pad,Net-(SW1-A),SW1.1,10.5705
+B.Cu,pad,Net-(SW1-A),SW1.1,10.5705
+B.Cu,track,HEADPHONE_OUT_R,track 0.30mm B.Cu,10.6056
+F.Cu,via,/USB_IN_MCU_N,"via @(100.500,105.000)",10.6194
+F.Cu,via,/USB_IN_MCU_N,"via @(100.500,102.750)",10.6194
+F.Cu,via,/USB_IN_MCU_N,"via @(100.500,73.750)",10.6194
+B.Cu,via,/USB_IN_MCU_N,"via @(100.500,105.000)",10.6194
+B.Cu,via,/USB_IN_MCU_N,"via @(100.500,102.750)",10.6194
+B.Cu,via,/USB_IN_MCU_N,"via @(100.500,73.750)",10.6194
+F.Cu,via,/LED_1_B,"via @(154.997,151.759)",10.641
+B.Cu,via,/LED_1_B,"via @(154.997,151.759)",10.641
+B.Cu,track,/SD_D3,track 0.30mm B.Cu,10.6644
+B.Cu,track,/SD_D3,track 0.30mm B.Cu,10.6644
+B.Cu,track,/SD_D3,track 0.30mm B.Cu,10.6644
+B.Cu,track,/SD_D3,track 0.30mm B.Cu,10.6644
+F.Cu,track,/USB_IN_MCU_N,track 0.30mm F.Cu,10.7694
+F.Cu,track,/USB_IN_MCU_N,track 0.30mm F.Cu,10.7694
+B.Cu,track,/USB_IN_MCU_N,track 0.30mm B.Cu,10.7694
+F.Cu,via,/LED_1_B,"via @(156.713,151.597)",10.8033
+B.Cu,via,/LED_1_B,"via @(156.713,151.597)",10.8033
+F.Cu,track,/LED_1_B,track 0.20mm F.Cu,10.841
+B.Cu,track,/LED_1_B,track 0.20mm B.Cu,10.841
+B.Cu,track,/LED_1_B,track 0.20mm B.Cu,10.841
+F.Cu,via,/USB_IN_MCU_P,"via @(111.000,72.250)",10.85
+F.Cu,via,/USB_IN_MCU_P,"via @(113.500,72.250)",10.85
+B.Cu,via,/USB_IN_MCU_P,"via @(111.000,72.250)",10.85
+B.Cu,via,/USB_IN_MCU_P,"via @(113.500,72.250)",10.85
+B.Cu,pad,/+3V3_D,R10.1,10.8531
+B.Cu,pad,/SD_D3,R10.2,10.8531
+B.Cu,pad,Net-(U4-MICBIAS),R19.1,10.9482
+B.Cu,pad,Net-(U4-TH),R19.2,10.9482
+F.Cu,track,/USB_IN_MCU_P,track 0.30mm F.Cu,11.0
+F.Cu,track,/USB_IN_MCU_P,track 0.30mm F.Cu,11.0
+B.Cu,track,/USB_IN_MCU_P,track 0.30mm B.Cu,11.0
+B.Cu,track,/USB_IN_MCU_P,track 0.30mm B.Cu,11.0
+F.Cu,track,/LED_1_B,track 0.20mm F.Cu,11.0033
+F.Cu,track,/LED_1_B,track 0.20mm F.Cu,11.0033
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,11.1776
+B.Cu,track,/SD_D3,track 0.30mm B.Cu,11.1781
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,11.1781
+F.Cu,track,/LED_2_B,track 0.20mm F.Cu,11.225
+F.Cu,track,/LED_2_B,track 0.20mm F.Cu,11.225
+F.Cu,track,AUDIO_IN_L,track 0.30mm F.Cu,11.25
+F.Cu,track,AUDIO_IN_L,track 0.30mm F.Cu,11.25
+B.Cu,track,/SD_D3,track 0.30mm B.Cu,11.2694
+B.Cu,track,Net-(U4-TH),track 0.10mm B.Cu,11.3732
+F.Cu,zone,GND,zone GND F.Cu,11.3753
+B.Cu,track,Net-(U4-TH),track 0.10mm B.Cu,11.3975
+F.Cu,via,/LED_2_B,"via @(155.250,151.000)",11.4
+B.Cu,pad,GND,R17.2,11.4
+B.Cu,via,/LED_2_B,"via @(155.250,151.000)",11.4
+F.Cu,track,/ENCR_CLICK,track 0.30mm F.Cu,11.5306
+B.Cu,track,/ENCR_CLICK,track 0.30mm B.Cu,11.5306
+F.Cu,via,/LED_2_B,"via @(157.000,150.850)",11.55
+B.Cu,via,/LED_2_B,"via @(157.000,150.850)",11.55
+B.Cu,track,Net-(U3-VO1),track 0.30mm B.Cu,11.55
+B.Cu,pad,/SD_D2,P1.1,11.5644
+B.Cu,pad,GND,R16.2,11.575
+F.Cu,track,/LED_2_B,track 0.20mm F.Cu,11.6
+B.Cu,track,/LED_2_B,track 0.20mm B.Cu,11.6
+F.Cu,track,/LED_2_B,track 0.20mm F.Cu,11.75
+F.Cu,track,/LED_2_B,track 0.20mm F.Cu,11.75
+B.Cu,track,/LED_2_B,track 0.20mm B.Cu,11.75
+B.Cu,track,/SD_D2,track 0.30mm B.Cu,11.7644
+F.Cu,via,/SD_D3,"via @(101.750,139.500)",11.8694
+B.Cu,via,/SD_D3,"via @(101.750,139.500)",11.8694
+F.Cu,via,Net-(U3-VO1),"via @(204.250,150.500)",11.9
+B.Cu,via,Net-(U3-VO1),"via @(204.250,150.500)",11.9
+F.Cu,track,/LED_2_R,track 0.20mm F.Cu,11.95
+B.Cu,pad,/ENCL_B,C20.2,11.9944
+B.Cu,pad,/ENCL_A,C19.2,11.9944
+F.Cu,track,/SD_D3,track 0.30mm F.Cu,12.0194
+F.Cu,track,/TAC_SHIFT_R,track 0.30mm F.Cu,12.0306
+F.Cu,track,/TAC_SHIFT_R,track 0.30mm F.Cu,12.0306
+F.Cu,track,Net-(U3-VO1),track 0.30mm F.Cu,12.05
+B.Cu,track,Net-(U3-VO1),track 0.30mm B.Cu,12.05
+B.Cu,pad,/ENCL_B,R32.2,12.0944
+B.Cu,pad,/ENCL_A,R31.2,12.0944
+F.Cu,track,/LED_2_G,track 0.20mm F.Cu,12.17
+B.Cu,track,/SD_D2,track 0.30mm B.Cu,12.2694
+B.Cu,track,/SD_D2,track 0.30mm B.Cu,12.2694
+B.Cu,track,/ENCL_A,track 0.30mm B.Cu,12.2944
+B.Cu,track,/ENCL_A,track 0.30mm B.Cu,12.2944
+B.Cu,track,/ENCL_A,track 0.30mm B.Cu,12.2944
+B.Cu,track,/ENCL_B,track 0.30mm B.Cu,12.2944
+B.Cu,track,/ENCL_B,track 0.30mm B.Cu,12.3444
+B.Cu,track,/ENCL_B,track 0.30mm B.Cu,12.3444
+F.Cu,track,/LED_2_R,track 0.20mm F.Cu,12.35
+F.Cu,track,/LED_2_R,track 0.20mm F.Cu,12.35
+B.Cu,pad,GND,R18.1,12.4442
+B.Cu,pad,Net-(U4-TH),R18.2,12.4442
+B.Cu,pad,/+3V3_D,R11.1,12.4444
+B.Cu,pad,/SD_D2,R11.2,12.4444
+F.Cu,track,AUDIO_IN_L,track 0.30mm F.Cu,12.5
+B.Cu,pad,Net-(J3-PadT),R1.2,12.5473
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,12.7688
+B.Cu,track,/SD_D2,track 0.30mm B.Cu,12.7694
+F.Cu,track,/LED_2_G,track 0.20mm F.Cu,12.85
+F.Cu,track,/LED_2_G,track 0.20mm F.Cu,12.85
+F.Cu,via,/SD_CMD,"via @(102.750,135.500)",12.8694
+B.Cu,via,/SD_CMD,"via @(102.750,135.500)",12.8694
+B.Cu,pad,GND,P1.11,12.9644
+F.Cu,via,/USB_IN_P,"via @(124.466,74.392)",12.9922
+B.Cu,via,/USB_IN_P,"via @(124.466,74.392)",12.9922
+F.Cu,track,/TAC_SWITCH_2,track 0.20mm F.Cu,13.01
+F.Cu,track,/SD_CMD,track 0.30mm F.Cu,13.0194
+F.Cu,track,Net-(U3-VO1),track 0.30mm F.Cu,13.05
+F.Cu,track,Net-(U3-VO1),track 0.30mm F.Cu,13.05
+F.Cu,track,Net-(U3-VO1),track 0.30mm F.Cu,13.05
+B.Cu,track,/USB_IN_P,track 0.30mm B.Cu,13.1422
+F.Cu,via,/ENCL_CLICK,"via @(174.000,149.250)",13.15
+F.Cu,via,Net-(U3-VO1),"via @(239.500,149.250)",13.15
+F.Cu,via,/TAC_SHIFT_L,"via @(172.500,149.250)",13.15
+B.Cu,via,/ENCL_CLICK,"via @(174.000,149.250)",13.15
+B.Cu,via,Net-(U3-VO1),"via @(239.500,149.250)",13.15
+B.Cu,via,/TAC_SHIFT_L,"via @(172.500,149.250)",13.15
+F.Cu,track,/USB_IN_P,track 0.20mm F.Cu,13.1578
+F.Cu,track,/USB_IN_MCU_P,track 0.30mm F.Cu,13.25
+F.Cu,track,/TAC_SHIFT_R,track 0.30mm F.Cu,13.2806
+B.Cu,track,/ENCL_CLICK,track 0.30mm B.Cu,13.3
+B.Cu,track,Net-(U3-VO1),track 0.30mm B.Cu,13.3
+B.Cu,track,/TAC_SHIFT_L,track 0.30mm B.Cu,13.3
+F.Cu,via,/USB_IN_N,"via @(123.750,74.750)",13.35
+B.Cu,via,/USB_IN_N,"via @(123.750,74.750)",13.35
+B.Cu,track,Net-(U3-VO1),track 0.30mm B.Cu,13.35
+F.Cu,via,/LED_1_R,"via @(170.250,149.000)",13.4
+F.Cu,via,/LED_1_B,"via @(169.400,149.000)",13.4
+F.Cu,via,/TAC_SWITCH_2,"via @(166.000,149.000)",13.4
+F.Cu,via,/LED_1_G,"via @(171.250,149.000)",13.4
+F.Cu,via,/LED_2_G,"via @(167.000,149.000)",13.4
+F.Cu,via,/LED_2_R,"via @(167.800,149.000)",13.4
+F.Cu,via,/LED_2_B,"via @(168.600,149.000)",13.4
+B.Cu,via,/LED_1_R,"via @(170.250,149.000)",13.4
+B.Cu,via,/LED_1_B,"via @(169.400,149.000)",13.4
+B.Cu,via,/TAC_SWITCH_2,"via @(166.000,149.000)",13.4
+B.Cu,via,/LED_1_G,"via @(171.250,149.000)",13.4
+B.Cu,via,/LED_2_G,"via @(167.000,149.000)",13.4
+B.Cu,via,/LED_2_R,"via @(167.800,149.000)",13.4
+B.Cu,via,/LED_2_B,"via @(168.600,149.000)",13.4
+B.Cu,track,/USB_IN_P,track 0.30mm B.Cu,13.4655
+B.Cu,pad,Net-(U3-VO1),C6.1,13.4806
+F.Cu,track,/USB_IN_N,track 0.20mm F.Cu,13.5
+F.Cu,track,/LED_1_B,track 0.20mm F.Cu,13.5
+B.Cu,track,/USB_IN_N,track 0.30mm B.Cu,13.5
+F.Cu,track,AUDIO_OUT_R,track 0.30mm F.Cu,13.55
+F.Cu,track,AUDIO_OUT_R,track 0.30mm F.Cu,13.55
+F.Cu,track,AUDIO_OUT_R,track 0.30mm F.Cu,13.55
+B.Cu,track,/ENCL_CLICK,track 0.30mm B.Cu,13.55
+F.Cu,track,/LED_2_R,track 0.20mm F.Cu,13.5501
+F.Cu,track,/LED_2_B,track 0.20mm F.Cu,13.5501
+F.Cu,track,/TAC_SWITCH_2,track 0.20mm F.Cu,13.6
+B.Cu,track,/LED_1_R,track 0.20mm B.Cu,13.6
+B.Cu,track,/LED_1_B,track 0.20mm B.Cu,13.6
+B.Cu,track,/TAC_SWITCH_2,track 0.20mm B.Cu,13.6
+B.Cu,track,/LED_1_G,track 0.20mm B.Cu,13.6
+B.Cu,track,/LED_2_G,track 0.20mm B.Cu,13.6
+B.Cu,track,/LED_2_R,track 0.20mm B.Cu,13.6
+B.Cu,track,/LED_2_B,track 0.20mm B.Cu,13.6
+F.Cu,via,/ENCL_B,"via @(103.500,95.500)",13.6194
+B.Cu,via,/ENCL_B,"via @(103.500,95.500)",13.6194
+F.Cu,via,/ENCR_CLICK,"via @(180.250,148.750)",13.65
+F.Cu,via,/DC_SPI,"via @(181.500,148.750)",13.65
+B.Cu,via,/ENCR_CLICK,"via @(180.250,148.750)",13.65
+B.Cu,via,/DC_SPI,"via @(181.500,148.750)",13.65
+B.Cu,track,/LED_1_R,track 0.20mm B.Cu,13.65
+B.Cu,track,/LED_2_R,track 0.20mm B.Cu,13.65
+B.Cu,track,/LED_1_B,track 0.20mm B.Cu,13.7
+B.Cu,track,/LED_2_B,track 0.20mm B.Cu,13.7
+F.Cu,track,/ENCL_B,track 0.30mm F.Cu,13.7694
+F.Cu,track,AUDIO_OUT_R,track 0.30mm F.Cu,13.8
+B.Cu,track,/ENCR_CLICK,track 0.30mm B.Cu,13.8
+B.Cu,track,/DC_SPI,track 0.30mm B.Cu,13.8
+F.Cu,pad,N/C,ENCR1.MP,13.8306
+B.Cu,pad,N/C,ENCR1.MP,13.8306
+F.Cu,via,/USB_IN_MCU_N,"via @(122.000,75.250)",13.85
+B.Cu,via,/USB_IN_MCU_N,"via @(122.000,75.250)",13.85
+B.Cu,track,/USB_IN_N,track 0.30mm B.Cu,13.85
+F.Cu,via,/USB_IN_MCU_N,"via @(109.000,148.500)",13.9
+F.Cu,via,/USB_IN_MCU_P,"via @(108.000,148.500)",13.9
+F.Cu,via,/TAC_SWITCH_1,"via @(110.000,148.500)",13.9
+F.Cu,via,/ENCL_A,"via @(111.000,148.500)",13.9
+F.Cu,via,/ENCL_B,"via @(112.000,148.500)",13.9
+F.Cu,via,/DSY_VIN,"via @(106.750,148.500)",13.9
+B.Cu,via,/USB_IN_MCU_N,"via @(109.000,148.500)",13.9
+B.Cu,via,/USB_IN_MCU_P,"via @(108.000,148.500)",13.9
+B.Cu,via,/TAC_SWITCH_1,"via @(110.000,148.500)",13.9
+B.Cu,via,/ENCL_A,"via @(111.000,148.500)",13.9
+B.Cu,via,/ENCL_B,"via @(112.000,148.500)",13.9
+B.Cu,via,/DSY_VIN,"via @(106.750,148.500)",13.9
+B.Cu,track,/SD_D2,track 0.30mm B.Cu,13.9444
+B.Cu,track,/DSY_VIN,track 0.50mm B.Cu,13.95
+F.Cu,track,AUDIO_OUT_R,track 0.30mm F.Cu,14.05
+B.Cu,track,/USB_IN_MCU_N,track 0.30mm B.Cu,14.05
+B.Cu,track,/USB_IN_MCU_P,track 0.30mm B.Cu,14.05
+B.Cu,track,/TAC_SWITCH_1,track 0.30mm B.Cu,14.05
+B.Cu,track,/ENCL_A,track 0.30mm B.Cu,14.05
+B.Cu,track,/ENCL_B,track 0.30mm B.Cu,14.05
+B.Cu,track,/USB_IN_MCU_N,track 0.10mm B.Cu,14.1
+F.Cu,via,/SD_D2,"via @(104.000,147.250)",14.1194
+B.Cu,via,/SD_D2,"via @(104.000,147.250)",14.1194
+F.Cu,via,AUDIO_OUT_L,"via @(191.747,148.259)",14.141
+B.Cu,via,AUDIO_OUT_L,"via @(191.747,148.259)",14.141
+F.Cu,via,AUDIO_OUT_L,"via @(195.750,148.250)",14.15
+B.Cu,via,AUDIO_OUT_L,"via @(195.750,148.250)",14.15
+B.Cu,pad,/USART1_TX,R1.1,14.1973
+F.Cu,track,/SD_D2,track 0.30mm F.Cu,14.2694
+B.Cu,track,/SD_D2,track 0.30mm B.Cu,14.2694
+F.Cu,track,AUDIO_OUT_L,track 0.30mm F.Cu,14.291
+B.Cu,track,AUDIO_OUT_L,track 0.30mm B.Cu,14.291
+B.Cu,track,AUDIO_OUT_L,track 0.30mm B.Cu,14.291
+F.Cu,track,AUDIO_OUT_L,track 0.30mm F.Cu,14.3
+F.Cu,track,AUDIO_OUT_L,track 0.30mm F.Cu,14.3
+F.Cu,pad,N/C,ENCL1.MP,14.3194
+B.Cu,pad,N/C,ENCL1.MP,14.3194
+F.Cu,via,/USB_IN_P,"via @(125.500,75.750)",14.35
+B.Cu,via,/USB_IN_P,"via @(125.500,75.750)",14.35
+F.Cu,pad,Net-(D3-A),SW1.2,14.3805
+B.Cu,pad,Net-(D3-A),SW1.2,14.3805
+B.Cu,track,/USART1_TX,track 0.30mm B.Cu,14.4473
+B.Cu,track,/USART1_TX,track 0.30mm B.Cu,14.4473
+B.Cu,pad,/MIDI_IN_TIP,R3.1,14.4506
+B.Cu,pad,Net-(D1-A),R3.2,14.4506
+F.Cu,track,/USB_IN_P,track 0.30mm F.Cu,14.5
+B.Cu,track,/USB_IN_MCU_N,track 0.10mm B.Cu,14.5
+F.Cu,track,/SD_D2,track 0.30mm F.Cu,14.5194
+F.Cu,track,AUDIO_OUT_L,track 0.30mm F.Cu,14.55
+F.Cu,track,AUDIO_OUT_L,track 0.30mm F.Cu,14.55
+B.Cu,track,/USART1_TX,track 0.30mm B.Cu,14.75
+B.Cu,track,Net-(D1-A),track 0.30mm B.Cu,14.7756
+F.Cu,via,/USART1_TX,"via @(202.750,76.250)",14.85
+B.Cu,via,/USART1_TX,"via @(202.750,76.250)",14.85
+F.Cu,via,/SD_D2,"via @(120.000,147.500)",14.9
+F.Cu,via,AUDIO_OUT_R,"via @(192.000,147.500)",14.9
+F.Cu,via,AUDIO_OUT_R,"via @(194.750,147.500)",14.9
+B.Cu,via,/SD_D2,"via @(120.000,147.500)",14.9
+B.Cu,via,AUDIO_OUT_R,"via @(192.000,147.500)",14.9
+B.Cu,via,AUDIO_OUT_R,"via @(194.750,147.500)",14.9
+F.Cu,track,AUDIO_OUT_L,track 0.30mm F.Cu,14.91
+B.Cu,pad,/USB_IN_N,U2.1,14.925
+B.Cu,pad,/USB_IN_MCU_N,U2.6,14.925
+F.Cu,track,/USART1_TX,track 0.30mm F.Cu,15.0
+F.Cu,track,AUDIO_OUT_L,track 0.30mm F.Cu,15.05
+F.Cu,track,AUDIO_OUT_R,track 0.30mm F.Cu,15.05
+F.Cu,track,AUDIO_OUT_R,track 0.30mm F.Cu,15.05
+B.Cu,track,/SD_D2,track 0.30mm B.Cu,15.05
+B.Cu,track,AUDIO_OUT_R,track 0.30mm B.Cu,15.05
+B.Cu,track,AUDIO_OUT_R,track 0.30mm B.Cu,15.05
+F.Cu,zone,GND,zone GND F.Cu,15.1005
+B.Cu,pad,GND,P1.11,15.1644
+F.Cu,pad,AUDIO_OUT_L,Headphones1.1,15.3
+F.Cu,pad,Net-(C2-Pad1),Headphones1.2,15.3
+F.Cu,pad,GND,Headphones1.3,15.3
+B.Cu,pad,AUDIO_OUT_L,Headphones1.1,15.3
+B.Cu,pad,Net-(C2-Pad1),Headphones1.2,15.3
+B.Cu,pad,GND,Headphones1.3,15.3
+B.Cu,track,AUDIO_OUT_R,track 0.30mm B.Cu,15.3
+B.Cu,track,/+5V_USB,track 0.30mm B.Cu,15.3998
+B.Cu,track,Net-(D3-A),track 0.30mm B.Cu,15.4805
+F.Cu,track,/USB_IN_MCU_P,track 0.30mm F.Cu,15.5
+B.Cu,pad,GND,U2.2,15.5
+B.Cu,pad,/+5V_USB,U2.5,15.5
+B.Cu,track,GND,track 0.30mm B.Cu,15.5
+B.Cu,track,/+5V_USB,track 0.30mm B.Cu,15.5
+F.Cu,track,/TAC_SWITCH_2,track 0.20mm F.Cu,15.551
+F.Cu,track,/TAC_SWITCH_2,track 0.20mm F.Cu,15.551
+F.Cu,track,/TAC_SWITCH_2,track 0.20mm F.Cu,15.551
+B.Cu,track,/SD_D2,track 0.30mm B.Cu,15.59
+F.Cu,via,/USB_IN_MCU_P,"via @(120.750,77.000)",15.6
+B.Cu,via,/USB_IN_MCU_P,"via @(120.750,77.000)",15.6
+B.Cu,track,Net-(D2-A),track 0.50mm B.Cu,15.6
+B.Cu,track,HEADPHONE_OUT_L,track 0.30mm B.Cu,15.6
+F.Cu,track,AUDIO_OUT_R,track 0.30mm F.Cu,15.62
+B.Cu,pad,Net-(D2-A),D5.1,15.7
+B.Cu,pad,Net-(D2-A),D2.2,15.7
+B.Cu,track,HEADPHONE_OUT_L,track 0.30mm B.Cu,15.7
+B.Cu,pad,HEADPHONE_OUT_L,R22.1,15.725
+B.Cu,pad,GND,R22.2,15.725
+F.Cu,track,/USB_IN_P,track 0.30mm F.Cu,15.75
+B.Cu,track,/USB_IN_MCU_P,track 0.30mm B.Cu,15.75
+F.Cu,zone,GND,zone GND F.Cu,15.8505
+F.Cu,zone,GND,zone GND F.Cu,15.8505
+F.Cu,via,/TAC_SWITCH_2,"via @(166.000,146.500)",15.9
+F.Cu,via,/TAC_SWITCH_2,"via @(192.000,146.500)",15.9
+F.Cu,via,/TAC_SWITCH_2,"via @(195.000,146.500)",15.9
+B.Cu,via,/TAC_SWITCH_2,"via @(166.000,146.500)",15.9
+B.Cu,via,/TAC_SWITCH_2,"via @(192.000,146.500)",15.9
+B.Cu,via,/TAC_SWITCH_2,"via @(195.000,146.500)",15.9
+F.Cu,via,/LED_2_G,"via @(167.000,146.449)",15.951
+B.Cu,via,/LED_2_G,"via @(167.000,146.449)",15.951
+B.Cu,pad,/USB_IN_P,U2.3,16.0
+B.Cu,pad,/USB_IN_MCU_P,U2.4,16.0
+B.Cu,track,Net-(D2-A),track 0.50mm B.Cu,16.0
+B.Cu,track,/USB_IN_MCU_P,track 0.30mm B.Cu,16.0375
+B.Cu,track,/USB_IN_P,track 0.30mm B.Cu,16.0375
+B.Cu,track,AUDIO_OUT_L,track 0.30mm B.Cu,16.05
+B.Cu,track,AUDIO_OUT_L,track 0.30mm B.Cu,16.05
+B.Cu,track,HEADPHONE_OUT_L,track 0.30mm B.Cu,16.05
+F.Cu,track,/TAC_SWITCH_2,track 0.20mm F.Cu,16.1
+F.Cu,track,/TAC_SWITCH_2,track 0.20mm F.Cu,16.1
+F.Cu,track,/LED_2_G,track 0.20mm F.Cu,16.1
+B.Cu,track,HEADPHONE_OUT_L,track 0.30mm B.Cu,16.1
+B.Cu,track,/TAC_SWITCH_2,track 0.20mm B.Cu,16.1
+B.Cu,track,/LED_2_G,track 0.20mm B.Cu,16.151
+F.Cu,track,/USB_IN_P,track 0.30mm F.Cu,16.25
+F.Cu,zone,GND,zone GND F.Cu,16.3294
+B.Cu,zone,GND,zone GND B.Cu,16.3294
+F.Cu,pad,/RES_SPI,A1.1,16.34
+F.Cu,pad,/SD_D3,A1.2,16.34
+F.Cu,pad,/SD_D2,A1.3,16.34
+F.Cu,pad,/SD_D1,A1.4,16.34
+F.Cu,pad,/SD_D0,A1.5,16.34
+F.Cu,pad,/SD_CMD,A1.6,16.34
+F.Cu,pad,/SD_CK,A1.7,16.34
+F.Cu,pad,/CS_SPI,A1.8,16.34
+F.Cu,pad,/SCLK_SPI,A1.9,16.34
+F.Cu,pad,/TAC_SHIFT_R,A1.10,16.34
+F.Cu,pad,/SD_IN_SPI,A1.11,16.34
+F.Cu,pad,/ENCR_A,A1.12,16.34
+F.Cu,pad,/ENCR_B,A1.13,16.34
+F.Cu,pad,/USART1_TX,A1.14,16.34
+F.Cu,pad,/USART1_RX,A1.15,16.34
+F.Cu,pad,AUDIO_IN_L,A1.16,16.34
+F.Cu,pad,AUDIO_MIC_IN_R,A1.17,16.34
+F.Cu,pad,AUDIO_OUT_L,A1.18,16.34
+F.Cu,pad,AUDIO_OUT_R,A1.19,16.34
+F.Cu,pad,GND,A1.20,16.34
+B.Cu,pad,/RES_SPI,A1.1,16.34
+B.Cu,pad,/SD_D3,A1.2,16.34
+B.Cu,pad,/SD_D2,A1.3,16.34
+B.Cu,pad,/SD_D1,A1.4,16.34
+B.Cu,pad,/SD_D0,A1.5,16.34
+B.Cu,pad,/SD_CMD,A1.6,16.34
+B.Cu,pad,/SD_CK,A1.7,16.34
+B.Cu,pad,/CS_SPI,A1.8,16.34
+B.Cu,pad,/SCLK_SPI,A1.9,16.34
+B.Cu,pad,/TAC_SHIFT_R,A1.10,16.34
+B.Cu,pad,/SD_IN_SPI,A1.11,16.34
+B.Cu,pad,/ENCR_A,A1.12,16.34
+B.Cu,pad,/ENCR_B,A1.13,16.34
+B.Cu,pad,/USART1_TX,A1.14,16.34
+B.Cu,pad,/USART1_RX,A1.15,16.34
+B.Cu,pad,AUDIO_IN_L,A1.16,16.34
+B.Cu,pad,AUDIO_MIC_IN_R,A1.17,16.34
+B.Cu,pad,AUDIO_OUT_L,A1.18,16.34
+B.Cu,pad,AUDIO_OUT_R,A1.19,16.34
+B.Cu,pad,GND,A1.20,16.34
+F.Cu,via,/LED_2_R,"via @(167.750,145.900)",16.5
+B.Cu,via,/LED_2_R,"via @(167.750,145.900)",16.5
+F.Cu,via,/USB_IN_P,"via @(126.000,78.000)",16.6
+F.Cu,track,/TAC_SWITCH_2,track 0.20mm F.Cu,16.6
+B.Cu,via,/USB_IN_P,"via @(126.000,78.000)",16.6
+B.Cu,track,/USB_IN_P,track 0.30mm B.Cu,16.6
+B.Cu,track,/LED_2_G,track 0.20mm B.Cu,16.6
+B.Cu,pad,Net-(D1-K),D1.1,16.6052
+B.Cu,pad,Net-(D1-A),D1.2,16.6052
+B.Cu,track,Net-(D1-A),track 0.30mm B.Cu,16.6478
+F.Cu,via,/LED_2_B,"via @(168.534,145.743)",16.6569
+B.Cu,via,/LED_2_B,"via @(168.534,145.743)",16.6569
+B.Cu,track,Net-(D1-A),track 0.30mm B.Cu,16.6802
+B.Cu,track,Net-(D1-A),track 0.30mm B.Cu,16.6802
+B.Cu,track,Net-(D1-K),track 0.30mm B.Cu,16.6802
+B.Cu,track,/LED_2_R,track 0.20mm B.Cu,16.7
+B.Cu,track,/USB_IN_P,track 0.30mm B.Cu,16.75
+B.Cu,track,AUDIO_OUT_L,track 0.30mm B.Cu,16.8
+B.Cu,track,/LED_2_B,track 0.20mm B.Cu,16.8224
+B.Cu,track,/LED_2_R,track 0.20mm B.Cu,16.85
+B.Cu,track,/LED_2_B,track 0.20mm B.Cu,16.8569
+F.Cu,via,/DSY_VIN,"via @(106.750,134.750)",16.8694
+B.Cu,via,/DSY_VIN,"via @(106.750,134.750)",16.8694
+F.Cu,via,/DC_SPI,"via @(181.500,145.499)",16.901
+B.Cu,via,/DC_SPI,"via @(181.500,145.499)",16.901
+F.Cu,track,/DSY_VIN,track 0.50mm F.Cu,16.9194
+F.Cu,track,/DSY_VIN,track 0.50mm F.Cu,16.9194
+F.Cu,pad,/ENCR_B,ENCR1.B,16.9306
+B.Cu,pad,/ENCR_B,ENCR1.B,16.9306
+F.Cu,track,/USART1_TX,track 0.30mm F.Cu,17.04
+F.Cu,track,AUDIO_IN_L,track 0.30mm F.Cu,17.04
+F.Cu,track,/USART1_RX,track 0.30mm F.Cu,17.04
+F.Cu,track,/ENCR_B,track 0.30mm F.Cu,17.04
+F.Cu,track,/ENCR_A,track 0.30mm F.Cu,17.04
+F.Cu,track,/TAC_SHIFT_R,track 0.30mm F.Cu,17.04
+F.Cu,track,/SD_IN_SPI,track 0.30mm F.Cu,17.04
+F.Cu,track,/SCLK_SPI,track 0.30mm F.Cu,17.04
+F.Cu,track,/CS_SPI,track 0.30mm F.Cu,17.04
+B.Cu,track,/SD_CK,track 0.30mm B.Cu,17.04
+B.Cu,track,/SD_D3,track 0.30mm B.Cu,17.04
+B.Cu,track,/SD_D0,track 0.30mm B.Cu,17.04
+B.Cu,track,/SD_CMD,track 0.30mm B.Cu,17.04
+B.Cu,track,/SD_D1,track 0.30mm B.Cu,17.04
+B.Cu,track,/RES_SPI,track 0.30mm B.Cu,17.04
+F.Cu,track,/DC_SPI,track 0.30mm F.Cu,17.051
+F.Cu,track,/DC_SPI,track 0.30mm F.Cu,17.051
+F.Cu,track,AUDIO_MIC_IN_R,track 0.20mm F.Cu,17.09
+F.Cu,pad,GND,ENCR1.S2,17.1806
+B.Cu,pad,GND,ENCR1.S2,17.1806
+B.Cu,track,/LED_2_B,track 0.20mm B.Cu,17.3155
+B.Cu,track,/LED_2_B,track 0.20mm B.Cu,17.35
+F.Cu,zone,GND,zone GND F.Cu,17.3602
+F.Cu,pad,/ENCL_A,ENCL1.A,17.4194
+B.Cu,pad,/ENCL_A,ENCL1.A,17.4194
+B.Cu,track,/ENCL_A,track 0.30mm B.Cu,17.5194
+B.Cu,track,/ENCR_CLICK,track 0.30mm B.Cu,17.55
+F.Cu,via,/ENCR_CLICK,"via @(180.500,144.750)",17.65
+B.Cu,via,/ENCR_CLICK,"via @(180.500,144.750)",17.65
+F.Cu,pad,/ENCL_CLICK,ENCL1.S1,17.6694
+B.Cu,pad,/ENCL_CLICK,ENCL1.S1,17.6694
+F.Cu,track,/ENCR_B,track 0.30mm F.Cu,17.7806
+F.Cu,track,/ENCR_B,track 0.30mm F.Cu,17.7806
+F.Cu,pad,AUDIO_OUT_R,Headphones1.4,17.8
+F.Cu,pad,Net-(C3-Pad1),Headphones1.5,17.8
+F.Cu,pad,GND,Headphones1.6,17.8
+F.Cu,track,AUDIO_OUT_R,track 0.30mm F.Cu,17.8
+F.Cu,track,/ENCR_CLICK,track 0.30mm F.Cu,17.8
+F.Cu,track,/ENCR_CLICK,track 0.30mm F.Cu,17.8
+B.Cu,pad,AUDIO_OUT_R,Headphones1.4,17.8
+B.Cu,pad,Net-(C3-Pad1),Headphones1.5,17.8
+B.Cu,pad,GND,Headphones1.6,17.8
+F.Cu,track,AUDIO_MIC_IN_R,track 0.20mm F.Cu,17.85
+F.Cu,via,/ENCR_CLICK,"via @(189.500,144.500)",17.9
+B.Cu,via,/ENCR_CLICK,"via @(189.500,144.500)",17.9
+B.Cu,track,/ENCR_CLICK,track 0.30mm B.Cu,18.05
+B.Cu,track,/LED_2_R,track 0.20mm B.Cu,18.1
+F.Cu,via,/USB_IN_MCU_P,"via @(108.000,134.750)",18.1194
+F.Cu,via,/USB_IN_MCU_P,"via @(108.000,119.000)",18.1194
+F.Cu,via,/USB_IN_MCU_P,"via @(108.000,122.750)",18.1194
+F.Cu,via,/ENCL_A,"via @(108.000,104.750)",18.1194
+B.Cu,via,/USB_IN_MCU_P,"via @(108.000,134.750)",18.1194
+B.Cu,via,/USB_IN_MCU_P,"via @(108.000,119.000)",18.1194
+B.Cu,via,/USB_IN_MCU_P,"via @(108.000,122.750)",18.1194
+B.Cu,via,/ENCL_A,"via @(108.000,104.750)",18.1194
+F.Cu,via,/DC_SPI,"via @(191.000,144.250)",18.15
+B.Cu,via,/DC_SPI,"via @(191.000,144.250)",18.15
+F.Cu,pad,N/C,SW1.3,18.1905
+B.Cu,pad,N/C,SW1.3,18.1905
+B.Cu,track,Net-(D1-A),track 0.30mm B.Cu,18.25
+B.Cu,track,Net-(D3-A),track 0.30mm B.Cu,18.2555
+F.Cu,track,/ENCL_CLICK,track 0.30mm F.Cu,18.2694
+F.Cu,track,/USB_IN_MCU_P,track 0.30mm F.Cu,18.2694
+F.Cu,track,/USB_IN_MCU_P,track 0.30mm F.Cu,18.2694
+F.Cu,track,/ENCL_A,track 0.30mm F.Cu,18.2694
+F.Cu,track,/ENCL_A,track 0.30mm F.Cu,18.2694
+B.Cu,track,/USB_IN_MCU_P,track 0.30mm B.Cu,18.2694
+B.Cu,track,/ENCL_A,track 0.30mm B.Cu,18.2694
+B.Cu,track,/DC_SPI,track 0.30mm B.Cu,18.3
+F.Cu,track,AUDIO_MIC_IN_R,track 0.20mm F.Cu,18.45
+B.Cu,pad,GND,D5.2,18.5
+B.Cu,pad,Net-(D2-K),D2.1,18.5
+F.Cu,zone,GND,zone GND F.Cu,18.5065
+F.Cu,track,/DSY_VIN,track 0.50mm F.Cu,18.5129
+F.Cu,track,/ENCR_B,track 0.30mm F.Cu,18.5306
+F.Cu,track,AUDIO_OUT_R,track 0.30mm F.Cu,18.55
+B.Cu,track,AUDIO_OUT_R,track 0.30mm B.Cu,18.55
+B.Cu,track,Net-(C3-Pad1),track 0.30mm B.Cu,18.55
+F.Cu,zone,GND,zone GND F.Cu,18.5811
+B.Cu,track,/SD_CK,track 0.30mm B.Cu,18.6
+B.Cu,track,/SD_D0,track 0.30mm B.Cu,18.66
+F.Cu,track,AUDIO_IN_L,track 0.30mm F.Cu,18.73
+F.Cu,track,/TAC_SHIFT_L,track 0.30mm F.Cu,18.75
+F.Cu,track,/ENCR_B,track 0.30mm F.Cu,18.8
+F.Cu,track,/ENCR_B,track 0.30mm F.Cu,18.8
+B.Cu,track,Net-(D2-K),track 0.50mm B.Cu,18.8
+B.Cu,track,/DC_SPI,track 0.30mm B.Cu,18.8
+F.Cu,track,Net-(Q1-B),track 0.20mm F.Cu,18.85
+F.Cu,track,Net-(Q1-B),track 0.20mm F.Cu,18.85
+F.Cu,track,Net-(Q1-B),track 0.20mm F.Cu,18.85
+B.Cu,pad,HEADPHONE_OUT_L,C6.2,18.8806
+B.Cu,track,Net-(D2-K),track 0.50mm B.Cu,18.9
+F.Cu,track,/CS_SPI,track 0.30mm F.Cu,19.03
+F.Cu,track,AUDIO_MIC_IN_R,track 0.20mm F.Cu,19.1
+B.Cu,track,/LED_2_G,track 0.20mm B.Cu,19.1
+F.Cu,via,/USB_IN_MCU_N,"via @(109.000,134.750)",19.1194
+F.Cu,via,/USB_IN_MCU_N,"via @(109.000,121.750)",19.1194
+F.Cu,via,/USB_IN_MCU_N,"via @(109.000,118.750)",19.1194
+B.Cu,via,/USB_IN_MCU_N,"via @(109.000,134.750)",19.1194
+B.Cu,via,/USB_IN_MCU_N,"via @(109.000,121.750)",19.1194
+B.Cu,via,/USB_IN_MCU_N,"via @(109.000,118.750)",19.1194
+F.Cu,via,/USART1_TX,"via @(152.250,143.250)",19.15
+F.Cu,via,/SD_CK,"via @(130.000,143.250)",19.15
+F.Cu,via,AUDIO_IN_L,"via @(155.250,143.250)",19.15
+F.Cu,via,/USART1_RX,"via @(154.250,143.250)",19.15
+B.Cu,via,/USART1_TX,"via @(152.250,143.250)",19.15
+B.Cu,via,/SD_CK,"via @(130.000,143.250)",19.15
+B.Cu,via,AUDIO_IN_L,"via @(155.250,143.250)",19.15
+B.Cu,via,/USART1_RX,"via @(154.250,143.250)",19.15
+B.Cu,track,Net-(D3-A),track 0.30mm B.Cu,19.25
+F.Cu,track,/USB_IN_MCU_N,track 0.30mm F.Cu,19.2694
+F.Cu,track,/USB_IN_MCU_N,track 0.30mm F.Cu,19.2694
+B.Cu,track,/USB_IN_MCU_N,track 0.30mm B.Cu,19.2694
+F.Cu,track,/USART1_TX,track 0.30mm F.Cu,19.3
+F.Cu,track,/SD_CK,track 0.30mm F.Cu,19.3
+F.Cu,track,/SD_CK,track 0.30mm F.Cu,19.3
+F.Cu,track,/USART1_RX,track 0.30mm F.Cu,19.3
+B.Cu,track,/USART1_TX,track 0.30mm B.Cu,19.3
+B.Cu,track,AUDIO_IN_L,track 0.30mm B.Cu,19.3
+B.Cu,track,/USART1_RX,track 0.30mm B.Cu,19.3
+F.Cu,pad,GND,J8.1,19.3509
+F.Cu,pad,/+3V3_OLED,J8.2,19.3509
+F.Cu,pad,unconnected-(J8-Pin_3-Pad3),J8.3,19.3509
+F.Cu,pad,/DC_SPI,J8.4,19.3509
+F.Cu,pad,GND,J8.5,19.3509
+F.Cu,pad,GND,J8.6,19.3509
+F.Cu,pad,/SCLK_SPI,J8.7,19.3509
+F.Cu,pad,/SD_IN_SPI,J8.8,19.3509
+F.Cu,pad,unconnected-(J8-Pin_9-Pad9),J8.9,19.3509
+F.Cu,pad,GND,J8.10,19.3509
+F.Cu,pad,GND,J8.11,19.3509
+F.Cu,pad,GND,J8.12,19.3509
+F.Cu,pad,GND,J8.13,19.3509
+F.Cu,pad,GND,J8.14,19.3509
+F.Cu,pad,unconnected-(J8-Pin_15-Pad15),J8.15,19.3509
+F.Cu,pad,/RES_SPI,J8.16,19.3509
+F.Cu,pad,/CS_SPI,J8.17,19.3509
+F.Cu,pad,unconnected-(J8-Pin_18-Pad18),J8.18,19.3509
+F.Cu,pad,GND,J8.19,19.3509
+F.Cu,pad,GND,J8.20,19.3509
+B.Cu,pad,GND,J8.1,19.3509
+B.Cu,pad,/+3V3_OLED,J8.2,19.3509
+B.Cu,pad,unconnected-(J8-Pin_3-Pad3),J8.3,19.3509
+B.Cu,pad,/DC_SPI,J8.4,19.3509
+B.Cu,pad,GND,J8.5,19.3509
+B.Cu,pad,GND,J8.6,19.3509
+B.Cu,pad,/SCLK_SPI,J8.7,19.3509
+B.Cu,pad,/SD_IN_SPI,J8.8,19.3509
+B.Cu,pad,unconnected-(J8-Pin_9-Pad9),J8.9,19.3509
+B.Cu,pad,GND,J8.10,19.3509
+B.Cu,pad,GND,J8.11,19.3509
+B.Cu,pad,GND,J8.12,19.3509
+B.Cu,pad,GND,J8.13,19.3509
+B.Cu,pad,GND,J8.14,19.3509
+B.Cu,pad,unconnected-(J8-Pin_15-Pad15),J8.15,19.3509
+B.Cu,pad,/RES_SPI,J8.16,19.3509
+B.Cu,pad,/CS_SPI,J8.17,19.3509
+B.Cu,pad,unconnected-(J8-Pin_18-Pad18),J8.18,19.3509
+B.Cu,pad,GND,J8.19,19.3509
+B.Cu,pad,GND,J8.20,19.3509
+F.Cu,pad,GND,ENCR1.C,19.4306
+B.Cu,pad,GND,ENCR1.C,19.4306
+F.Cu,track,Net-(Q1-B),track 0.20mm F.Cu,19.6
+F.Cu,track,Net-(Q1-B),track 0.20mm F.Cu,19.6
+F.Cu,via,/LED_1_B,"via @(159.750,142.750)",19.65
+B.Cu,via,/LED_1_B,"via @(159.750,142.750)",19.65
+B.Cu,pad,/LED_1_B,R37.1,19.725
+F.Cu,track,/LED_1_B,track 0.20mm F.Cu,19.85
+F.Cu,track,/LED_1_B,track 0.20mm F.Cu,19.85
+F.Cu,track,Net-(Q2-B),track 0.20mm F.Cu,19.85
+F.Cu,track,Net-(Q2-B),track 0.20mm F.Cu,19.85
+F.Cu,track,Net-(Q2-B),track 0.20mm F.Cu,19.85
+B.Cu,track,/LED_1_B,track 0.20mm B.Cu,19.85
+F.Cu,track,/TAC_SHIFT_R,track 0.30mm F.Cu,19.86
+F.Cu,pad,GND,ENCL1.C,19.9194
+B.Cu,pad,GND,ENCL1.C,19.9194
+B.Cu,track,/+3V3_OLED,track 0.50mm B.Cu,19.9509
+B.Cu,pad,/MIDI_IN_RING,R2.1,19.9661
+B.Cu,pad,Net-(R2-Pad2),R2.2,19.9661
+B.Cu,pad,Net-(R2-Pad2),R5.1,19.9962
+B.Cu,pad,Net-(D1-K),R5.2,19.9962
+F.Cu,via,/ENCL_CLICK,"via @(174.250,142.400)",20.0
+B.Cu,via,/ENCL_CLICK,"via @(174.250,142.400)",20.0
+B.Cu,track,/LED_1_B,track 0.20mm B.Cu,20.025
+B.Cu,track,/ENCR_CLICK,track 0.30mm B.Cu,20.0306
+F.Cu,track,/SD_IN_SPI,track 0.30mm F.Cu,20.0509
+F.Cu,track,/SCLK_SPI,track 0.30mm F.Cu,20.0509
+F.Cu,track,/DC_SPI,track 0.30mm F.Cu,20.0509
+F.Cu,track,/CS_SPI,track 0.30mm F.Cu,20.0509
+F.Cu,track,/RES_SPI,track 0.30mm F.Cu,20.0509
+F.Cu,via,/TAC_SWITCH_1,"via @(110.000,132.250)",20.1194
+B.Cu,via,/TAC_SWITCH_1,"via @(110.000,132.250)",20.1194
+F.Cu,via,/ENCR_CLICK,"via @(191.500,142.250)",20.15
+F.Cu,via,/ENCR_CLICK,"via @(189.500,142.250)",20.15
+F.Cu,via,/ENCR_CLICK,"via @(195.500,142.250)",20.15
+F.Cu,via,/ENCR_CLICK,"via @(210.000,142.250)",20.15
+F.Cu,via,/ENCR_CLICK,"via @(208.000,142.250)",20.15
+F.Cu,via,/LED_1_R,"via @(170.300,142.250)",20.15
+F.Cu,via,/LED_1_B,"via @(169.500,142.250)",20.15
+F.Cu,via,/LED_1_G,"via @(171.250,142.250)",20.15
+F.Cu,track,/ENCL_CLICK,track 0.30mm F.Cu,20.15
+B.Cu,via,/ENCR_CLICK,"via @(191.500,142.250)",20.15
+B.Cu,via,/ENCR_CLICK,"via @(189.500,142.250)",20.15
+B.Cu,via,/ENCR_CLICK,"via @(195.500,142.250)",20.15
+B.Cu,via,/ENCR_CLICK,"via @(210.000,142.250)",20.15
+B.Cu,via,/ENCR_CLICK,"via @(208.000,142.250)",20.15
+B.Cu,via,/LED_1_R,"via @(170.300,142.250)",20.15
+B.Cu,via,/LED_1_B,"via @(169.500,142.250)",20.15
+B.Cu,via,/LED_1_G,"via @(171.250,142.250)",20.15
+B.Cu,track,/SD_CMD,track 0.30mm B.Cu,20.2
+F.Cu,track,/TAC_SWITCH_1,track 0.30mm F.Cu,20.2694
+B.Cu,track,Net-(R2-Pad2),track 0.30mm B.Cu,20.2911
+F.Cu,track,/ENCL_CLICK,track 0.30mm F.Cu,20.3
+F.Cu,track,/ENCL_CLICK,track 0.30mm F.Cu,20.3
+F.Cu,track,/ENCR_CLICK,track 0.30mm F.Cu,20.3
+F.Cu,track,/ENCR_CLICK,track 0.30mm F.Cu,20.3
+B.Cu,track,/ENCR_CLICK,track 0.30mm B.Cu,20.3
+B.Cu,track,/ENCR_CLICK,track 0.30mm B.Cu,20.3
+B.Cu,track,Net-(D1-K),track 0.30mm B.Cu,20.3032
+B.Cu,track,Net-(D1-K),track 0.30mm B.Cu,20.3212
+B.Cu,track,Net-(R2-Pad2),track 0.30mm B.Cu,20.3212
+F.Cu,zone,GND,zone GND F.Cu,20.3304
+F.Cu,zone,GND,zone GND F.Cu,20.3304
+B.Cu,track,GND,track 0.20mm B.Cu,20.3306
+F.Cu,track,/LED_1_R,track 0.20mm F.Cu,20.35
+F.Cu,track,/LED_1_G,track 0.20mm F.Cu,20.35
+F.Cu,track,Net-(Q2-B),track 0.20mm F.Cu,20.35
+F.Cu,track,Net-(Q2-B),track 0.20mm F.Cu,20.35
+F.Cu,via,/USART1_TX,"via @(152.250,142.000)",20.4
+F.Cu,via,AUDIO_IN_L,"via @(155.250,142.000)",20.4
+F.Cu,via,/USART1_RX,"via @(154.250,142.000)",20.4
+F.Cu,via,/TAC_SHIFT_L,"via @(172.500,142.000)",20.4
+B.Cu,via,/USART1_TX,"via @(152.250,142.000)",20.4
+B.Cu,via,AUDIO_IN_L,"via @(155.250,142.000)",20.4
+B.Cu,via,/USART1_RX,"via @(154.250,142.000)",20.4
+B.Cu,via,/TAC_SHIFT_L,"via @(172.500,142.000)",20.4
+F.Cu,track,/USART1_TX,track 0.30mm F.Cu,20.55
+F.Cu,track,AUDIO_IN_L,track 0.30mm F.Cu,20.55
+F.Cu,track,/USART1_RX,track 0.30mm F.Cu,20.55
+F.Cu,track,/LED_1_R,track 0.20mm F.Cu,20.55
+F.Cu,track,/TAC_SHIFT_L,track 0.30mm F.Cu,20.55
+B.Cu,pad,Net-(D2-K),D3.1,20.6
+B.Cu,pad,Net-(D3-A),D3.2,20.6
+F.Cu,track,/TAC_SWITCH_1,track 0.30mm F.Cu,20.7694
+F.Cu,track,/SCLK_SPI,track 0.30mm F.Cu,20.811
+F.Cu,track,/LED_1_G,track 0.20mm F.Cu,20.85
+F.Cu,via,/LED_1_R,"via @(161.000,141.500)",20.9
+B.Cu,via,/LED_1_R,"via @(161.000,141.500)",20.9
+B.Cu,track,Net-(D2-K),track 0.50mm B.Cu,20.9
+B.Cu,track,Net-(D3-A),track 0.30mm B.Cu,21.0
+B.Cu,track,Net-(D3-A),track 0.30mm B.Cu,21.0
+F.Cu,track,/ENCL_CLICK,track 0.30mm F.Cu,21.0194
+F.Cu,track,/USART1_TX,track 0.30mm F.Cu,21.05
+F.Cu,track,/LED_1_R,track 0.20mm F.Cu,21.1
+F.Cu,track,Net-(Q1-B),track 0.20mm F.Cu,21.1
+B.Cu,track,/LED_1_R,track 0.20mm B.Cu,21.1
+B.Cu,track,/LED_1_R,track 0.20mm B.Cu,21.1
+F.Cu,via,/ENCL_A,"via @(111.000,130.750)",21.1194
+F.Cu,via,/ENCL_A,"via @(111.000,118.500)",21.1194
+F.Cu,via,/ENCL_A,"via @(111.000,121.500)",21.1194
+B.Cu,via,/ENCL_A,"via @(111.000,130.750)",21.1194
+B.Cu,via,/ENCL_A,"via @(111.000,118.500)",21.1194
+B.Cu,via,/ENCL_A,"via @(111.000,121.500)",21.1194
+F.Cu,track,/ENCL_A,track 0.30mm F.Cu,21.2694
+F.Cu,track,/ENCL_A,track 0.30mm F.Cu,21.2694
+B.Cu,track,/ENCL_A,track 0.30mm B.Cu,21.2694
+F.Cu,track,/TAC_SHIFT_L,track 0.30mm F.Cu,21.3
+F.Cu,track,/TAC_SHIFT_L,track 0.30mm F.Cu,21.3
+F.Cu,track,/TAC_SHIFT_L,track 0.30mm F.Cu,21.3
+B.Cu,track,/+3V3_OLED,track 0.50mm B.Cu,21.3678
+B.Cu,pad,Net-(Q1-B),R37.2,21.375
+F.Cu,via,/ENCL_CLICK,"via @(187.500,141.000)",21.4
+F.Cu,via,Net-(LED2-AB),"via @(189.250,141.000)",21.4
+F.Cu,via,Net-(Q1-B),"via @(151.500,141.000)",21.4
+B.Cu,via,/ENCL_CLICK,"via @(187.500,141.000)",21.4
+B.Cu,via,Net-(LED2-AB),"via @(189.250,141.000)",21.4
+B.Cu,via,Net-(Q1-B),"via @(151.500,141.000)",21.4
+B.Cu,track,/ENCL_CLICK,track 0.30mm B.Cu,21.55
+B.Cu,track,/SD_CMD,track 0.30mm B.Cu,21.55
+B.Cu,track,Net-(C3-Pad1),track 0.30mm B.Cu,21.55
+F.Cu,track,Net-(LED2-AB),track 0.20mm F.Cu,21.6
+F.Cu,track,Net-(LED2-AB),track 0.20mm F.Cu,21.6
+B.Cu,track,Net-(LED2-AB),track 0.20mm B.Cu,21.6
+B.Cu,track,Net-(Q1-B),track 0.20mm B.Cu,21.6
+F.Cu,track,/SD_IN_SPI,track 0.30mm F.Cu,21.607
+F.Cu,via,/ENCR_B,"via @(232.750,125.500)",21.6306
+B.Cu,via,/ENCR_B,"via @(232.750,125.500)",21.6306
+F.Cu,via,/LED_1_G,"via @(163.000,140.750)",21.65
+F.Cu,via,/TAC_SHIFT_L,"via @(186.000,140.750)",21.65
+B.Cu,via,/LED_1_G,"via @(163.000,140.750)",21.65
+B.Cu,via,/TAC_SHIFT_L,"via @(186.000,140.750)",21.65
+B.Cu,track,Net-(Q1-B),track 0.20mm B.Cu,21.675
+B.Cu,pad,/LED_1_R,R36.1,21.725
+B.Cu,track,/ENCR_B,track 0.30mm B.Cu,21.7806
+B.Cu,track,/TAC_SHIFT_L,track 0.30mm B.Cu,21.8
+F.Cu,track,/LED_1_G,track 0.20mm F.Cu,21.85
+B.Cu,track,/LED_1_G,track 0.20mm B.Cu,21.85
+B.Cu,track,Net-(LED2-AB),track 0.20mm B.Cu,21.85
+F.Cu,pad,/ENCR_A,ENCR1.A,21.9306
+B.Cu,pad,/ENCR_A,ENCR1.A,21.9306
+B.Cu,track,/ENCR_A,track 0.30mm B.Cu,21.9942
+B.Cu,track,/ENCR_A,track 0.30mm B.Cu,22.0306
+F.Cu,track,AUDIO_IN_L,track 0.30mm F.Cu,22.05
+F.Cu,track,AUDIO_IN_L,track 0.30mm F.Cu,22.05
+F.Cu,track,AUDIO_IN_L,track 0.30mm F.Cu,22.05
+F.Cu,track,AUDIO_IN_L,track 0.30mm F.Cu,22.05
+F.Cu,track,/USART1_RX,track 0.30mm F.Cu,22.05
+B.Cu,track,Net-(C3-Pad1),track 0.30mm B.Cu,22.05
+F.Cu,via,/ENCL_B,"via @(112.000,105.000)",22.1194
+F.Cu,via,/ENCL_B,"via @(112.000,121.500)",22.1194
+F.Cu,via,/ENCL_B,"via @(112.000,118.750)",22.1194
+F.Cu,via,/ENCL_B,"via @(112.000,130.750)",22.1194
+B.Cu,via,/ENCL_B,"via @(112.000,105.000)",22.1194
+B.Cu,via,/ENCL_B,"via @(112.000,121.500)",22.1194
+B.Cu,via,/ENCL_B,"via @(112.000,118.750)",22.1194
+B.Cu,via,/ENCL_B,"via @(112.000,130.750)",22.1194
+F.Cu,via,Net-(C3-Pad1),"via @(229.000,140.250)",22.15
+F.Cu,via,Net-(C3-Pad1),"via @(222.500,140.250)",22.15
+B.Cu,via,Net-(C3-Pad1),"via @(229.000,140.250)",22.15
+B.Cu,via,Net-(C3-Pad1),"via @(222.500,140.250)",22.15
+F.Cu,pad,/ENCR_CLICK,ENCR1.S1,22.1806
+B.Cu,pad,/ENCR_CLICK,ENCR1.S1,22.1806
+F.Cu,track,/ENCL_B,track 0.30mm F.Cu,22.2694
+F.Cu,track,/ENCL_B,track 0.30mm F.Cu,22.2694
+B.Cu,track,/ENCL_B,track 0.30mm B.Cu,22.2694
+B.Cu,track,/ENCL_B,track 0.30mm B.Cu,22.2694
+F.Cu,track,AUDIO_IN_L,track 0.30mm F.Cu,22.3
+F.Cu,track,Net-(C3-Pad1),track 0.30mm F.Cu,22.3
+F.Cu,via,/ENCL_B,"via @(112.250,95.500)",22.3694
+B.Cu,via,/ENCL_B,"via @(112.250,95.500)",22.3694
+F.Cu,via,AUDIO_IN_L,"via @(195.500,140.000)",22.4
+F.Cu,via,AUDIO_IN_L,"via @(191.750,140.000)",22.4
+F.Cu,via,/SD_D3,"via @(118.000,140.000)",22.4
+F.Cu,via,Net-(LED1-AB),"via @(145.500,140.000)",22.4
+B.Cu,via,AUDIO_IN_L,"via @(195.500,140.000)",22.4
+B.Cu,via,AUDIO_IN_L,"via @(191.750,140.000)",22.4
+B.Cu,via,/SD_D3,"via @(118.000,140.000)",22.4
+B.Cu,via,Net-(LED1-AB),"via @(145.500,140.000)",22.4
+F.Cu,pad,/ENCL_B,ENCL1.B,22.4194
+B.Cu,pad,/ENCL_B,ENCL1.B,22.4194
+F.Cu,track,Net-(LED2-AB),track 0.20mm F.Cu,22.4589
+B.Cu,track,/ENCL_B,track 0.30mm B.Cu,22.5194
+F.Cu,track,AUDIO_IN_L,track 0.30mm F.Cu,22.55
+F.Cu,track,/SD_D3,track 0.30mm F.Cu,22.55
+B.Cu,track,AUDIO_IN_L,track 0.30mm B.Cu,22.55
+F.Cu,track,/RES_SPI,track 0.30mm F.Cu,22.5922
+F.Cu,track,Net-(LED1-AB),track 0.20mm F.Cu,22.6
+B.Cu,track,/LED_1_G,track 0.20mm B.Cu,22.6
+B.Cu,track,Net-(LED1-AB),track 0.20mm B.Cu,22.6
+B.Cu,track,Net-(LED1-AB),track 0.20mm B.Cu,22.6
+F.Cu,via,/USART1_RX,"via @(196.500,139.750)",22.65
+F.Cu,via,/USART1_RX,"via @(204.000,139.750)",22.65
+F.Cu,via,/USART1_RX,"via @(202.500,139.750)",22.65
+B.Cu,via,/USART1_RX,"via @(196.500,139.750)",22.65
+B.Cu,via,/USART1_RX,"via @(204.000,139.750)",22.65
+B.Cu,via,/USART1_RX,"via @(202.500,139.750)",22.65
+F.Cu,pad,GND,ENCL1.S2,22.6694
+B.Cu,pad,GND,ENCL1.S2,22.6694
+F.Cu,track,/ENCR_A,track 0.30mm F.Cu,22.7806
+F.Cu,track,/ENCR_A,track 0.30mm F.Cu,22.7806
+B.Cu,track,/ENCR_A,track 0.30mm B.Cu,22.7806
+F.Cu,track,/USART1_RX,track 0.30mm F.Cu,22.8
+F.Cu,track,/USART1_RX,track 0.30mm F.Cu,22.8
+B.Cu,track,/USART1_RX,track 0.30mm B.Cu,22.8
+B.Cu,track,/USART1_RX,track 0.30mm B.Cu,22.8
+B.Cu,pad,Net-(D1-K),U1.1,22.82
+B.Cu,pad,/+3V3_D,U1.6,22.82
+B.Cu,pad,Net-(D3-A),D4.1,23.1
+B.Cu,pad,GND,D4.2,23.1
+B.Cu,pad,/LED_2_G,R38.1,23.15
+F.Cu,track,/ENCR_A,track 0.30mm F.Cu,23.19
+B.Cu,track,/SD_D1,track 0.30mm B.Cu,23.22
+B.Cu,pad,/LED_2_R,R39.1,23.225
+B.Cu,pad,/LED_2_B,R40.1,23.225
+F.Cu,track,/TAC_SHIFT_L,track 0.30mm F.Cu,23.25
+F.Cu,track,/TAC_SHIFT_L,track 0.30mm F.Cu,23.25
+B.Cu,track,/ENCL_B,track 0.30mm B.Cu,23.2694
+B.Cu,track,/ENCL_B,track 0.30mm B.Cu,23.2694
+F.Cu,track,/ENCR_B,track 0.30mm F.Cu,23.3
+F.Cu,track,/USART1_TX,track 0.10mm F.Cu,23.301
+F.Cu,track,/USART1_TX,track 0.10mm F.Cu,23.301
+F.Cu,track,/USART1_TX,track 0.10mm F.Cu,23.301
+B.Cu,pad,Net-(Q2-B),R36.2,23.375
+F.Cu,via,AUDIO_OUT_L,"via @(226.500,139.000)",23.4
+F.Cu,via,/USART1_TX,"via @(197.000,139.000)",23.4
+F.Cu,via,/USART1_RX,"via @(191.900,139.000)",23.4
+F.Cu,via,Net-(Q2-B),"via @(153.750,139.000)",23.4
+B.Cu,via,AUDIO_OUT_L,"via @(226.500,139.000)",23.4
+B.Cu,via,/USART1_TX,"via @(197.000,139.000)",23.4
+B.Cu,via,/USART1_RX,"via @(191.900,139.000)",23.4
+B.Cu,via,Net-(Q2-B),"via @(153.750,139.000)",23.4
+B.Cu,track,Net-(D3-A),track 0.30mm B.Cu,23.45
+F.Cu,track,Net-(LED1-AB),track 0.20mm F.Cu,23.5
+F.Cu,track,/USART1_RX,track 0.30mm F.Cu,23.55
+B.Cu,track,/USART1_TX,track 0.30mm B.Cu,23.55
+B.Cu,track,/USART1_RX,track 0.30mm B.Cu,23.55
+F.Cu,track,Net-(Q1-B),track 0.20mm F.Cu,23.6
+F.Cu,track,Net-(Q2-B),track 0.20mm F.Cu,23.6
+B.Cu,track,Net-(Q2-B),track 0.20mm B.Cu,23.6
+B.Cu,track,Net-(Q2-B),track 0.20mm B.Cu,23.6
+B.Cu,track,Net-(D1-K),track 0.30mm B.Cu,23.6059
+F.Cu,via,/USART1_TX,"via @(204.000,138.750)",23.65
+F.Cu,via,/USART1_TX,"via @(202.500,138.750)",23.65
+B.Cu,via,/USART1_TX,"via @(204.000,138.750)",23.65
+B.Cu,via,/USART1_TX,"via @(202.500,138.750)",23.65
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,23.67
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,23.67
+F.Cu,pad,Net-(LED1-AB),LED1.5,23.7
+F.Cu,pad,Net-(LED1-KB),LED1.6,23.7
+F.Cu,pad,Net-(LED2-AB),LED2.5,23.75
+F.Cu,pad,Net-(LED2-KB),LED2.6,23.75
+F.Cu,track,AUDIO_OUT_R,track 0.30mm F.Cu,23.7806
+F.Cu,track,AUDIO_OUT_R,track 0.30mm F.Cu,23.7806
+F.Cu,track,AUDIO_OUT_R,track 0.30mm F.Cu,23.7806
+F.Cu,track,/ENCR_A,track 0.30mm F.Cu,23.7806
+F.Cu,track,/USART1_TX,track 0.30mm F.Cu,23.8
+B.Cu,track,/USART1_TX,track 0.30mm B.Cu,23.8
+F.Cu,track,Net-(Q2-B),track 0.20mm F.Cu,23.85
+F.Cu,via,/SD_D1,"via @(122.250,138.500)",23.9
+B.Cu,pad,/LED_1_G,R35.1,23.9
+B.Cu,via,/SD_D1,"via @(122.250,138.500)",23.9
+F.Cu,track,Net-(LED1-KB),track 0.50mm F.Cu,24.0
+F.Cu,track,/SD_D1,track 0.30mm F.Cu,24.05
+F.Cu,track,Net-(LED2-KB),track 0.50mm F.Cu,24.05
+F.Cu,track,Net-(LED2-KB),track 0.50mm F.Cu,24.05
+F.Cu,via,/USART1_TX,"via @(191.500,138.250)",24.15
+F.Cu,via,Net-(LED1-KB),"via @(147.500,138.250)",24.15
+B.Cu,via,/USART1_TX,"via @(191.500,138.250)",24.15
+B.Cu,via,Net-(LED1-KB),"via @(147.500,138.250)",24.15
+B.Cu,track,/+3V3_OLED,track 0.50mm B.Cu,24.175
+B.Cu,track,/+3V3_OLED,track 0.50mm B.Cu,24.175
+F.Cu,track,Net-(LED1-KB),track 0.50mm F.Cu,24.2
+B.Cu,track,Net-(LED1-KB),track 0.50mm B.Cu,24.2
+F.Cu,track,/USART1_TX,track 0.30mm F.Cu,24.3
+B.Cu,track,/USART1_TX,track 0.30mm B.Cu,24.3
+B.Cu,track,AUDIO_OUT_R,track 0.30mm B.Cu,24.3
+F.Cu,pad,GND,C23.1,24.35
+F.Cu,pad,/+3V3_OLED,C23.2,24.35
+B.Cu,pad,GND,C23.1,24.35
+B.Cu,pad,/+3V3_OLED,C23.2,24.35
+B.Cu,track,/MIC_HOT,track 0.30mm B.Cu,24.375
+F.Cu,via,Net-(LED2-KB),"via @(197.500,138.000)",24.4
+B.Cu,via,Net-(LED2-KB),"via @(197.500,138.000)",24.4
+F.Cu,track,Net-(LED2-KB),track 0.50mm F.Cu,24.45
+B.Cu,track,Net-(LED2-KB),track 0.50mm B.Cu,24.45
+F.Cu,track,/RES_SPI,track 0.30mm F.Cu,24.5
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,24.5
+B.Cu,track,/SD_D0,track 0.30mm B.Cu,24.55
+F.Cu,via,AUDIO_OUT_R,"via @(227.500,137.750)",24.65
+B.Cu,via,AUDIO_OUT_R,"via @(227.500,137.750)",24.65
+F.Cu,track,/TAC_SHIFT_L,track 0.30mm F.Cu,24.75
+B.Cu,track,Net-(D1-A),track 0.30mm B.Cu,24.75
+F.Cu,track,AUDIO_OUT_R,track 0.30mm F.Cu,24.8
+B.Cu,pad,Net-(Q6-B),R38.2,24.8
+B.Cu,track,AUDIO_OUT_R,track 0.30mm B.Cu,24.8
+B.Cu,track,/TAC_SHIFT_L,track 0.30mm B.Cu,24.8
+B.Cu,pad,Net-(Q5-B),R39.2,24.875
+B.Cu,pad,Net-(Q4-B),R40.2,24.875
+F.Cu,via,/TAC_SHIFT_L,"via @(185.750,137.500)",24.9
+F.Cu,track,/+3V3_OLED,track 0.50mm F.Cu,24.9
+B.Cu,via,/TAC_SHIFT_L,"via @(185.750,137.500)",24.9
+B.Cu,track,/+3V3_OLED,track 0.50mm B.Cu,24.9
+F.Cu,pad,N/C,ENCR1.MP,25.0306
+B.Cu,pad,N/C,ENCR1.MP,25.0306
+F.Cu,track,/TAC_SHIFT_L,track 0.30mm F.Cu,25.05
+B.Cu,track,Net-(Q6-B),track 0.20mm B.Cu,25.1
+B.Cu,pad,Net-(D1-A),U1.2,25.13
+B.Cu,pad,GND,U1.5,25.13
+F.Cu,via,/DC_SPI,"via @(190.500,137.250)",25.15
+F.Cu,via,Net-(LED2-AB),"via @(189.000,137.250)",25.15
+B.Cu,via,/DC_SPI,"via @(190.500,137.250)",25.15
+B.Cu,via,Net-(LED2-AB),"via @(189.000,137.250)",25.15
+B.Cu,track,Net-(Q4-B),track 0.20mm B.Cu,25.175
+B.Cu,track,Net-(Q5-B),track 0.20mm B.Cu,25.175
+B.Cu,pad,Net-(Q3-B),Q3.1,25.2125
+B.Cu,pad,GND,Q3.2,25.2125
+F.Cu,track,/TAC_SHIFT_L,track 0.30mm F.Cu,25.3
+F.Cu,track,/TAC_SHIFT_L,track 0.30mm F.Cu,25.3
+F.Cu,track,/DC_SPI,track 0.30mm F.Cu,25.3
+F.Cu,track,Net-(LED2-AB),track 0.20mm F.Cu,25.35
+F.Cu,pad,Net-(LED1-AG),LED1.3,25.4
+F.Cu,pad,Net-(LED1-KR-Pad4),LED1.4,25.4
+F.Cu,via,/ENCL_CLICK,"via @(187.500,137.000)",25.4
+B.Cu,via,/ENCL_CLICK,"via @(187.500,137.000)",25.4
+F.Cu,pad,Net-(LED2-AG),LED2.3,25.45
+F.Cu,pad,Net-(LED2-KR-Pad4),LED2.4,25.45
+F.Cu,pad,GND,TAC_SWITCH_1.2,25.45
+F.Cu,pad,GND,TAC_SWITCH_1.3,25.45
+F.Cu,pad,GND,TAC_SWITCH_2.2,25.45
+F.Cu,pad,GND,TAC_SWITCH_2.3,25.45
+B.Cu,pad,GND,TAC_SWITCH_1.2,25.45
+B.Cu,pad,GND,TAC_SWITCH_1.3,25.45
+B.Cu,pad,GND,TAC_SWITCH_2.2,25.45
+B.Cu,pad,GND,TAC_SWITCH_2.3,25.45
+F.Cu,pad,N/C,ENCL1.MP,25.5194
+B.Cu,pad,N/C,ENCL1.MP,25.5194
+F.Cu,track,/ENCL_CLICK,track 0.30mm F.Cu,25.55
+F.Cu,track,/TAC_SHIFT_L,track 0.30mm F.Cu,25.55
+B.Cu,pad,Net-(Q3-B),R35.2,25.55
+B.Cu,track,Net-(D2-K),track 0.50mm B.Cu,25.6
+F.Cu,via,/ENCR_A,"via @(228.750,126.500)",25.6306
+F.Cu,via,/TAC_SHIFT_R,"via @(228.750,130.250)",25.6306
+B.Cu,via,/ENCR_A,"via @(228.750,126.500)",25.6306
+B.Cu,via,/TAC_SHIFT_R,"via @(228.750,130.250)",25.6306
+F.Cu,track,Net-(LED1-KR-Pad4),track 0.50mm F.Cu,25.7
+F.Cu,track,Net-(LED1-KR-Pad4),track 0.50mm F.Cu,25.7
+F.Cu,track,Net-(LED2-KR-Pad4),track 0.50mm F.Cu,25.7
+F.Cu,track,Net-(LED2-KR-Pad4),track 0.50mm F.Cu,25.7
+F.Cu,track,Net-(LED2-KR-Pad4),track 0.50mm F.Cu,25.7
+B.Cu,track,/RES_SPI,track 0.30mm B.Cu,25.7294
+B.Cu,track,/ENCR_A,track 0.30mm B.Cu,25.7806
+B.Cu,track,/TAC_SHIFT_R,track 0.30mm B.Cu,25.7806
+B.Cu,track,/SD_CMD,track 0.30mm B.Cu,25.8
+F.Cu,track,Net-(LED1-AG),track 0.20mm F.Cu,25.85
+F.Cu,track,Net-(LED1-AG),track 0.20mm F.Cu,25.85
+B.Cu,track,Net-(Q3-B),track 0.20mm B.Cu,25.85
+B.Cu,track,Net-(Q5-B),track 0.20mm B.Cu,25.85
+F.Cu,via,/RES_SPI,"via @(115.750,134.500)",25.8694
+B.Cu,via,/RES_SPI,"via @(115.750,134.500)",25.8694
+F.Cu,via,/SD_D0,"via @(121.750,136.500)",25.9
+F.Cu,via,Net-(LED1-KR-Pad4),"via @(151.500,136.500)",25.9
+F.Cu,track,Net-(LED2-AG),track 0.20mm F.Cu,25.9
+F.Cu,track,Net-(LED2-AG),track 0.20mm F.Cu,25.9
+B.Cu,via,/SD_D0,"via @(121.750,136.500)",25.9
+B.Cu,via,Net-(LED1-KR-Pad4),"via @(151.500,136.500)",25.9
+B.Cu,track,Net-(LED1-KR-Pad4),track 0.50mm B.Cu,25.95
+F.Cu,zone,GND,zone GND F.Cu,25.9661
+B.Cu,track,Net-(D1-A),track 0.30mm B.Cu,25.98
+B.Cu,track,Net-(D1-A),track 0.30mm B.Cu,25.98
+F.Cu,track,/RES_SPI,track 0.30mm F.Cu,26.0194
+B.Cu,track,/SD_D0,track 0.30mm B.Cu,26.05
+F.Cu,via,Net-(LED2-KR-Pad4),"via @(201.500,136.250)",26.15
+F.Cu,via,Net-(LED1-AG),"via @(142.750,136.250)",26.15
+F.Cu,via,Net-(LED2-AG),"via @(192.250,136.250)",26.15
+B.Cu,via,Net-(LED2-KR-Pad4),"via @(201.500,136.250)",26.15
+B.Cu,via,Net-(LED1-AG),"via @(142.750,136.250)",26.15
+B.Cu,via,Net-(LED2-AG),"via @(192.250,136.250)",26.15
+B.Cu,track,Net-(D2-K),track 0.50mm B.Cu,26.175
+F.Cu,pad,GND,MK1.1,26.2
+F.Cu,pad,/MIC_HOT,MK1.2,26.2
+B.Cu,pad,GND,MK1.1,26.2
+B.Cu,pad,/MIC_HOT,MK1.2,26.2
+B.Cu,track,Net-(LED2-KR-Pad4),track 0.50mm B.Cu,26.2
+F.Cu,track,/USART1_RX,track 0.30mm F.Cu,26.3
+B.Cu,track,Net-(LED1-AG),track 0.20mm B.Cu,26.35
+B.Cu,track,Net-(LED2-AG),track 0.20mm B.Cu,26.35
+B.Cu,track,Net-(LED2-AG),track 0.20mm B.Cu,26.35
+B.Cu,track,Net-(Q4-B),track 0.20mm B.Cu,26.35
+B.Cu,pad,Net-(FB3-Pad2),FB4.1,26.425
+B.Cu,pad,Net-(FB4-Pad2),FB4.2,26.425
+B.Cu,pad,Net-(D2-K),FB3.1,26.425
+B.Cu,pad,Net-(FB3-Pad2),FB3.2,26.425
+B.Cu,pad,Net-(D2-K),C14.1,26.425
+B.Cu,pad,GND,C14.2,26.425
+B.Cu,pad,Net-(FB4-Pad2),FB5.1,26.425
+B.Cu,pad,Net-(C15-Pad1),FB5.2,26.425
+F.Cu,track,/USART1_TX,track 0.30mm F.Cu,26.55
+B.Cu,track,/MIC_HOT,track 0.30mm B.Cu,26.55
+B.Cu,zone,GND,zone GND B.Cu,26.6202
+B.Cu,track,Net-(D2-K),track 0.50mm B.Cu,26.6375
+B.Cu,track,Net-(D2-K),track 0.50mm B.Cu,26.65
+B.Cu,track,Net-(C15-Pad1),track 0.50mm B.Cu,26.65
+B.Cu,track,Net-(FB3-Pad2),track 0.50mm B.Cu,26.65
+B.Cu,track,Net-(FB4-Pad2),track 0.50mm B.Cu,26.65
+F.Cu,track,/ENCL_CLICK,track 0.30mm F.Cu,26.75
+F.Cu,track,/USART1_TX,track 0.30mm F.Cu,26.8
+F.Cu,via,/SD_CMD,"via @(123.750,135.500)",26.9
+F.Cu,via,/ENCR_A,"via @(137.250,135.500)",26.9
+F.Cu,via,/CS_SPI,"via @(131.250,135.500)",26.9
+F.Cu,via,Net-(LED1-AR),"via @(141.500,135.500)",26.9
+F.Cu,via,Net-(Q2-B),"via @(140.000,135.500)",26.9
+B.Cu,via,/SD_CMD,"via @(123.750,135.500)",26.9
+B.Cu,via,/ENCR_A,"via @(137.250,135.500)",26.9
+B.Cu,via,/CS_SPI,"via @(131.250,135.500)",26.9
+B.Cu,via,Net-(LED1-AR),"via @(141.500,135.500)",26.9
+B.Cu,via,Net-(Q2-B),"via @(140.000,135.500)",26.9
+B.Cu,track,/ENCR_A,track 0.30mm B.Cu,27.05
+B.Cu,track,/CS_SPI,track 0.30mm B.Cu,27.05
+B.Cu,pad,Net-(LED1-AB),Q3.3,27.0875
+F.Cu,pad,Net-(LED1-AR),LED1.1,27.1
+F.Cu,pad,Net-(LED1-KR-Pad2),LED1.2,27.1
+F.Cu,track,Net-(LED1-AR),track 0.20mm F.Cu,27.1
+F.Cu,track,Net-(LED1-AR),track 0.20mm F.Cu,27.1
+B.Cu,track,Net-(LED1-AR),track 0.20mm B.Cu,27.1
+B.Cu,track,Net-(LED2-AG),track 0.20mm B.Cu,27.1
+B.Cu,track,Net-(Q2-B),track 0.20mm B.Cu,27.1
+F.Cu,via,/SD_IN_SPI,"via @(136.293,135.256)",27.1443
+B.Cu,via,/SD_IN_SPI,"via @(136.293,135.256)",27.1443
+F.Cu,pad,Net-(LED2-AR),LED2.1,27.15
+F.Cu,pad,Net-(LED2-KR-Pad2),LED2.2,27.15
+F.Cu,via,/ENCR_B,"via @(138.250,135.250)",27.15
+F.Cu,via,Net-(Q1-B),"via @(139.050,135.250)",27.15
+B.Cu,via,/ENCR_B,"via @(138.250,135.250)",27.15
+B.Cu,via,Net-(Q1-B),"via @(139.050,135.250)",27.15
+F.Cu,via,/SCLK_SPI,"via @(132.009,135.247)",27.153
+B.Cu,via,/SCLK_SPI,"via @(132.009,135.247)",27.153
+F.Cu,via,/TAC_SHIFT_R,"via @(135.500,135.150)",27.25
+B.Cu,via,/TAC_SHIFT_R,"via @(135.500,135.150)",27.25
+B.Cu,track,/SD_IN_SPI,track 0.30mm B.Cu,27.2943
+F.Cu,track,Net-(Q1-B),track 0.20mm F.Cu,27.3
+B.Cu,track,/ENCR_B,track 0.30mm B.Cu,27.3
+B.Cu,track,/SCLK_SPI,track 0.30mm B.Cu,27.303
+B.Cu,track,Net-(Q1-B),track 0.20mm B.Cu,27.35
+B.Cu,track,Net-(Q4-B),track 0.20mm B.Cu,27.35
+F.Cu,via,Net-(LED1-KR-Pad2),"via @(152.750,135.000)",27.4
+F.Cu,via,Net-(LED2-AR),"via @(192.250,135.000)",27.4
+F.Cu,track,Net-(LED1-KR-Pad2),track 0.50mm F.Cu,27.4
+F.Cu,track,Net-(LED1-KR-Pad2),track 0.50mm F.Cu,27.4
+B.Cu,via,Net-(LED1-KR-Pad2),"via @(152.750,135.000)",27.4
+B.Cu,via,Net-(LED2-AR),"via @(192.250,135.000)",27.4
+B.Cu,track,/TAC_SHIFT_R,track 0.30mm B.Cu,27.4
+B.Cu,pad,/USART1_RX,U1.4,27.42
+B.Cu,pad,unconnected-(U1-Pad3),U1.3,27.43
+F.Cu,track,Net-(LED2-KR-Pad2),track 0.50mm F.Cu,27.45
+F.Cu,track,Net-(LED2-KR-Pad2),track 0.50mm F.Cu,27.45
+B.Cu,track,Net-(LED1-KR-Pad2),track 0.50mm B.Cu,27.45
+B.Cu,pad,GND,C18.2,27.4694
+F.Cu,track,Net-(LED1-AR),track 0.20mm F.Cu,27.55
+F.Cu,track,Net-(LED2-AR),track 0.20mm F.Cu,27.6
+B.Cu,track,Net-(LED2-AR),track 0.20mm B.Cu,27.6
+B.Cu,track,Net-(LED2-AR),track 0.20mm B.Cu,27.6
+F.Cu,via,Net-(LED2-KR-Pad2),"via @(202.250,134.750)",27.65
+B.Cu,via,Net-(LED2-KR-Pad2),"via @(202.250,134.750)",27.65
+B.Cu,track,Net-(LED2-KR-Pad2),track 0.50mm B.Cu,27.7
+B.Cu,track,Net-(LED1-AB),track 0.20mm B.Cu,27.725
+F.Cu,track,/ENCL_CLICK,track 0.30mm F.Cu,27.75
+B.Cu,track,Net-(LED2-AR),track 0.20mm B.Cu,27.85
+B.Cu,track,Net-(Q4-B),track 0.20mm B.Cu,27.85
+B.Cu,track,Net-(LED1-KR-Pad2),track 0.50mm B.Cu,27.95
+B.Cu,track,Net-(LED2-KR-Pad2),track 0.50mm B.Cu,27.95
+F.Cu,track,/RES_SPI,track 0.30mm F.Cu,28.05
+B.Cu,track,Net-(Q5-B),track 0.20mm B.Cu,28.1
+B.Cu,track,Net-(Q6-B),track 0.20mm B.Cu,28.2
+B.Cu,track,/USART1_RX,track 0.30mm B.Cu,28.27
+B.Cu,track,/USART1_RX,track 0.30mm B.Cu,28.325
+F.Cu,pad,/+3V3_OLED,C24.1,28.35
+B.Cu,pad,/+3V3_OLED,C24.1,28.35
+F.Cu,via,/CS_SPI,"via @(131.250,133.850)",28.55
+F.Cu,track,/ENCL_CLICK,track 0.30mm F.Cu,28.55
+F.Cu,track,/ENCL_CLICK,track 0.30mm F.Cu,28.55
+B.Cu,via,/CS_SPI,"via @(131.250,133.850)",28.55
+F.Cu,track,/CS_SPI,track 0.30mm F.Cu,28.7
+B.Cu,pad,Net-(Q6-B),Q6.1,28.75
+F.Cu,via,/ENCR_B,"via @(225.500,125.500)",28.8806
+F.Cu,via,/ENCR_A,"via @(225.500,126.500)",28.8806
+F.Cu,via,/TAC_SHIFT_R,"via @(225.500,130.250)",28.8806
+B.Cu,via,/ENCR_B,"via @(225.500,125.500)",28.8806
+B.Cu,via,/ENCR_A,"via @(225.500,126.500)",28.8806
+B.Cu,via,/TAC_SHIFT_R,"via @(225.500,130.250)",28.8806
+F.Cu,track,/ENCR_B,track 0.30mm F.Cu,29.0306
+F.Cu,track,/ENCR_A,track 0.30mm F.Cu,29.0306
+F.Cu,track,/TAC_SHIFT_R,track 0.30mm F.Cu,29.0306
+F.Cu,track,/CS_SPI,track 0.30mm F.Cu,29.05
+F.Cu,track,/CS_SPI,track 0.30mm F.Cu,29.05
+F.Cu,track,/RES_SPI,track 0.30mm F.Cu,29.05
+F.Cu,track,/RES_SPI,track 0.30mm F.Cu,29.05
+F.Cu,track,Net-(LED2-AB),track 0.20mm F.Cu,29.1
+F.Cu,via,/+3V3_D,"via @(225.250,95.000)",29.1306
+B.Cu,via,/+3V3_D,"via @(225.250,95.000)",29.1306
+B.Cu,pad,GND,C17.2,29.2194
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,29.2806
+F.Cu,track,/ENCL_CLICK,track 0.30mm F.Cu,29.3
+F.Cu,via,Net-(LED2-AB),"via @(167.500,133.000)",29.4
+B.Cu,via,Net-(LED2-AB),"via @(167.500,133.000)",29.4
+F.Cu,track,/CS_SPI,track 0.30mm F.Cu,29.551
+F.Cu,track,/CS_SPI,track 0.30mm F.Cu,29.551
+F.Cu,track,Net-(LED2-AB),track 0.20mm F.Cu,29.6
+B.Cu,track,Net-(LED2-AB),track 0.20mm B.Cu,29.6
+F.Cu,via,/ENCL_CLICK,"via @(161.250,132.750)",29.65
+F.Cu,via,/TAC_SHIFT_R,"via @(135.500,132.750)",29.65
+F.Cu,via,/TAC_SHIFT_L,"via @(159.750,132.750)",29.65
+B.Cu,via,/ENCL_CLICK,"via @(161.250,132.750)",29.65
+B.Cu,via,/TAC_SHIFT_R,"via @(135.500,132.750)",29.65
+B.Cu,via,/TAC_SHIFT_L,"via @(159.750,132.750)",29.65
+B.Cu,pad,Net-(LED2-AB),Q6.3,29.7
+B.Cu,track,Net-(LED2-KR-Pad4),track 0.50mm B.Cu,29.7
+B.Cu,track,/SCLK_SPI,track 0.30mm B.Cu,29.791
+F.Cu,track,/TAC_SHIFT_R,track 0.30mm F.Cu,29.8
+F.Cu,track,/TAC_SHIFT_R,track 0.30mm F.Cu,29.8
+F.Cu,track,/CS_SPI,track 0.30mm F.Cu,29.8
+F.Cu,track,/CS_SPI,track 0.30mm F.Cu,29.8
+B.Cu,track,/ENCL_CLICK,track 0.30mm B.Cu,29.8
+B.Cu,track,/TAC_SHIFT_L,track 0.30mm B.Cu,29.8
+B.Cu,track,/SCLK_SPI,track 0.30mm B.Cu,29.8
+F.Cu,via,/USART1_TX,"via @(206.700,132.500)",29.9
+F.Cu,via,AUDIO_IN_L,"via @(203.250,132.500)",29.9
+F.Cu,via,/USART1_RX,"via @(207.500,132.500)",29.9
+F.Cu,via,/DC_SPI,"via @(190.500,132.500)",29.9
+B.Cu,via,/USART1_TX,"via @(206.700,132.500)",29.9
+B.Cu,via,AUDIO_IN_L,"via @(203.250,132.500)",29.9
+B.Cu,via,/USART1_RX,"via @(207.500,132.500)",29.9
+B.Cu,via,/DC_SPI,"via @(190.500,132.500)",29.9
+B.Cu,track,Net-(LED2-AB),track 0.20mm B.Cu,29.9
+F.Cu,pad,/TAC_SWITCH_1,TAC_SWITCH_1.1,29.95
+F.Cu,pad,/TAC_SWITCH_1,TAC_SWITCH_1.4,29.95
+F.Cu,pad,/TAC_SWITCH_2,TAC_SWITCH_2.1,29.95
+F.Cu,pad,/TAC_SWITCH_2,TAC_SWITCH_2.4,29.95
+B.Cu,pad,/TAC_SWITCH_1,TAC_SWITCH_1.1,29.95
+B.Cu,pad,/TAC_SWITCH_1,TAC_SWITCH_1.4,29.95
+B.Cu,pad,/TAC_SWITCH_2,TAC_SWITCH_2.1,29.95
+B.Cu,pad,/TAC_SWITCH_2,TAC_SWITCH_2.4,29.95
+B.Cu,track,Net-(LED1-KB),track 0.50mm B.Cu,29.95
+B.Cu,track,Net-(LED2-KB),track 0.50mm B.Cu,29.95
+F.Cu,track,/USART1_TX,track 0.30mm F.Cu,30.0
+B.Cu,track,Net-(J3-PadR),track 0.30mm B.Cu,30.0
+B.Cu,track,/USART1_TX,track 0.30mm B.Cu,30.05
+B.Cu,track,AUDIO_IN_L,track 0.30mm B.Cu,30.05
+B.Cu,track,/USART1_RX,track 0.30mm B.Cu,30.05
+B.Cu,track,/DC_SPI,track 0.30mm B.Cu,30.05
+B.Cu,track,Net-(LED1-KR-Pad4),track 0.50mm B.Cu,30.2
+B.Cu,track,Net-(LED1-KB),track 0.50mm B.Cu,30.2
+F.Cu,track,/TAC_SHIFT_R,track 0.30mm F.Cu,30.3
+F.Cu,track,/TAC_SWITCH_2,track 0.20mm F.Cu,30.35
+F.Cu,via,/TAC_SHIFT_R,"via @(154.750,132.000)",30.4
+F.Cu,via,/TAC_SHIFT_R,"via @(157.500,132.000)",30.4
+F.Cu,via,/SD_IN_SPI,"via @(136.250,132.000)",30.4
+B.Cu,via,/TAC_SHIFT_R,"via @(154.750,132.000)",30.4
+B.Cu,via,/TAC_SHIFT_R,"via @(157.500,132.000)",30.4
+B.Cu,via,/SD_IN_SPI,"via @(136.250,132.000)",30.4
+B.Cu,pad,Net-(C17-Pad1),R29.2,30.4194
+B.Cu,pad,/USART1_RX,R6.1,30.425
+B.Cu,pad,/+3V3_D,R6.2,30.425
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,30.5
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,30.5
+B.Cu,track,Net-(J3-PadR),track 0.30mm B.Cu,30.5
+B.Cu,track,Net-(J3-PadR),track 0.30mm B.Cu,30.5
+B.Cu,track,/SD_IN_SPI,track 0.30mm B.Cu,30.507
+F.Cu,track,/TAC_SHIFT_R,track 0.30mm F.Cu,30.55
+F.Cu,track,/TAC_SHIFT_R,track 0.30mm F.Cu,30.55
+F.Cu,track,/SD_IN_SPI,track 0.30mm F.Cu,30.55
+F.Cu,track,/SD_IN_SPI,track 0.30mm F.Cu,30.55
+B.Cu,track,AUDIO_IN_L,track 0.30mm B.Cu,30.55
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,30.55
+B.Cu,track,/TAC_SHIFT_R,track 0.30mm B.Cu,30.55
+B.Cu,pad,Net-(C15-Pad1),C15.1,30.6
+B.Cu,pad,GND,C15.2,30.6
+B.Cu,pad,GND,Q6.2,30.65
+B.Cu,pad,Net-(LED2-KR-Pad4),R27.1,30.725
+B.Cu,pad,Net-(LED2-KR-Pad2),R26.1,30.725
+B.Cu,pad,Net-(LED2-KB),R28.1,30.725
+B.Cu,track,/USART1_RX,track 0.30mm B.Cu,30.75
+B.Cu,track,/USART1_RX,track 0.30mm B.Cu,30.75
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,30.75
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,30.75
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,30.75
+F.Cu,track,/TAC_SHIFT_R,track 0.30mm F.Cu,30.8
+F.Cu,track,/TAC_SHIFT_R,track 0.30mm F.Cu,30.8
+F.Cu,pad,GND,C24.2,30.85
+F.Cu,track,/TAC_SWITCH_1,track 0.20mm F.Cu,30.85
+F.Cu,track,/TAC_SWITCH_2,track 0.20mm F.Cu,30.85
+F.Cu,track,/TAC_SWITCH_2,track 0.20mm F.Cu,30.85
+B.Cu,pad,GND,C24.2,30.85
+B.Cu,track,Net-(C17-Pad1),track 0.50mm B.Cu,30.8694
+B.Cu,track,Net-(LED2-KR-Pad4),track 0.50mm B.Cu,30.875
+B.Cu,track,Net-(LED2-KB),track 0.50mm B.Cu,30.875
+B.Cu,pad,Net-(LED1-KR-Pad4),R24.1,30.975
+B.Cu,pad,Net-(LED1-KB),R25.1,30.975
+B.Cu,pad,Net-(LED1-KR-Pad2),R21.1,30.975
+F.Cu,track,/SD_IN_SPI,track 0.30mm F.Cu,31.05
+F.Cu,track,/SD_IN_SPI,track 0.30mm F.Cu,31.05
+F.Cu,via,/USART1_RX,"via @(210.250,92.500)",31.1
+B.Cu,via,/USART1_RX,"via @(210.250,92.500)",31.1
+B.Cu,track,Net-(LED1-KR-Pad4),track 0.50mm B.Cu,31.125
+B.Cu,track,Net-(LED1-KB),track 0.50mm B.Cu,31.125
+B.Cu,track,Net-(C15-Pad1),track 0.50mm B.Cu,31.1375
+F.Cu,via,/SD_IN_SPI,"via @(144.500,131.250)",31.15
+B.Cu,via,/SD_IN_SPI,"via @(144.500,131.250)",31.15
+B.Cu,track,Net-(C15-Pad1),track 0.50mm B.Cu,31.15
+B.Cu,track,Net-(C15-Pad1),track 0.50mm B.Cu,31.225
+F.Cu,track,/USART1_RX,track 0.30mm F.Cu,31.25
+B.Cu,track,/ENCR_A,track 0.30mm B.Cu,31.3
+B.Cu,track,/SD_IN_SPI,track 0.30mm B.Cu,31.3
+F.Cu,via,/USART1_TX,"via @(206.741,131.003)",31.397
+B.Cu,via,/USART1_TX,"via @(206.741,131.003)",31.397
+F.Cu,via,AUDIO_IN_L,"via @(203.750,131.000)",31.4
+F.Cu,via,/SCLK_SPI,"via @(132.000,131.000)",31.4
+B.Cu,via,AUDIO_IN_L,"via @(203.750,131.000)",31.4
+B.Cu,via,/SCLK_SPI,"via @(132.000,131.000)",31.4
+B.Cu,track,/USART1_TX,track 0.30mm B.Cu,31.506
+F.Cu,track,/USART1_TX,track 0.30mm F.Cu,31.547
+F.Cu,track,AUDIO_IN_L,track 0.30mm F.Cu,31.55
+F.Cu,track,/SCLK_SPI,track 0.30mm F.Cu,31.55
+B.Cu,track,Net-(J3-PadR),track 0.30mm B.Cu,31.55
+F.Cu,via,/USART1_RX,"via @(207.500,130.750)",31.65
+F.Cu,via,Net-(Q4-B),"via @(170.000,130.750)",31.65
+B.Cu,via,/USART1_RX,"via @(207.500,130.750)",31.65
+B.Cu,via,Net-(Q4-B),"via @(170.000,130.750)",31.65
+B.Cu,track,Net-(C17-Pad1),track 0.50mm B.Cu,31.6694
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,31.675
+F.Cu,track,/USART1_RX,track 0.30mm F.Cu,31.8
+F.Cu,track,Net-(Q4-B),track 0.20mm F.Cu,31.85
+F.Cu,track,Net-(Q4-B),track 0.20mm F.Cu,31.85
+F.Cu,via,Net-(Q4-B),"via @(167.000,130.500)",31.9
+B.Cu,via,Net-(Q4-B),"via @(167.000,130.500)",31.9
+B.Cu,pad,/+3V3_D,C1.1,31.9016
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,32.0
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,32.0
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,32.0
+B.Cu,track,Net-(Q4-B),track 0.20mm B.Cu,32.1
+B.Cu,track,Net-(C17-Pad1),track 0.50mm B.Cu,32.1694
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,32.175
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,32.2016
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,32.25
+B.Cu,pad,/+3V3_D,R4.1,32.325
+B.Cu,pad,Net-(J3-PadR),R4.2,32.325
+B.Cu,pad,/+9V_FLAG,R27.2,32.375
+B.Cu,pad,/+9V_FLAG,R26.2,32.375
+B.Cu,pad,/+9V_FLAG,R28.2,32.375
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,32.525
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,32.525
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,32.525
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,32.525
+F.Cu,track,/SCLK_SPI,track 0.30mm F.Cu,32.55
+F.Cu,track,/SCLK_SPI,track 0.30mm F.Cu,32.55
+B.Cu,pad,/+9V_FLAG,R24.2,32.625
+B.Cu,pad,/+9V_FLAG,R25.2,32.625
+B.Cu,pad,/+9V_FLAG,R21.2,32.625
+B.Cu,track,Net-(C17-Pad1),track 0.50mm B.Cu,32.6694
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,32.7
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,32.775
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,32.775
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,32.775
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,32.775
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,32.775
+F.Cu,via,/+3V3_D,"via @(211.750,94.250)",32.85
+B.Cu,via,/+3V3_D,"via @(211.750,94.250)",32.85
+B.Cu,pad,/DSY_VIN,C18.1,32.8694
+F.Cu,via,/+9V_FLAG,"via @(193.750,129.500)",32.9
+F.Cu,via,/+9V_FLAG,"via @(157.500,129.500)",32.9
+B.Cu,via,/+9V_FLAG,"via @(193.750,129.500)",32.9
+B.Cu,via,/+9V_FLAG,"via @(157.500,129.500)",32.9
+F.Cu,track,/+9V_FLAG,track 0.50mm F.Cu,32.95
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,32.95
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,32.95
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,33.0
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,33.0
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,33.0
+B.Cu,track,Net-(LED2-AG),track 0.20mm B.Cu,33.1
+F.Cu,via,/ENCR_A,"via @(137.250,129.250)",33.15
+B.Cu,pad,Net-(Q5-B),Q5.1,33.15
+B.Cu,via,/ENCR_A,"via @(137.250,129.250)",33.15
+F.Cu,track,/ENCR_A,track 0.20mm F.Cu,33.35
+F.Cu,track,/ENCR_A,track 0.20mm F.Cu,33.35
+B.Cu,track,Net-(LED2-AR),track 0.20mm B.Cu,33.35
+F.Cu,via,/SD_IN_SPI,"via @(144.500,129.000)",33.4
+B.Cu,via,/SD_IN_SPI,"via @(144.500,129.000)",33.4
+B.Cu,track,/+3V3_D,track 0.20mm B.Cu,33.425
+B.Cu,pad,GND,C1.2,33.4516
+F.Cu,track,/SD_IN_SPI,track 0.20mm F.Cu,33.6
+F.Cu,track,/SD_IN_SPI,track 0.20mm F.Cu,33.6
+B.Cu,track,Net-(LED2-AG),track 0.20mm B.Cu,33.6
+B.Cu,track,Net-(LED2-AR),track 0.20mm B.Cu,33.6
+B.Cu,track,Net-(Q4-B),track 0.20mm B.Cu,33.6
+F.Cu,via,/SCLK_SPI,"via @(154.750,128.750)",33.65
+B.Cu,via,/SCLK_SPI,"via @(154.750,128.750)",33.65
+F.Cu,track,/SD_IN_SPI,track 0.20mm F.Cu,33.6999
+F.Cu,track,/SCLK_SPI,track 0.30mm F.Cu,33.8
+B.Cu,track,/SCLK_SPI,track 0.30mm B.Cu,33.8
+F.Cu,via,/DSY_VIN,"via @(123.750,120.500)",33.8694
+B.Cu,via,/DSY_VIN,"via @(123.750,120.500)",33.8694
+F.Cu,via,/ENCR_B,"via @(138.250,128.500)",33.9
+B.Cu,via,/ENCR_B,"via @(138.250,128.500)",33.9
+B.Cu,track,/DSY_VIN,track 0.50mm B.Cu,33.9194
+B.Cu,pad,/+9V_FLAG,C25.1,33.975
+B.Cu,pad,GND,C25.2,33.975
+B.Cu,pad,/+9V_FLAG,R29.1,33.975
+F.Cu,track,/ENCR_B,track 0.20mm F.Cu,34.1
+F.Cu,track,/ENCR_B,track 0.20mm F.Cu,34.1
+F.Cu,track,/ENCR_A,track 0.20mm F.Cu,34.1
+F.Cu,track,/ENCR_A,track 0.20mm F.Cu,34.1
+F.Cu,track,/ENCR_A,track 0.20mm F.Cu,34.1
+B.Cu,pad,Net-(LED2-AG),Q5.3,34.1
+B.Cu,track,Net-(Q2-B),track 0.20mm B.Cu,34.1
+F.Cu,via,/SCLK_SPI,"via @(157.500,128.250)",34.15
+B.Cu,via,/SCLK_SPI,"via @(157.500,128.250)",34.15
+F.Cu,track,/ENCR_A,track 0.20mm F.Cu,34.201
+F.Cu,track,/SCLK_SPI,track 0.30mm F.Cu,34.3
+F.Cu,track,/SCLK_SPI,track 0.30mm F.Cu,34.3
+B.Cu,track,/SCLK_SPI,track 0.30mm B.Cu,34.3
+B.Cu,track,Net-(LED2-AG),track 0.20mm B.Cu,34.3
+B.Cu,track,Net-(Q2-B),track 0.20mm B.Cu,34.3375
+B.Cu,track,/DSY_VIN,track 0.50mm B.Cu,34.3694
+B.Cu,track,/DSY_VIN,track 0.50mm B.Cu,34.3694
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,34.4475
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,34.45
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,34.45
+F.Cu,track,/USART1_RX,track 0.30mm F.Cu,34.5
+B.Cu,track,/+9V_FLAG,track 0.20mm B.Cu,34.6
+B.Cu,pad,Net-(C17-Pad1),C17.1,34.6194
+F.Cu,track,/ENCR_B,track 0.20mm F.Cu,34.652
+F.Cu,track,/ENCR_B,track 0.20mm F.Cu,34.652
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,34.75
+F.Cu,track,/ENCR_B,track 0.20mm F.Cu,34.85
+F.Cu,via,Net-(LED1-AR),"via @(141.500,127.500)",34.9
+B.Cu,via,Net-(LED1-AR),"via @(141.500,127.500)",34.9
+F.Cu,via,/SD_IN_SPI,"via @(154.750,127.450)",34.95
+B.Cu,via,/SD_IN_SPI,"via @(154.750,127.450)",34.95
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,34.95
+B.Cu,pad,GND,Q5.2,35.05
+B.Cu,track,Net-(Q1-B),track 0.20mm B.Cu,35.05
+F.Cu,track,Net-(LED1-AR),track 0.20mm F.Cu,35.1
+B.Cu,track,/SD_IN_SPI,track 0.30mm B.Cu,35.1
+B.Cu,track,/SD_IN_SPI,track 0.30mm B.Cu,35.1
+B.Cu,track,Net-(LED2-AR),track 0.20mm B.Cu,35.1
+B.Cu,track,Net-(LED2-AR),track 0.20mm B.Cu,35.1
+B.Cu,track,Net-(LED2-AR),track 0.20mm B.Cu,35.1
+F.Cu,via,/USART1_TX,"via @(206.700,127.250)",35.15
+F.Cu,via,/USART1_RX,"via @(207.500,127.250)",35.15
+F.Cu,via,/SD_IN_SPI,"via @(157.500,127.250)",35.15
+F.Cu,track,/SD_IN_SPI,track 0.20mm F.Cu,35.15
+B.Cu,via,/USART1_TX,"via @(206.700,127.250)",35.15
+B.Cu,via,/USART1_RX,"via @(207.500,127.250)",35.15
+B.Cu,via,/SD_IN_SPI,"via @(157.500,127.250)",35.15
+F.Cu,via,AUDIO_IN_L,"via @(203.750,127.150)",35.25
+B.Cu,via,AUDIO_IN_L,"via @(203.750,127.150)",35.25
+F.Cu,track,/USART1_TX,track 0.30mm F.Cu,35.2589
+F.Cu,track,/SD_IN_SPI,track 0.30mm F.Cu,35.3
+F.Cu,track,/SD_IN_SPI,track 0.30mm F.Cu,35.3
+B.Cu,track,/USART1_TX,track 0.30mm B.Cu,35.3
+B.Cu,track,/USART1_RX,track 0.30mm B.Cu,35.3
+F.Cu,via,/+9V_FLAG,"via @(145.250,127.000)",35.4
+B.Cu,via,/+9V_FLAG,"via @(145.250,127.000)",35.4
+B.Cu,track,AUDIO_IN_L,track 0.30mm B.Cu,35.4
+F.Cu,track,/+9V_FLAG,track 0.50mm F.Cu,35.45
+B.Cu,track,/+9V_FLAG,track 0.20mm B.Cu,35.55
+B.Cu,track,Net-(LED2-AR),track 0.20mm B.Cu,35.6
+B.Cu,track,Net-(LED2-AR),track 0.20mm B.Cu,35.6625
+B.Cu,track,/USART1_TX,track 0.30mm B.Cu,35.75
+B.Cu,track,/USART1_TX,track 0.30mm B.Cu,35.75
+B.Cu,track,/USART1_TX,track 0.30mm B.Cu,35.75
+F.Cu,via,/USART1_TX,"via @(206.500,97.250)",35.85
+B.Cu,via,/USART1_TX,"via @(206.500,97.250)",35.85
+F.Cu,via,/ENCR_A,"via @(181.750,126.500)",35.9
+F.Cu,via,/ENCR_A,"via @(177.250,126.500)",35.9
+F.Cu,via,/ENCR_A,"via @(154.750,126.500)",35.9
+B.Cu,via,/ENCR_A,"via @(181.750,126.500)",35.9
+B.Cu,via,/ENCR_A,"via @(177.250,126.500)",35.9
+B.Cu,via,/ENCR_A,"via @(154.750,126.500)",35.9
+F.Cu,via,/ENCR_A,"via @(157.500,126.450)",35.95
+B.Cu,via,/ENCR_A,"via @(157.500,126.450)",35.95
+B.Cu,track,Net-(C17-Pad1),track 0.50mm B.Cu,35.9944
+F.Cu,track,/USART1_TX,track 0.30mm F.Cu,36.0
+F.Cu,track,/ENCR_A,track 0.30mm F.Cu,36.05
+F.Cu,track,/ENCR_A,track 0.30mm F.Cu,36.05
+B.Cu,track,/ENCR_A,track 0.30mm B.Cu,36.05
+B.Cu,track,/ENCR_A,track 0.30mm B.Cu,36.05
+B.Cu,track,/ENCR_A,track 0.30mm B.Cu,36.05
+B.Cu,track,Net-(C17-Pad1),track 0.50mm B.Cu,36.0944
+B.Cu,track,Net-(C17-Pad1),track 0.50mm B.Cu,36.1194
+B.Cu,track,Net-(C17-Pad1),track 0.50mm B.Cu,36.1194
+F.Cu,track,/USART1_TX,track 0.30mm F.Cu,36.2
+B.Cu,pad,Net-(Q1-B),Q1.1,36.2
+B.Cu,track,/USART1_TX,track 0.30mm B.Cu,36.25
+F.Cu,via,/USART1_TX,"via @(202.750,97.750)",36.35
+B.Cu,via,/USART1_TX,"via @(202.750,97.750)",36.35
+B.Cu,track,Net-(Q1-B),track 0.20mm B.Cu,36.4
+B.Cu,pad,Net-(C15-Pad1),C16.1,36.425
+B.Cu,pad,GND,C16.2,36.425
+B.Cu,track,/ENCL_CLICK,track 0.30mm B.Cu,36.55
+B.Cu,pad,Net-(Q2-B),Q2.1,36.6375
+B.Cu,track,Net-(LED1-AG),track 0.20mm B.Cu,36.675
+B.Cu,track,Net-(C15-Pad1),track 0.20mm B.Cu,36.8
+B.Cu,track,/TAC_SHIFT_L,track 0.30mm B.Cu,36.8
+F.Cu,via,/ENCR_B,"via @(177.750,125.500)",36.9
+F.Cu,via,/ENCR_B,"via @(157.500,125.500)",36.9
+F.Cu,via,/ENCR_B,"via @(181.750,125.500)",36.9
+F.Cu,via,/ENCR_B,"via @(154.750,125.500)",36.9
+B.Cu,via,/ENCR_B,"via @(177.750,125.500)",36.9
+B.Cu,via,/ENCR_B,"via @(157.500,125.500)",36.9
+B.Cu,via,/ENCR_B,"via @(181.750,125.500)",36.9
+B.Cu,via,/ENCR_B,"via @(154.750,125.500)",36.9
+F.Cu,track,/ENCR_B,track 0.30mm F.Cu,37.05
+B.Cu,track,/ENCR_B,track 0.30mm B.Cu,37.05
+B.Cu,track,/ENCR_B,track 0.30mm B.Cu,37.05
+B.Cu,track,/+9V_FLAG,track 0.20mm B.Cu,37.1194
+F.Cu,via,Net-(LED1-AR),"via @(134.500,125.250)",37.15
+B.Cu,pad,Net-(LED1-AR),Q1.3,37.15
+B.Cu,via,Net-(LED1-AR),"via @(134.500,125.250)",37.15
+B.Cu,pad,/DSY_VIN,R30.2,37.1694
+F.Cu,track,/USART1_RX,track 0.30mm F.Cu,37.25
+F.Cu,track,Net-(LED1-AR),track 0.20mm F.Cu,37.35
+B.Cu,track,Net-(LED1-AR),track 0.20mm B.Cu,37.35
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,37.5
+B.Cu,pad,Net-(LED1-AG),Q2.3,37.5875
+B.Cu,track,/DSY_VIN,track 0.50mm B.Cu,37.6194
+F.Cu,via,AUDIO_IN_L,"via @(203.750,124.750)",37.65
+F.Cu,via,/DC_SPI,"via @(190.500,124.750)",37.65
+B.Cu,via,AUDIO_IN_L,"via @(203.750,124.750)",37.65
+B.Cu,via,/DC_SPI,"via @(190.500,124.750)",37.65
+B.Cu,track,Net-(C17-Pad1),track 0.50mm B.Cu,37.6694
+F.Cu,track,/DC_SPI,track 0.30mm F.Cu,37.8
+B.Cu,track,/TAC_SHIFT_L,track 0.30mm B.Cu,37.8
+B.Cu,track,/TAC_SHIFT_L,track 0.30mm B.Cu,37.8
+F.Cu,zone,GND,zone GND F.Cu,37.8505
+F.Cu,via,/USART1_TX,"via @(206.700,124.500)",37.9
+F.Cu,via,/USART1_RX,"via @(207.500,124.500)",37.9
+F.Cu,via,/TAC_SHIFT_L,"via @(154.750,124.500)",37.9
+B.Cu,via,/USART1_TX,"via @(206.700,124.500)",37.9
+B.Cu,via,/USART1_RX,"via @(207.500,124.500)",37.9
+B.Cu,via,/TAC_SHIFT_L,"via @(154.750,124.500)",37.9
+B.Cu,pad,GND,Q1.2,38.1
+F.Cu,via,Net-(Q4-B),"via @(165.500,124.250)",38.15
+B.Cu,via,Net-(Q4-B),"via @(165.500,124.250)",38.15
+B.Cu,track,/+9V_FLAG,track 0.20mm B.Cu,38.3194
+F.Cu,track,Net-(Q4-B),track 0.20mm F.Cu,38.35
+B.Cu,track,Net-(C15-Pad1),track 0.20mm B.Cu,38.525
+B.Cu,pad,GND,Q2.2,38.5375
+B.Cu,pad,GND,U6.1,38.5412
+B.Cu,pad,/+9V_FLAG,U6.2,38.5412
+B.Cu,pad,/+9V_FLAG,U6.3,38.5412
+B.Cu,pad,GND,U6.4,38.5412
+F.Cu,via,Net-(Q4-B),"via @(169.750,123.750)",38.65
+B.Cu,via,Net-(Q4-B),"via @(169.750,123.750)",38.65
+B.Cu,track,/+9V_FLAG,track 0.20mm B.Cu,38.6502
+B.Cu,pad,Net-(C15-Pad1),FB6.1,38.675
+B.Cu,pad,/+9V_FLAG,FB6.2,38.675
+B.Cu,track,/+9V_FLAG,track 0.20mm B.Cu,38.6912
+B.Cu,pad,Net-(Q4-B),Q4.1,38.7
+B.Cu,track,GND,track 0.10mm B.Cu,38.7412
+B.Cu,track,GND,track 0.10mm B.Cu,38.7412
+B.Cu,track,GND,track 0.10mm B.Cu,38.7412
+B.Cu,track,GND,track 0.10mm B.Cu,38.7412
+F.Cu,track,Net-(Q4-B),track 0.20mm F.Cu,38.85
+B.Cu,track,Net-(Q4-B),track 0.20mm B.Cu,38.85
+F.Cu,via,/ENCL_CLICK,"via @(154.000,123.500)",38.9
+B.Cu,via,/ENCL_CLICK,"via @(154.000,123.500)",38.9
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,38.9
+B.Cu,track,Net-(Q4-B),track 0.20mm B.Cu,38.9
+F.Cu,track,/ENCL_CLICK,track 0.30mm F.Cu,39.05
+B.Cu,track,Net-(C15-Pad1),track 0.20mm B.Cu,39.05
+B.Cu,track,/ENCL_CLICK,track 0.30mm B.Cu,39.05
+F.Cu,pad,GND,U6.9,39.2912
+B.Cu,pad,GND,U6.9,39.2912
+F.Cu,pad,GND,U6.9,39.4412
+F.Cu,pad,GND,U6.9,39.4412
+B.Cu,pad,GND,U6.9,39.4412
+B.Cu,pad,GND,U6.9,39.4412
+B.Cu,track,GND,track 0.10mm B.Cu,39.4912
+B.Cu,track,GND,track 0.10mm B.Cu,39.4912
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,39.5944
+B.Cu,pad,Net-(LED2-AR),Q4.3,39.65
+B.Cu,track,GND,track 0.10mm B.Cu,39.6912
+B.Cu,track,GND,track 0.10mm B.Cu,39.6912
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,40.1694
+B.Cu,track,Net-(C17-Pad1),track 0.50mm B.Cu,40.4194
+B.Cu,pad,GND,U6.5,40.4412
+B.Cu,pad,/+3V3_OLED,U6.6,40.4412
+B.Cu,pad,Net-(U6-SW),U6.7,40.4412
+B.Cu,pad,Net-(U6-PG),U6.8,40.4412
+B.Cu,track,Net-(U6-SW),track 0.20mm B.Cu,40.5912
+B.Cu,track,/+3V3_OLED,track 0.20mm B.Cu,40.5912
+B.Cu,track,Net-(U6-PG),track 0.20mm B.Cu,40.5912
+B.Cu,track,Net-(U6-PG),track 0.20mm B.Cu,40.5912
+B.Cu,pad,GND,Q4.2,40.6
+B.Cu,track,GND,track 0.10mm B.Cu,40.6412
+B.Cu,track,GND,track 0.10mm B.Cu,40.6412
+B.Cu,track,/+3V3_OLED,track 0.20mm B.Cu,40.6527
+B.Cu,track,Net-(U6-PG),track 0.20mm B.Cu,40.85
+F.Cu,via,Net-(U6-PG),"via @(200.000,121.250)",41.15
+B.Cu,via,Net-(U6-PG),"via @(200.000,121.250)",41.15
+F.Cu,track,Net-(U6-PG),track 0.20mm F.Cu,41.35
+F.Cu,track,Net-(U6-PG),track 0.20mm F.Cu,41.35
+B.Cu,track,Net-(U6-SW),track 0.20mm B.Cu,41.4725
+F.Cu,track,Net-(U6-PG),track 0.20mm F.Cu,41.6
+F.Cu,track,Net-(U6-PG),track 0.20mm F.Cu,41.6
+F.Cu,track,Net-(U6-PG),track 0.20mm F.Cu,41.85
+B.Cu,track,Net-(U6-SW),track 0.20mm B.Cu,41.85
+B.Cu,track,Net-(U6-SW),track 0.20mm B.Cu,41.85
+B.Cu,track,Net-(U6-SW),track 0.20mm B.Cu,42.1749
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,42.25
+F.Cu,track,Net-(U6-PG),track 0.20mm F.Cu,42.35
+B.Cu,pad,Net-(U6-SW),L1.1,42.4
+B.Cu,pad,/+3V3_OLED,L1.2,42.4
+F.Cu,via,/+3V3_D,"via @(208.500,104.000)",42.6
+F.Cu,via,/+3V3_D,"via @(177.250,104.000)",42.6
+F.Cu,via,/+3V3_D,"via @(157.500,104.000)",42.6
+F.Cu,via,/+3V3_D,"via @(152.250,104.000)",42.6
+F.Cu,via,/+3V3_D,"via @(202.500,104.000)",42.6
+F.Cu,via,/+3V3_D,"via @(189.750,104.000)",42.6
+B.Cu,via,/+3V3_D,"via @(208.500,104.000)",42.6
+B.Cu,via,/+3V3_D,"via @(177.250,104.000)",42.6
+B.Cu,via,/+3V3_D,"via @(157.500,104.000)",42.6
+B.Cu,via,/+3V3_D,"via @(152.250,104.000)",42.6
+B.Cu,via,/+3V3_D,"via @(202.500,104.000)",42.6
+B.Cu,via,/+3V3_D,"via @(189.750,104.000)",42.6
+B.Cu,pad,Net-(U6-PG),R33.1,42.725
+B.Cu,pad,/+3V3_OLED,R33.2,42.725
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,42.75
+F.Cu,track,/+3V3_D,track 0.30mm F.Cu,42.75
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,42.75
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,42.75
+B.Cu,track,/+3V3_D,track 0.30mm B.Cu,42.75
+F.Cu,via,Net-(U6-PG),"via @(193.000,119.500)",42.9
+B.Cu,via,Net-(U6-PG),"via @(193.000,119.500)",42.9
+B.Cu,track,/+3V3_OLED,track 0.50mm B.Cu,43.0
+B.Cu,track,/+3V3_OLED,track 0.20mm B.Cu,43.1
+B.Cu,track,/+3V3_OLED,track 0.20mm B.Cu,43.1
+B.Cu,track,Net-(U6-PG),track 0.20mm B.Cu,43.1
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,43.15
+B.Cu,track,/+9V_FLAG,track 0.50mm B.Cu,43.15
+B.Cu,track,Net-(C17-Pad1),track 0.50mm B.Cu,43.1694
+B.Cu,pad,Net-(C17-Pad1),R30.1,43.2694
+B.Cu,track,Net-(C17-Pad1),track 0.50mm B.Cu,43.7194
+F.Cu,via,/+9V_FLAG,"via @(145.250,105.750)",44.35
+B.Cu,via,/+9V_FLAG,"via @(145.250,105.750)",44.35
+B.Cu,pad,/+3V3_OLED,C26.1,45.475
+B.Cu,pad,GND,C26.2,45.475
+B.Cu,track,/+3V3_OLED,track 0.50mm B.Cu,45.95

@@ -8,7 +8,7 @@
 
 Trey's Rev5 project arrived on 2026-12-07 and is in [rev5/](rev5/README.md), byte-identical to what was sent. Unlike the rev-1 files, the Rev5 pcb **has** the GND pour and is geometrically identical to its V5 fab Gerbers, so it can be trusted as fab truth. Rev5 reworks the display (SPI Newhaven NHD-2.7-12864WDW3 on its own TPS62172 buck rail), LED drive (Q1–Q6 transistors), audio output jack and power entry, and drops the duplicate R21.
 
-Status and findings: [analysis/rev5/HIGH_LEVEL_PLAN.md](analysis/rev5/HIGH_LEVEL_PLAN.md) (Pass 0 complete), [analysis/rev5/FINDINGS.md](analysis/rev5/FINDINGS.md) (R5-xxx + the rev-1 carry-forward table + open questions Q-R5-1…3), [analysis/rev5/PASS0_BASELINE.md](analysis/rev5/PASS0_BASELINE.md). Rules: [analysis/SOURCE_OF_TRUTH.md](analysis/SOURCE_OF_TRUTH.md) §8. Everything below this section describes the rev-1 review.
+Status and findings: [analysis/rev5/HIGH_LEVEL_PLAN.md](analysis/rev5/HIGH_LEVEL_PLAN.md) (Passes 0–1 complete), [analysis/rev5/FINDINGS.md](analysis/rev5/FINDINGS.md) (R5-xxx + the rev-1 carry-forward table + open questions Q-R5-1…4), [analysis/rev5/PASS0_BASELINE.md](analysis/rev5/PASS0_BASELINE.md), [analysis/rev5/PASS1_FAB_CONSTRAINTS.md](analysis/rev5/PASS1_FAB_CONSTRAINTS.md). Rules: [analysis/SOURCE_OF_TRUTH.md](analysis/SOURCE_OF_TRUTH.md) §8. Everything below this section describes the rev-1 review.
 
 ## Folder contents
 

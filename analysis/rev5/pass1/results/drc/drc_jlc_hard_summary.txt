@@ -1,0 +1,41 @@
+## Counts (type, rule)
+     3  annular_width  jlc_pth_pad
+    12  drill_out_of_range  jlc_plated_slot
+    17  lib_footprint_issues  
+    75  lib_footprint_mismatch  
+    43  silk_edge_clearance  
+   199  silk_over_copper  
+   199  silk_overlap  
+    10  starved_thermal  
+     2  via_dangling  
+
+## Fab-relevant items
+  [starved_thermal] Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1) :: Zone [GND] on F.Cu and B.Cu, priority 0 @(267.000,51.250) | PTH pad 3 [GND] of TAC_SWITCH_1 @(134.000,136.250)
+  [starved_thermal] Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1) :: Zone [GND] on F.Cu and B.Cu, priority 0 @(267.000,51.250) | Pad 5 [GND] of U1 on B.Cu @(207.880,87.230)
+  [starved_thermal] Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1) :: Zone [GND] on F.Cu and B.Cu, priority 0 @(267.000,51.250) | PTH pad 1 [GND] of TAC_SHIFT_R1 @(240.750,66.675)
+  [starved_thermal] Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1) :: Zone [GND] on F.Cu and B.Cu, priority 0 @(267.000,51.250) | Pad A12 [GND] of P2 on B.Cu @(126.950,67.755)
+  [starved_thermal] Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1) :: Zone [GND] on F.Cu and B.Cu, priority 0 @(267.000,51.250) | Pad B1 [GND] of P2 on B.Cu @(126.950,67.755)
+  [starved_thermal] Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1) :: Zone [GND] on F.Cu and B.Cu, priority 0 @(267.000,51.250) | Pad 1 [GND] of R18 on B.Cu @(185.312,149.781)
+  [starved_thermal] Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1) :: Zone [GND] on F.Cu and B.Cu, priority 0 @(267.000,51.250) | Pad 1 [GND] of C9 on B.Cu @(196.000,157.025)
+  [starved_thermal] Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1) :: Zone [GND] on F.Cu and B.Cu, priority 0 @(267.000,51.250) | Pad 1 [GND] of C28 on B.Cu @(97.000,143.713)
+  [starved_thermal] Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1) :: Zone [GND] on F.Cu and B.Cu, priority 0 @(267.000,51.250) | Pad 3 [GND] of U3 on B.Cu @(211.790,159.105)
+  [starved_thermal] Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1) :: Zone [GND] on F.Cu and B.Cu, priority 0 @(267.000,51.250) | Pad 1 [GND] of C10 on B.Cu @(185.307,154.888)
+  [drill_out_of_range] Hole size out of range (rule 'jlc_plated_slot' min hole 0.5000 mm; actual 0.4000 mm) :: PTH pad R [Net-(J3-PadR)] of J3 @(190.500,70.250)
+  [drill_out_of_range] Hole size out of range (rule 'jlc_plated_slot' min hole 0.5000 mm; actual 0.4000 mm) :: PTH pad S [GND] of J3 @(195.500,65.250)
+  [drill_out_of_range] Hole size out of range (rule 'jlc_plated_slot' min hole 0.5000 mm; actual 0.4000 mm) :: PTH pad T [Net-(J3-PadT)] of J3 @(200.500,70.250)
+  [drill_out_of_range] Hole size out of range (rule 'jlc_plated_slot' min hole 0.5000 mm; actual 0.4000 mm) :: PTH pad R [HEADPHONE_OUT_R] of J5 @(160.400,70.300)
+  [drill_out_of_range] Hole size out of range (rule 'jlc_plated_slot' min hole 0.5000 mm; actual 0.4000 mm) :: PTH pad S [GND] of J5 @(165.400,65.300)
+  [drill_out_of_range] Hole size out of range (rule 'jlc_plated_slot' min hole 0.5000 mm; actual 0.4000 mm) :: PTH pad T [HEADPHONE_OUT_L] of J5 @(170.400,70.300)
+  [drill_out_of_range] Hole size out of range (rule 'jlc_plated_slot' min hole 0.5000 mm; actual 0.4000 mm) :: PTH pad R [GND] of J4 @(175.350,70.250)
+  [drill_out_of_range] Hole size out of range (rule 'jlc_plated_slot' min hole 0.5000 mm; actual 0.4000 mm) :: PTH pad S [GND] of J4 @(180.350,65.250)
+  [drill_out_of_range] Hole size out of range (rule 'jlc_plated_slot' min hole 0.5000 mm; actual 0.4000 mm) :: PTH pad T [AUDIO_IN_L] of J4 @(185.350,70.250)
+  [drill_out_of_range] Hole size out of range (rule 'jlc_plated_slot' min hole 0.5000 mm; actual 0.4000 mm) :: PTH pad R [/MIDI_IN_RING] of J6 @(205.500,70.250)
+  [drill_out_of_range] Hole size out of range (rule 'jlc_plated_slot' min hole 0.5000 mm; actual 0.4000 mm) :: PTH pad S [GND] of J6 @(210.500,65.250)
+  [drill_out_of_range] Hole size out of range (rule 'jlc_plated_slot' min hole 0.5000 mm; actual 0.4000 mm) :: PTH pad T [/MIDI_IN_TIP] of J6 @(215.500,70.250)
+  [annular_width] Annular width (rule 'jlc_pth_pad' min annular width 0.1800 mm; actual 0.1750 mm) :: PTH pad 1 [GND] of MK1 @(170.963,136.000)
+  [annular_width] Annular width (rule 'jlc_pth_pad' min annular width 0.1800 mm; actual 0.1750 mm) :: PTH pad 2 [/MIC_HOT] of MK1 @(172.863,136.000)
+  [annular_width] Annular width (rule 'jlc_pth_pad' min annular width 0.1800 mm; actual 0.1750 mm) :: PTH pad 9 [GND] of U6 @(196.387,122.959)
+  [via_dangling] Via is not connected or connected on only one layer :: Via [/LED_2_R] on F.Cu - B.Cu @(167.750,145.900)
+  [via_dangling] Via is not connected or connected on only one layer :: Via [/LED_2_B] on F.Cu - B.Cu @(168.534,145.743)
+
+## Unconnected: 1

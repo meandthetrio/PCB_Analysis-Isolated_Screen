@@ -1,0 +1,66 @@
+(version 1)
+# Margin probe for Pass 1. Same structure as jlcpcb_2layer_1oz.kicad_dru,
+# but each limit is either JLCPCB's *recommended* value (where the page
+# gives one) or the hard limit + 0.001 mm. Anything this flags that the
+# hard-limit run does not is at zero margin or below recommended. It also
+# proves each rule condition matches real items (a rule that never fires
+# here would be suspect). Values from jlcpcb.com capabilities, fetched
+# 2026-12-07.
+
+(rule probe_track_width
+  (constraint track_width (min 0.101mm)))
+
+(rule probe_copper_clearance
+  (constraint clearance (min 0.101mm)))
+
+(rule probe_smd_pad_to_pad
+  (constraint clearance (min 0.151mm))
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'"))
+
+(rule probe_edge
+  (constraint edge_clearance (min 0.201mm)))
+
+# via ring: "0.15mm preferred" larger than hole -> 0.075 mm ring
+(rule probe_via_size
+  (constraint hole_size (min 0.151mm))
+  (constraint via_diameter (min 0.251mm))
+  (constraint annular_width (min 0.075mm))
+  (condition "A.Type == 'Via'"))
+
+# PTH ring: "Recommended 0.25 mm or above"
+(rule probe_pth_pad
+  (constraint hole_size (min 0.151mm))
+  (constraint annular_width (min 0.25mm))
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))
+
+# "Min. Plated Slots Width, 2-layer: 0.5mm". KiCad's hole_size checks a
+# slot's smaller dimension, so the rule only needs to select slots. Placed
+# after the PTH rule, so it wins for hole_size only; the ring rule still
+# comes from the PTH rule. The page's "length at least 2 times the width"
+# has no KiCad constraint: pass1_extract.py lists it (T3b).
+(rule probe_plated_slot
+  (constraint hole_size (min 0.501mm))
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && A.Hole_Size_X != A.Hole_Size_Y"))
+
+(rule probe_npth_size
+  (constraint hole_size (min 0.501mm))
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical'"))
+
+(rule probe_via_hole_to_track
+  (constraint hole_clearance (min 0.201mm))
+  (condition "(A.Type == 'Via' && B.Type == 'Track') || (B.Type == 'Via' && A.Type == 'Track')"))
+
+# PTH to track: "0.35mm is recommended"
+(rule probe_pth_hole_to_track
+  (constraint hole_clearance (min 0.35mm))
+  (condition "(A.Pad_Type == 'Through-hole' && B.Type == 'Track') || (B.Pad_Type == 'Through-hole' && A.Type == 'Track')"))
+
+(rule probe_npth_hole_to_copper
+  (constraint hole_clearance (min 0.201mm))
+  (condition "A.Pad_Type == 'NPTH, mechanical' || B.Pad_Type == 'NPTH, mechanical'"))
+
+(rule probe_hole_to_hole_via
+  (constraint hole_to_hole (min 0.201mm)))
+(rule probe_hole_to_hole_pad
+  (constraint hole_to_hole (min 0.451mm))
+  (condition "A.Type == 'Pad' && B.Type == 'Pad'"))

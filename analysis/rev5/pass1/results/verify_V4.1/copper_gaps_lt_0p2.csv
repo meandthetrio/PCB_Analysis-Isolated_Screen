@@ -1,0 +1,57 @@
+layer,gap_mm,kind_a,a,net_a,kind_b,b,net_b
+B.Cu,0.15,pad,U3.1,Net-(U3-BYPASS),pad,U3.2,GND
+B.Cu,0.15,pad,U3.3,GND,pad,U3.4,Net-(U3-IN2-)
+B.Cu,0.15,pad,U3.5,Net-(U3-VO2),pad,U3.6,/+3V3_A
+B.Cu,0.15,pad,U3.6,/+3V3_A,pad,U3.7,Net-(U3-VO1)
+B.Cu,0.15,pad,U3.7,Net-(U3-VO1),pad,U3.8,Net-(U3-IN1-)
+B.Cu,0.15,pad,U4.1,Net-(U4-CT),pad,U4.2,Net-(U4-VDD)
+B.Cu,0.15,pad,U4.2,Net-(U4-VDD),pad,U4.3,Net-(U4-CG)
+B.Cu,0.15,pad,U4.3,Net-(U4-CG),pad,U4.4,GND
+B.Cu,0.15,pad,U4.4,GND,pad,U4.5,Net-(U4-VDD)
+B.Cu,0.15,pad,U4.5,Net-(U4-VDD),pad,U4.6,Net-(U4-MICOUT)
+B.Cu,0.15,pad,U4.6,Net-(U4-MICOUT),pad,U4.7,GND
+B.Cu,0.15,pad,U4.8,Net-(U4-MICIN),pad,U4.9,GND
+B.Cu,0.15,pad,U4.9,GND,pad,U4.10,/+3V3_A
+B.Cu,0.15,pad,U4.10,/+3V3_A,pad,U4.11,GND
+B.Cu,0.15,pad,U4.11,GND,pad,U4.12,Net-(U4-BIAS)
+B.Cu,0.15,pad,U4.12,Net-(U4-BIAS),pad,U4.13,Net-(U4-MICBIAS)
+B.Cu,0.15,pad,U4.13,Net-(U4-MICBIAS),pad,U4.14,Net-(U4-TH)
+F.Cu,0.2,via,"via @(203.750,127.150)",AUDIO_IN_L,track,track 0.30mm F.Cu,/ENCR_A
+F.Cu,0.2,via,"via @(152.960,153.272)",/LED_1_G,track,track 0.20mm F.Cu,/LED_1_B
+F.Cu,0.2,via,"via @(157.000,150.850)",/LED_2_B,track,track 0.20mm F.Cu,/LED_2_R
+F.Cu,0.2,via,"via @(135.500,135.150)",/TAC_SHIFT_R,track,track 0.30mm F.Cu,/RES_SPI
+F.Cu,0.2,via,"via @(131.250,133.850)",/CS_SPI,track,track 0.30mm F.Cu,/RES_SPI
+F.Cu,0.2,track,track 0.30mm F.Cu,AUDIO_OUT_L,track,track 0.30mm F.Cu,AUDIO_OUT_R
+F.Cu,0.2,track,track 0.30mm F.Cu,AUDIO_OUT_L,track,track 0.30mm F.Cu,AUDIO_OUT_R
+F.Cu,0.2,track,track 0.30mm F.Cu,AUDIO_OUT_L,track,track 0.30mm F.Cu,AUDIO_OUT_R
+F.Cu,0.2,track,track 0.30mm F.Cu,AUDIO_OUT_R,track,track 0.30mm F.Cu,Net-(U3-VO1)
+F.Cu,0.2,track,track 0.30mm F.Cu,AUDIO_OUT_R,track,track 0.30mm F.Cu,Net-(U3-VO1)
+F.Cu,0.2,track,track 0.30mm F.Cu,AUDIO_OUT_R,track,track 0.30mm F.Cu,Net-(U3-VO1)
+F.Cu,0.2,track,track 0.30mm F.Cu,/TAC_SHIFT_R,track,track 0.30mm F.Cu,/SD_IN_SPI
+F.Cu,0.2,track,track 0.30mm F.Cu,/TAC_SHIFT_R,track,track 0.30mm F.Cu,/SD_IN_SPI
+F.Cu,0.2,track,track 0.30mm F.Cu,/TAC_SHIFT_R,track,track 0.30mm F.Cu,/SD_IN_SPI
+B.Cu,0.2,pad,P2.A4,/+5V_USB,pad,P2.B8,unconnected-(P2-SBU2-PadB8)
+B.Cu,0.2,pad,P2.A5,Net-(P2-CC1),pad,P2.B8,unconnected-(P2-SBU2-PadB8)
+B.Cu,0.2,pad,P2.A5,Net-(P2-CC1),track,track 0.30mm B.Cu,/USB_IN_N
+B.Cu,0.2,pad,P2.A5,Net-(P2-CC1),pad,P2.B7,/USB_IN_N
+B.Cu,0.2,pad,P2.A6,/USB_IN_P,track,track 0.30mm B.Cu,/USB_IN_N
+B.Cu,0.2,pad,P2.A6,/USB_IN_P,pad,P2.A7,/USB_IN_N
+B.Cu,0.2,pad,P2.A7,/USB_IN_N,pad,P2.B6,/USB_IN_P
+B.Cu,0.2,pad,P2.A7,/USB_IN_N,track,track 0.30mm B.Cu,/USB_IN_P
+B.Cu,0.2,pad,P2.A8,unconnected-(P2-SBU1-PadA8),pad,P2.B5,Net-(P2-CC2)
+B.Cu,0.2,pad,P2.A8,unconnected-(P2-SBU1-PadA8),pad,P2.B6,/USB_IN_P
+B.Cu,0.2,pad,P2.A8,unconnected-(P2-SBU1-PadA8),track,track 0.30mm B.Cu,/USB_IN_P
+B.Cu,0.2,pad,P2.A8,unconnected-(P2-SBU1-PadA8),track,track 0.30mm B.Cu,Net-(P2-CC2)
+B.Cu,0.2,pad,P2.B6,/USB_IN_P,track,track 0.30mm B.Cu,/USB_IN_N
+B.Cu,0.2,pad,P2.B7,/USB_IN_N,track,track 0.30mm B.Cu,Net-(P2-CC1)
+B.Cu,0.2,pad,P2.B8,unconnected-(P2-SBU2-PadB8),pad,P2.B9,/+5V_USB
+B.Cu,0.2,pad,P2.B8,unconnected-(P2-SBU2-PadB8),track,track 0.30mm B.Cu,Net-(P2-CC1)
+B.Cu,0.2,pad,U2.2,GND,pad,U2.3,/USB_IN_P
+B.Cu,0.2,pad,U2.3,/USB_IN_P,track,track 0.30mm B.Cu,GND
+B.Cu,0.2,pad,U2.4,/USB_IN_MCU_P,pad,U2.5,/+5V_USB
+B.Cu,0.2,pad,U2.4,/USB_IN_MCU_P,track,track 0.30mm B.Cu,/+5V_USB
+B.Cu,0.2,via,"via @(203.250,132.500)",AUDIO_IN_L,track,track 0.50mm B.Cu,Net-(LED2-KR-Pad2)
+B.Cu,0.2,via,"via @(188.300,156.500)",Net-(U4-MICIN),track,track 0.10mm B.Cu,/+3V3_A
+B.Cu,0.2,via,"via @(202.250,134.750)",Net-(LED2-KR-Pad2),track,track 0.50mm B.Cu,Net-(LED2-KR-Pad4)
+B.Cu,0.2,track,track 0.30mm B.Cu,Net-(P2-CC1),track,track 0.30mm B.Cu,/USB_IN_N
+B.Cu,0.2,track,track 0.30mm B.Cu,/USB_IN_P,track,track 0.30mm B.Cu,/USB_IN_N

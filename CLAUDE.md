@@ -25,6 +25,7 @@ tools/kicad_check.sh                         # ERC, DRC, netlist, Gerber, SVG, P
 tools/kicad_check.sh rev5                    # same for Rev5 -> kicad_out/rev5/
 python3 analysis/gerber_analyze.py rev5/ManifoldGerbs_V5   # Gerber parser (default: rev-1 LedFix)
 python3 analysis/rev5/gerber_geom_diff.py DIR_A DIR_B      # geometric Gerber/drill diff
+analysis/rev5/pass1/run_pass1.sh                           # Rev5 Pass 1: JLCPCB DRC + pcbnew + Gerber cross-check
 kicad-cli sch erc --format json -o erc.json WavetableController.kicad_sch
 kicad-cli pcb drc --format json -o drc.json WavetableController.kicad_pcb
 tools/autoroute.py IN.kicad_pcb OUT.kicad_pcb --passes 20

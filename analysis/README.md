@@ -16,6 +16,8 @@ Start here: **`FINAL_REPORT.md`** — the tiered red-flag summary, including the
 - `rev5/PASS0_BASELINE.md` — environment, pcb ↔ Gerber equivalence, parser validation, ERC/DRC baselines, change maps
 - `rev5/baseline/` — raw ERC/DRC JSON and `baseline_summary.txt`
 - `rev5/summarize_baseline.py`, `rev5/gerber_geom_diff.py` — the scripts behind those results
+- `rev5/PASS1_FAB_CONSTRAINTS.md` — Rev5 fab limits vs JLCPCB, with a built-V4.1 column
+- `rev5/pass1/` — Pass 1 scripts (JLCPCB DRC rule files, pcbnew extraction, Gerber verifier, cross-check; `run_pass1.sh` rebuilds all) and `results/` (DRC JSON, CSV tables, cross-check)
 
 ## Data files (derived, machine-generated)
 Extracted from the fabbed Gerbers, with net names assigned by geometrically cross-referencing copper connectivity against the schematic netlist (anchored at Daisy Seed pins). Net attribution is inferred, not authoritative — `island_*` entries are copper the matcher could not identify.

@@ -21,12 +21,16 @@ Governed by `../SOURCE_OF_TRUTH.md` (§8 for Rev5). Same pass structure as the r
 - **Headline:** Rev5's pcb is fab truth, so the rev-1 dual-truth problem is gone. Rev5 reworks the display (SPI Newhaven module on its own buck rail), LED drive, audio output jack and power entry, so most power/signal carry-forwards need fresh checks
 
 ## Pass 1 — Fab constraints (check against: pcb = V5 Gerbers; built-board context from V4.1 Gerbers)
-**Status: IN PROGRESS** (started 2026-12-07)
-- [ ] Full extraction from V5 Gerbers/drills: widths, vias, drill inventory, PTH annular rings, hole-to-hole, copper-to-edge (rerun `gerber_analyze.py rev5/ManifoldGerbs_V5` and extend)
-- [ ] R5-002: list the nets carrying the 68 × 0.10 mm segments
-- [ ] R5-005 U6 thermal vias (0.25 mm); R5-006 edge clearance; F-005, F-008, F-009, F-016 carry-forwards
-- [ ] Re-fetch JLCPCB page if more than a few days have passed since 2026-12-07
-- **Deliverable:** `PASS1_FAB_CONSTRAINTS.md`
+**Status: COMPLETE** (2026-12-07). Report: `PASS1_FAB_CONSTRAINTS.md`; evidence and scripts: `pass1/` (rebuild with `pass1/run_pass1.sh`)
+- [x] Full extraction, three methods: KiCad DRC with JLCPCB limits (hard + margin probe), pcbnew whole-board tables, Gerber/drill re-measure (no shared code); 38 cross-check rows, 0 disagreements
+- [x] Same Gerber checks on the built V4.1 set: every Pass 1 item is also on V4.1
+- [x] R5-002 nets listed (necks at U4, U6, U2/P2, LED2); R5-005, R5-006 classified (JUDGMENT)
+- [x] Carry-forwards: F-004 → R5-002, F-005 → R5-018, F-008 → R5-017, F-009 → R5-015, F-010 → R5-006, F-016 → R5-016
+- [x] New: R5-013 (0.4 mm plated slots), R5-014 (slot length < 2 × width); rev-1 Pass 1 missed both (record correction in FINDINGS)
+- [x] JLCPCB page fetched 2026-12-07, same day as the pass; no re-fetch needed
+- **Deliverable:** ✅ `PASS1_FAB_CONSTRAINTS.md` + R5-013…R5-018 + Q-R5-4
+- **Headline:** no clearance or width violations. Two ZERO-MARGIN items: 75 mm of 0.10 mm necks, and 17 U3/U4 pad pairs at 0.15 mm. Three marginal ring/hole items carried from rev-1 (MK1 ring, P2 NPTH, U6 thermal holes). One new real violation: 12 jack slots 0.4 mm wide vs 0.5 mm minimum. All of these were also on the built V4.1 boards
+- **Handoffs:** /+3V3_A neck current → Pass 2; USB neck → Pass 5; dangling vias → Pass 3; U6 solder wicking, jack slot vs tab, SW1 notch, M2 screw head over the GND pour → Pass 6
 
 ## Pass 2 — Power distribution (check against: KiCad files)
 **Status: NOT STARTED**

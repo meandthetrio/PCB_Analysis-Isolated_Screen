@@ -1,0 +1,746 @@
+hole_kind,hole,hole_net,layer,gap_mm,copper_kind,copper_net,copper
+npth,"P2 @(120.860,66.680)",,B.Cu,0.1944,pad,GND,P2.A1
+npth,"P2 @(126.640,66.680)",,B.Cu,0.1944,pad,GND,P2.B1
+npth,"P2 @(120.860,66.680)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"P2 @(126.640,66.680)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J5 @(160.400,62.800)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J5 @(160.400,65.300)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J5 @(165.400,70.300)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J5 @(170.400,62.800)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J5 @(170.400,65.300)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J4 @(175.350,62.750)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J4 @(175.350,65.250)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J4 @(180.350,70.250)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J4 @(185.350,62.750)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J4 @(185.350,65.250)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J3 @(190.500,62.750)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J3 @(190.500,65.250)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J3 @(195.500,70.250)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J3 @(200.500,62.750)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J3 @(200.500,65.250)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J6 @(205.500,62.750)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J6 @(205.500,65.250)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J6 @(210.500,70.250)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J6 @(215.500,62.750)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J6 @(215.500,65.250)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J1 @(149.900,70.150)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J1 @(149.900,65.750)",,F.Cu,0.2505,zone,GND,zone GND F.Cu
+npth,"J5 @(160.400,62.800)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J5 @(160.400,65.300)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J5 @(165.400,70.300)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J5 @(170.400,62.800)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J5 @(170.400,65.300)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J4 @(175.350,62.750)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J4 @(175.350,65.250)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J4 @(180.350,70.250)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J4 @(185.350,62.750)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J4 @(185.350,65.250)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J3 @(190.500,62.750)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J3 @(190.500,65.250)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J3 @(195.500,70.250)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J3 @(200.500,62.750)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J3 @(200.500,65.250)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J6 @(205.500,62.750)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J6 @(205.500,65.250)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J6 @(210.500,70.250)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J6 @(215.500,62.750)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J6 @(215.500,65.250)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J1 @(149.900,70.150)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"REF** @(175.750,153.500)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+npth,"J1 @(149.900,65.750)",,B.Cu,0.2505,zone,GND,zone GND B.Cu
+via,"via /LED_1_R @(156.758,152.395)",/LED_1_R,F.Cu,0.3496,via,/LED_1_B,"via @(156.713,151.597)"
+via,"via /LED_2_B @(168.534,145.743)",/LED_2_B,F.Cu,0.3496,via,/LED_2_R,"via @(167.750,145.900)"
+via,"via /LED_1_R @(156.758,152.395)",/LED_1_R,B.Cu,0.3496,via,/LED_1_B,"via @(156.713,151.597)"
+via,"via /LED_2_B @(168.534,145.743)",/LED_2_B,B.Cu,0.3496,via,/LED_2_R,"via @(167.750,145.900)"
+via,"via /LED_1_B @(156.713,151.597)",/LED_1_B,F.Cu,0.3497,via,/LED_1_R,"via @(156.758,152.395)"
+via,"via /LED_1_B @(156.713,151.597)",/LED_1_B,B.Cu,0.3497,via,/LED_1_R,"via @(156.758,152.395)"
+via,"via /LED_1_G @(156.747,153.195)",/LED_1_G,F.Cu,0.3498,via,/LED_1_R,"via @(156.758,152.395)"
+via,"via /LED_1_G @(156.747,153.195)",/LED_1_G,B.Cu,0.3498,via,/LED_1_R,"via @(156.758,152.395)"
+via,"via /CS_SPI @(131.250,133.850)",/CS_SPI,F.Cu,0.35,track,/RES_SPI,track 0.30mm F.Cu
+via,"via /TAC_SHIFT_R @(135.500,135.150)",/TAC_SHIFT_R,F.Cu,0.35,track,/RES_SPI,track 0.30mm F.Cu
+via,"via /ENCR_B @(138.250,135.250)",/ENCR_B,F.Cu,0.35,via,Net-(Q1-B),"via @(139.050,135.250)"
+via,"via Net-(Q1-B) @(139.050,135.250)",Net-(Q1-B),F.Cu,0.35,via,/ENCR_B,"via @(138.250,135.250)"
+via,"via /LED_1_G @(152.960,153.272)",/LED_1_G,F.Cu,0.35,track,/LED_1_B,track 0.20mm F.Cu
+via,"via /LED_2_B @(157.000,150.850)",/LED_2_B,F.Cu,0.35,track,/LED_2_R,track 0.20mm F.Cu
+via,"via /ENCR_A @(157.500,126.450)",/ENCR_A,F.Cu,0.35,via,/SD_IN_SPI,"via @(157.500,127.250)"
+via,"via /SD_IN_SPI @(157.500,127.250)",/SD_IN_SPI,F.Cu,0.35,via,/ENCR_A,"via @(157.500,126.450)"
+via,"via /LED_2_G @(167.000,146.449)",/LED_2_G,F.Cu,0.35,track,/TAC_SWITCH_2,track 0.20mm F.Cu
+via,"via /LED_2_G @(167.000,149.000)",/LED_2_G,F.Cu,0.35,via,/LED_2_R,"via @(167.800,149.000)"
+via,"via /LED_2_R @(167.750,145.900)",/LED_2_R,F.Cu,0.35,via,/LED_2_B,"via @(168.534,145.743)"
+via,"via /LED_2_R @(167.800,149.000)",/LED_2_R,F.Cu,0.35,via,/LED_2_G,"via @(167.000,149.000)"
+via,"via /LED_2_B @(168.600,149.000)",/LED_2_B,F.Cu,0.35,via,/LED_2_R,"via @(167.800,149.000)"
+via,"via /LED_1_B @(169.400,149.000)",/LED_1_B,F.Cu,0.35,via,/LED_2_B,"via @(168.600,149.000)"
+via,"via /LED_1_B @(169.500,142.250)",/LED_1_B,F.Cu,0.35,via,/LED_1_R,"via @(170.300,142.250)"
+via,"via /LED_1_R @(170.300,142.250)",/LED_1_R,F.Cu,0.35,via,/LED_1_B,"via @(169.500,142.250)"
+via,"via AUDIO_IN_L @(203.750,127.150)",AUDIO_IN_L,F.Cu,0.35,track,/ENCR_A,track 0.30mm F.Cu
+via,"via /USART1_TX @(206.700,124.500)",/USART1_TX,F.Cu,0.35,via,/USART1_RX,"via @(207.500,124.500)"
+via,"via /USART1_TX @(206.700,127.250)",/USART1_TX,F.Cu,0.35,via,/USART1_RX,"via @(207.500,127.250)"
+via,"via /USART1_TX @(206.700,132.500)",/USART1_TX,F.Cu,0.35,via,/USART1_RX,"via @(207.500,132.500)"
+via,"via /USART1_RX @(207.500,124.500)",/USART1_RX,F.Cu,0.35,via,/USART1_TX,"via @(206.700,124.500)"
+via,"via /USART1_RX @(207.500,127.250)",/USART1_RX,F.Cu,0.35,via,/USART1_TX,"via @(206.700,127.250)"
+via,"via /USART1_RX @(207.500,132.500)",/USART1_RX,F.Cu,0.35,via,/USART1_TX,"via @(206.700,132.500)"
+via,"via /USB_IN_MCU_N @(122.000,75.250)",/USB_IN_MCU_N,B.Cu,0.35,track,/+5V_USB,track 0.30mm B.Cu
+via,"via /ENCR_B @(138.250,135.250)",/ENCR_B,B.Cu,0.35,via,Net-(Q1-B),"via @(139.050,135.250)"
+via,"via Net-(Q1-B) @(139.050,135.250)",Net-(Q1-B),B.Cu,0.35,via,/ENCR_B,"via @(138.250,135.250)"
+via,"via /ENCR_A @(157.500,126.450)",/ENCR_A,B.Cu,0.35,via,/SD_IN_SPI,"via @(157.500,127.250)"
+via,"via /SD_IN_SPI @(157.500,127.250)",/SD_IN_SPI,B.Cu,0.35,via,/ENCR_A,"via @(157.500,126.450)"
+via,"via /LED_2_G @(167.000,149.000)",/LED_2_G,B.Cu,0.35,via,/LED_2_R,"via @(167.800,149.000)"
+via,"via /LED_2_R @(167.750,145.900)",/LED_2_R,B.Cu,0.35,via,/LED_2_B,"via @(168.534,145.743)"
+via,"via /LED_2_R @(167.800,149.000)",/LED_2_R,B.Cu,0.35,via,/LED_2_G,"via @(167.000,149.000)"
+via,"via /LED_2_B @(168.600,149.000)",/LED_2_B,B.Cu,0.35,via,/LED_2_R,"via @(167.800,149.000)"
+via,"via /LED_1_B @(169.400,149.000)",/LED_1_B,B.Cu,0.35,via,/LED_2_B,"via @(168.600,149.000)"
+via,"via /LED_1_B @(169.500,142.250)",/LED_1_B,B.Cu,0.35,via,/LED_1_R,"via @(170.300,142.250)"
+via,"via /LED_1_R @(170.300,142.250)",/LED_1_R,B.Cu,0.35,via,/LED_1_B,"via @(169.500,142.250)"
+via,"via Net-(U4-MICIN) @(188.300,156.500)",Net-(U4-MICIN),B.Cu,0.35,track,/+3V3_A,track 0.10mm B.Cu
+via,"via Net-(LED2-KR-Pad2) @(202.250,134.750)",Net-(LED2-KR-Pad2),B.Cu,0.35,track,Net-(LED2-KR-Pad4),track 0.50mm B.Cu
+via,"via AUDIO_IN_L @(203.250,132.500)",AUDIO_IN_L,B.Cu,0.35,track,Net-(LED2-KR-Pad2),track 0.50mm B.Cu
+via,"via /USART1_TX @(206.700,124.500)",/USART1_TX,B.Cu,0.35,via,/USART1_RX,"via @(207.500,124.500)"
+via,"via /USART1_TX @(206.700,127.250)",/USART1_TX,B.Cu,0.35,via,/USART1_RX,"via @(207.500,127.250)"
+via,"via /USART1_TX @(206.700,132.500)",/USART1_TX,B.Cu,0.35,via,/USART1_RX,"via @(207.500,132.500)"
+via,"via /USART1_RX @(207.500,124.500)",/USART1_RX,B.Cu,0.35,via,/USART1_TX,"via @(206.700,124.500)"
+via,"via /USART1_RX @(207.500,127.250)",/USART1_RX,B.Cu,0.35,via,/USART1_TX,"via @(206.700,127.250)"
+via,"via /USART1_RX @(207.500,132.500)",/USART1_RX,B.Cu,0.35,via,/USART1_TX,"via @(206.700,132.500)"
+via,"via /USB_IN_N @(123.750,74.750)",/USB_IN_N,F.Cu,0.3501,via,/USB_IN_P,"via @(124.466,74.392)"
+via,"via /CS_SPI @(131.250,135.500)",/CS_SPI,F.Cu,0.3501,via,/SCLK_SPI,"via @(132.009,135.247)"
+via,"via /SD_IN_SPI @(136.293,135.256)",/SD_IN_SPI,F.Cu,0.3501,via,/TAC_SHIFT_R,"via @(135.500,135.150)"
+via,"via /LED_1_R @(152.750,152.500)",/LED_1_R,F.Cu,0.3501,via,/LED_1_G,"via @(152.960,153.272)"
+via,"via /LED_2_B @(155.250,151.000)",/LED_2_B,F.Cu,0.3501,via,/LED_1_B,"via @(154.997,151.759)"
+via,"via AUDIO_OUT_R @(192.000,147.500)",AUDIO_OUT_R,F.Cu,0.3501,via,AUDIO_OUT_L,"via @(191.747,148.259)"
+via,"via /USART1_RX @(207.500,130.750)",/USART1_RX,F.Cu,0.3501,via,/USART1_TX,"via @(206.741,131.003)"
+via,"via /USB_IN_N @(123.750,74.750)",/USB_IN_N,B.Cu,0.3501,via,/USB_IN_P,"via @(124.466,74.392)"
+via,"via /CS_SPI @(131.250,135.500)",/CS_SPI,B.Cu,0.3501,via,/SCLK_SPI,"via @(132.009,135.247)"
+via,"via /TAC_SHIFT_R @(135.500,135.150)",/TAC_SHIFT_R,B.Cu,0.3501,via,/SD_IN_SPI,"via @(136.293,135.256)"
+via,"via /SD_IN_SPI @(136.293,135.256)",/SD_IN_SPI,B.Cu,0.3501,via,/TAC_SHIFT_R,"via @(135.500,135.150)"
+via,"via /LED_1_R @(152.750,152.500)",/LED_1_R,B.Cu,0.3501,via,/LED_1_G,"via @(152.960,153.272)"
+via,"via /LED_2_B @(155.250,151.000)",/LED_2_B,B.Cu,0.3501,via,/LED_1_B,"via @(154.997,151.759)"
+via,"via /LED_2_B @(157.000,150.850)",/LED_2_B,B.Cu,0.3501,via,/LED_1_B,"via @(156.713,151.597)"
+via,"via AUDIO_OUT_R @(192.000,147.500)",AUDIO_OUT_R,B.Cu,0.3501,via,AUDIO_OUT_L,"via @(191.747,148.259)"
+via,"via /USART1_RX @(207.500,130.750)",/USART1_RX,B.Cu,0.3501,via,/USART1_TX,"via @(206.741,131.003)"
+via,"via /SCLK_SPI @(132.009,135.247)",/SCLK_SPI,F.Cu,0.3502,via,/CS_SPI,"via @(131.250,135.500)"
+via,"via /LED_1_B @(154.997,151.759)",/LED_1_B,F.Cu,0.3502,via,/LED_2_B,"via @(155.250,151.000)"
+via,"via AUDIO_OUT_L @(191.747,148.259)",AUDIO_OUT_L,F.Cu,0.3502,via,AUDIO_OUT_R,"via @(192.000,147.500)"
+via,"via /USART1_TX @(206.741,131.003)",/USART1_TX,F.Cu,0.3502,via,/USART1_RX,"via @(207.500,130.750)"
+via,"via /SCLK_SPI @(132.009,135.247)",/SCLK_SPI,B.Cu,0.3502,via,/CS_SPI,"via @(131.250,135.500)"
+via,"via /LED_1_G @(152.960,153.272)",/LED_1_G,B.Cu,0.3502,via,/LED_1_R,"via @(152.750,152.500)"
+via,"via /LED_1_B @(154.997,151.759)",/LED_1_B,B.Cu,0.3502,via,/LED_2_B,"via @(155.250,151.000)"
+via,"via AUDIO_OUT_L @(191.747,148.259)",AUDIO_OUT_L,B.Cu,0.3502,via,AUDIO_OUT_R,"via @(192.000,147.500)"
+via,"via /USART1_TX @(206.741,131.003)",/USART1_TX,B.Cu,0.3502,via,/USART1_RX,"via @(207.500,130.750)"
+via,"via /USB_IN_P @(124.466,74.392)",/USB_IN_P,F.Cu,0.3506,via,/USB_IN_N,"via @(123.750,74.750)"
+via,"via /USB_IN_P @(124.466,74.392)",/USB_IN_P,B.Cu,0.3506,via,/USB_IN_N,"via @(123.750,74.750)"
+via,"via /SD_IN_SPI @(144.500,129.000)",/SD_IN_SPI,F.Cu,0.351,track,/ENCR_A,track 0.20mm F.Cu
+via,"via Net-(U6-PG) @(200.000,121.250)",Net-(U6-PG),B.Cu,0.3604,track,Net-(U6-SW),track 0.20mm B.Cu
+via,"via /USB_IN_MCU_P @(120.750,77.000)",/USB_IN_MCU_P,B.Cu,0.3947,track,/+5V_USB,track 0.30mm B.Cu
+via,"via /LED_1_R @(170.250,149.000)",/LED_1_R,F.Cu,0.4,via,/LED_1_B,"via @(169.400,149.000)"
+via,"via /USART1_TX @(191.500,138.250)",/USART1_TX,F.Cu,0.4,via,/USART1_RX,"via @(191.900,139.000)"
+via,"via /USART1_RX @(191.900,139.000)",/USART1_RX,F.Cu,0.4,via,/USART1_TX,"via @(191.500,138.250)"
+via,"via /LED_1_R @(170.250,149.000)",/LED_1_R,B.Cu,0.4,via,/LED_1_B,"via @(169.400,149.000)"
+via,"via /USART1_TX @(191.500,138.250)",/USART1_TX,B.Cu,0.4,via,/USART1_RX,"via @(191.900,139.000)"
+via,"via /USART1_RX @(191.900,139.000)",/USART1_RX,B.Cu,0.4,via,/USART1_TX,"via @(191.500,138.250)"
+via,"via Net-(Q2-B) @(153.750,139.000)",Net-(Q2-B),F.Cu,0.4071,track,/USART1_TX,track 0.30mm F.Cu
+via,"via /USART1_TX @(204.000,138.750)",/USART1_TX,F.Cu,0.4071,track,/USART1_RX,track 0.30mm F.Cu
+via,"via Net-(U4-VDD) @(194.500,155.500)",Net-(U4-VDD),B.Cu,0.419,track,Net-(U4-CG),track 0.10mm B.Cu
+via,"via /SD_IN_SPI @(154.750,127.450)",/SD_IN_SPI,F.Cu,0.4218,track,/ENCR_A,track 0.20mm F.Cu
+via,"via /ENCR_B @(177.750,125.500)",/ENCR_B,F.Cu,0.4278,track,/SD_IN_SPI,track 0.30mm F.Cu
+via,"via /USART1_TX @(152.250,143.250)",/USART1_TX,F.Cu,0.4283,track,/USART1_RX,track 0.30mm F.Cu
+via,"via /ENCR_B @(181.750,125.500)",/ENCR_B,F.Cu,0.4322,track,/SCLK_SPI,track 0.30mm F.Cu
+via,"via /ENCR_A @(181.750,126.500)",/ENCR_A,F.Cu,0.4322,track,/SCLK_SPI,track 0.30mm F.Cu
+via,"via /SD_D3 @(101.750,139.500)",/SD_D3,B.Cu,0.44,pad,/SD_D2,P1.1
+via,"via /DC_SPI @(181.500,145.499)",/DC_SPI,F.Cu,0.449,track,/ENCR_CLICK,track 0.30mm F.Cu
+via,"via /USB_IN_MCU_N @(100.500,71.500)",/USB_IN_MCU_N,F.Cu,0.45,track,/USB_IN_MCU_P,track 0.30mm F.Cu
+via,"via /DSY_VIN @(106.750,134.750)",/DSY_VIN,F.Cu,0.45,track,/SD_CMD,track 0.30mm F.Cu
+via,"via /ENCL_A @(108.000,104.750)",/ENCL_A,F.Cu,0.45,track,/+3V3_D,track 0.30mm F.Cu
+via,"via /USB_IN_MCU_P @(108.000,134.750)",/USB_IN_MCU_P,F.Cu,0.45,track,/SD_CMD,track 0.30mm F.Cu
+via,"via /USB_IN_MCU_N @(109.000,134.750)",/USB_IN_MCU_N,F.Cu,0.45,track,/SD_CMD,track 0.30mm F.Cu
+via,"via /TAC_SHIFT_R @(135.500,132.750)",/TAC_SHIFT_R,F.Cu,0.45,track,/CS_SPI,track 0.30mm F.Cu
+via,"via /SD_IN_SPI @(136.250,132.000)",/SD_IN_SPI,F.Cu,0.45,track,/TAC_SHIFT_R,track 0.30mm F.Cu
+via,"via /ENCR_A @(137.250,129.250)",/ENCR_A,F.Cu,0.45,track,/SCLK_SPI,track 0.30mm F.Cu
+via,"via /SD_IN_SPI @(144.500,131.250)",/SD_IN_SPI,F.Cu,0.45,track,/TAC_SHIFT_R,track 0.30mm F.Cu
+via,"via /ENCL_CLICK @(154.000,123.500)",/ENCL_CLICK,F.Cu,0.45,track,/TAC_SHIFT_L,track 0.30mm F.Cu
+via,"via /TAC_SHIFT_R @(154.750,132.000)",/TAC_SHIFT_R,F.Cu,0.45,track,/CS_SPI,track 0.30mm F.Cu
+via,"via /LED_1_G @(163.000,140.750)",/LED_1_G,F.Cu,0.45,track,AUDIO_IN_L,track 0.30mm F.Cu
+via,"via /ENCR_A @(177.250,126.500)",/ENCR_A,F.Cu,0.45,track,/SD_IN_SPI,track 0.30mm F.Cu
+via,"via /ENCR_CLICK @(180.250,148.750)",/ENCR_CLICK,F.Cu,0.45,track,AUDIO_OUT_L,track 0.30mm F.Cu
+via,"via /DC_SPI @(181.500,148.750)",/DC_SPI,F.Cu,0.45,track,AUDIO_OUT_L,track 0.30mm F.Cu
+via,"via /TAC_SHIFT_L @(185.750,137.500)",/TAC_SHIFT_L,F.Cu,0.45,track,/USART1_TX,track 0.30mm F.Cu
+via,"via /TAC_SHIFT_L @(186.000,140.750)",/TAC_SHIFT_L,F.Cu,0.45,track,AUDIO_IN_L,track 0.30mm F.Cu
+via,"via /DC_SPI @(190.500,124.750)",/DC_SPI,F.Cu,0.45,track,/ENCR_B,track 0.30mm F.Cu
+via,"via /DC_SPI @(190.500,132.500)",/DC_SPI,F.Cu,0.45,track,/TAC_SHIFT_R,track 0.30mm F.Cu
+via,"via AUDIO_OUT_L @(195.750,148.250)",AUDIO_OUT_L,F.Cu,0.45,track,AUDIO_OUT_R,track 0.30mm F.Cu
+via,"via /USART1_RX @(196.500,139.750)",/USART1_RX,F.Cu,0.45,track,AUDIO_IN_L,track 0.30mm F.Cu
+via,"via /USART1_TX @(197.000,139.000)",/USART1_TX,F.Cu,0.45,track,/USART1_RX,track 0.30mm F.Cu
+via,"via /USART1_TX @(202.500,138.750)",/USART1_TX,F.Cu,0.45,track,AUDIO_IN_L,track 0.30mm F.Cu
+via,"via /USART1_RX @(202.500,139.750)",/USART1_RX,F.Cu,0.45,track,AUDIO_IN_L,track 0.30mm F.Cu
+via,"via AUDIO_IN_L @(203.250,132.500)",AUDIO_IN_L,F.Cu,0.45,track,/TAC_SHIFT_R,track 0.30mm F.Cu
+via,"via AUDIO_IN_L @(203.750,124.750)",AUDIO_IN_L,F.Cu,0.45,track,/ENCR_B,track 0.30mm F.Cu
+via,"via AUDIO_IN_L @(203.750,131.000)",AUDIO_IN_L,F.Cu,0.45,track,/TAC_SHIFT_R,track 0.30mm F.Cu
+via,"via /USART1_RX @(204.000,139.750)",/USART1_RX,F.Cu,0.45,track,AUDIO_IN_L,track 0.30mm F.Cu
+via,"via AUDIO_OUT_L @(218.500,148.750)",AUDIO_OUT_L,F.Cu,0.45,track,Net-(U3-VO1),track 0.30mm F.Cu
+via,"via /ENCR_B @(157.500,125.500)",/ENCR_B,B.Cu,0.45,track,/TAC_SHIFT_L,track 0.30mm B.Cu
+via,"via /USART1_RX @(210.250,92.500)",/USART1_RX,B.Cu,0.45,track,/+3V3_D,track 0.30mm B.Cu
+via,"via /USART1_RX @(196.500,139.750)",/USART1_RX,B.Cu,0.4514,via,/USART1_TX,"via @(197.000,139.000)"
+via,"via /USART1_TX @(197.000,139.000)",/USART1_TX,B.Cu,0.4514,via,/USART1_RX,"via @(196.500,139.750)"
+via,"via /ENCR_A @(154.750,126.500)",/ENCR_A,F.Cu,0.4571,track,/ENCR_B,track 0.20mm F.Cu
+via,"via /TAC_SWITCH_2 @(166.000,149.000)",/TAC_SWITCH_2,F.Cu,0.4571,track,/LED_2_G,track 0.20mm F.Cu
+via,"via Net-(LED1-KR-Pad4) @(151.500,136.500)",Net-(LED1-KR-Pad4),B.Cu,0.4571,track,Net-(LED1-AB),track 0.20mm B.Cu
+via,"via /CS_SPI @(131.250,133.850)",/CS_SPI,B.Cu,0.4589,track,/SCLK_SPI,track 0.30mm B.Cu
+via,"via AUDIO_OUT_R @(194.750,147.500)",AUDIO_OUT_R,B.Cu,0.4589,track,AUDIO_OUT_L,track 0.30mm B.Cu
+via,"via AUDIO_MIC_IN_R @(193.500,156.750)",AUDIO_MIC_IN_R,B.Cu,0.469,track,Net-(U4-MICOUT),track 0.10mm B.Cu
+via,"via /LED_2_G @(167.000,146.449)",/LED_2_G,B.Cu,0.4795,via,/LED_2_R,"via @(167.750,145.900)"
+via,"via /ENCR_B @(154.750,125.500)",/ENCR_B,B.Cu,0.4907,track,/TAC_SHIFT_L,track 0.30mm B.Cu
+via,"via /TAC_SWITCH_2 @(192.000,146.500)",/TAC_SWITCH_2,B.Cu,0.4907,track,AUDIO_OUT_R,track 0.30mm B.Cu
+via,"via /TAC_SHIFT_R @(135.500,132.750)",/TAC_SHIFT_R,B.Cu,0.493,track,/SD_IN_SPI,track 0.30mm B.Cu
+via,"via /SCLK_SPI @(132.000,131.000)",/SCLK_SPI,F.Cu,0.5,track,/TAC_SWITCH_1,track 0.20mm F.Cu
+via,"via /ENCR_B @(138.250,128.500)",/ENCR_B,F.Cu,0.5,track,/ENCR_A,track 0.20mm F.Cu
+via,"via /ENCR_B @(157.500,125.500)",/ENCR_B,F.Cu,0.5,via,/ENCR_A,"via @(157.500,126.450)"
+via,"via /LED_1_B @(159.750,142.750)",/LED_1_B,F.Cu,0.5,track,AUDIO_MIC_IN_R,track 0.20mm F.Cu
+via,"via /LED_1_G @(171.250,142.250)",/LED_1_G,F.Cu,0.5,via,/LED_1_R,"via @(170.300,142.250)"
+via,"via /DC_SPI @(191.000,144.250)",/DC_SPI,F.Cu,0.5,track,AUDIO_MIC_IN_R,track 0.20mm F.Cu
+via,"via /ENCR_A @(154.750,126.500)",/ENCR_A,B.Cu,0.5,via,/SD_IN_SPI,"via @(154.750,127.450)"
+via,"via /SD_IN_SPI @(154.750,127.450)",/SD_IN_SPI,B.Cu,0.5,via,/ENCR_A,"via @(154.750,126.500)"
+via,"via /LED_1_G @(171.250,142.250)",/LED_1_G,B.Cu,0.5,via,/LED_1_R,"via @(170.300,142.250)"
+via,"via /ENCL_CLICK @(187.500,137.000)",/ENCL_CLICK,B.Cu,0.5,track,Net-(LED2-AG),track 0.20mm B.Cu
+via,"via /SCLK_SPI @(157.500,128.250)",/SCLK_SPI,B.Cu,0.5246,track,/SD_IN_SPI,track 0.30mm B.Cu
+via,"via /SCLK_SPI @(154.750,128.750)",/SCLK_SPI,B.Cu,0.525,track,/+9V_FLAG,track 0.50mm B.Cu
+via,"via Net-(Q2-B) @(140.000,135.500)",Net-(Q2-B),F.Cu,0.5324,via,Net-(Q1-B),"via @(139.050,135.250)"
+via,"via Net-(Q2-B) @(140.000,135.500)",Net-(Q2-B),B.Cu,0.5324,via,Net-(Q1-B),"via @(139.050,135.250)"
+via,"via /ENCR_A @(137.250,135.500)",/ENCR_A,F.Cu,0.5377,via,/SD_IN_SPI,"via @(136.293,135.256)"
+via,"via /ENCR_A @(137.250,135.500)",/ENCR_A,B.Cu,0.5377,via,/SD_IN_SPI,"via @(136.293,135.256)"
+via,"via /USB_IN_MCU_P @(108.000,148.500)",/USB_IN_MCU_P,F.Cu,0.55,via,/USB_IN_MCU_N,"via @(109.000,148.500)"
+via,"via /USB_IN_MCU_N @(109.000,148.500)",/USB_IN_MCU_N,F.Cu,0.55,via,/USB_IN_MCU_P,"via @(108.000,148.500)"
+via,"via /TAC_SWITCH_1 @(110.000,148.500)",/TAC_SWITCH_1,F.Cu,0.55,via,/ENCL_A,"via @(111.000,148.500)"
+via,"via /ENCL_A @(111.000,121.500)",/ENCL_A,F.Cu,0.55,via,/ENCL_B,"via @(112.000,121.500)"
+via,"via /ENCL_A @(111.000,130.750)",/ENCL_A,F.Cu,0.55,via,/ENCL_B,"via @(112.000,130.750)"
+via,"via /ENCL_A @(111.000,148.500)",/ENCL_A,F.Cu,0.55,via,/ENCL_B,"via @(112.000,148.500)"
+via,"via /ENCL_B @(112.000,121.500)",/ENCL_B,F.Cu,0.55,via,/ENCL_A,"via @(111.000,121.500)"
+via,"via /ENCL_B @(112.000,130.750)",/ENCL_B,F.Cu,0.55,via,/ENCL_A,"via @(111.000,130.750)"
+via,"via /ENCL_B @(112.000,148.500)",/ENCL_B,F.Cu,0.55,via,/ENCL_A,"via @(111.000,148.500)"
+via,"via /ENCL_A @(121.250,153.750)",/ENCL_A,F.Cu,0.55,via,/TAC_SWITCH_1,"via @(121.250,154.750)"
+via,"via /TAC_SWITCH_1 @(121.250,154.750)",/TAC_SWITCH_1,F.Cu,0.55,via,/ENCL_A,"via @(121.250,153.750)"
+via,"via /USB_IN_N @(123.700,70.500)",/USB_IN_N,F.Cu,0.55,track,/USB_IN_P,track 0.20mm F.Cu
+via,"via /USART1_RX @(154.250,142.000)",/USART1_RX,F.Cu,0.55,via,AUDIO_IN_L,"via @(155.250,142.000)"
+via,"via /USART1_RX @(154.250,143.250)",/USART1_RX,F.Cu,0.55,via,AUDIO_IN_L,"via @(155.250,143.250)"
+via,"via /TAC_SHIFT_L @(154.750,124.500)",/TAC_SHIFT_L,F.Cu,0.55,via,/ENCR_B,"via @(154.750,125.500)"
+via,"via /ENCR_B @(154.750,125.500)",/ENCR_B,F.Cu,0.55,via,/TAC_SHIFT_L,"via @(154.750,124.500)"
+via,"via AUDIO_IN_L @(155.250,142.000)",AUDIO_IN_L,F.Cu,0.55,via,/USART1_RX,"via @(154.250,142.000)"
+via,"via AUDIO_IN_L @(155.250,143.250)",AUDIO_IN_L,F.Cu,0.55,via,/USART1_RX,"via @(154.250,143.250)"
+via,"via /SCLK_SPI @(157.500,128.250)",/SCLK_SPI,F.Cu,0.55,via,/SD_IN_SPI,"via @(157.500,127.250)"
+via,"via /LED_1_G @(171.250,149.000)",/LED_1_G,F.Cu,0.55,via,/LED_1_R,"via @(170.250,149.000)"
+via,"via /TAC_SWITCH_2 @(192.000,146.500)",/TAC_SWITCH_2,F.Cu,0.55,via,AUDIO_OUT_R,"via @(192.000,147.500)"
+via,"via /ENCR_B @(225.500,125.500)",/ENCR_B,F.Cu,0.55,via,/ENCR_A,"via @(225.500,126.500)"
+via,"via /ENCR_A @(225.500,126.500)",/ENCR_A,F.Cu,0.55,via,/ENCR_B,"via @(225.500,125.500)"
+via,"via /USB_IN_MCU_P @(108.000,134.750)",/USB_IN_MCU_P,B.Cu,0.55,via,/USB_IN_MCU_N,"via @(109.000,134.750)"
+via,"via /USB_IN_MCU_P @(108.000,148.500)",/USB_IN_MCU_P,B.Cu,0.55,via,/USB_IN_MCU_N,"via @(109.000,148.500)"
+via,"via /USB_IN_MCU_N @(109.000,134.750)",/USB_IN_MCU_N,B.Cu,0.55,via,/USB_IN_MCU_P,"via @(108.000,134.750)"
+via,"via /USB_IN_MCU_N @(109.000,148.500)",/USB_IN_MCU_N,B.Cu,0.55,via,/USB_IN_MCU_P,"via @(108.000,148.500)"
+via,"via /TAC_SWITCH_1 @(110.000,148.500)",/TAC_SWITCH_1,B.Cu,0.55,via,/USB_IN_MCU_N,"via @(109.000,148.500)"
+via,"via /ENCL_A @(111.000,121.500)",/ENCL_A,B.Cu,0.55,via,/ENCL_B,"via @(112.000,121.500)"
+via,"via /ENCL_A @(111.000,130.750)",/ENCL_A,B.Cu,0.55,via,/ENCL_B,"via @(112.000,130.750)"
+via,"via /ENCL_A @(111.000,148.500)",/ENCL_A,B.Cu,0.55,via,/TAC_SWITCH_1,"via @(110.000,148.500)"
+via,"via /ENCL_B @(112.000,121.500)",/ENCL_B,B.Cu,0.55,via,/ENCL_A,"via @(111.000,121.500)"
+via,"via /ENCL_B @(112.000,130.750)",/ENCL_B,B.Cu,0.55,via,/ENCL_A,"via @(111.000,130.750)"
+via,"via /ENCL_B @(112.000,148.500)",/ENCL_B,B.Cu,0.55,via,/ENCL_A,"via @(111.000,148.500)"
+via,"via /ENCL_A @(121.250,153.750)",/ENCL_A,B.Cu,0.55,via,/TAC_SWITCH_1,"via @(121.250,154.750)"
+via,"via /TAC_SWITCH_1 @(121.250,154.750)",/TAC_SWITCH_1,B.Cu,0.55,via,/ENCL_A,"via @(121.250,153.750)"
+via,"via /ENCR_B @(138.250,128.500)",/ENCR_B,B.Cu,0.55,track,Net-(Q1-B),track 0.20mm B.Cu
+via,"via /USART1_RX @(154.250,142.000)",/USART1_RX,B.Cu,0.55,via,AUDIO_IN_L,"via @(155.250,142.000)"
+via,"via /USART1_RX @(154.250,143.250)",/USART1_RX,B.Cu,0.55,via,AUDIO_IN_L,"via @(155.250,143.250)"
+via,"via /TAC_SHIFT_L @(154.750,124.500)",/TAC_SHIFT_L,B.Cu,0.55,via,/ENCR_B,"via @(154.750,125.500)"
+via,"via AUDIO_IN_L @(155.250,142.000)",AUDIO_IN_L,B.Cu,0.55,via,/USART1_RX,"via @(154.250,142.000)"
+via,"via AUDIO_IN_L @(155.250,143.250)",AUDIO_IN_L,B.Cu,0.55,via,/USART1_RX,"via @(154.250,143.250)"
+via,"via /TAC_SWITCH_2 @(166.000,149.000)",/TAC_SWITCH_2,B.Cu,0.55,via,/LED_2_G,"via @(167.000,149.000)"
+via,"via /LED_1_G @(171.250,149.000)",/LED_1_G,B.Cu,0.55,via,/LED_1_R,"via @(170.250,149.000)"
+via,"via /ENCR_B @(181.750,125.500)",/ENCR_B,B.Cu,0.55,via,/ENCR_A,"via @(181.750,126.500)"
+via,"via /ENCR_A @(181.750,126.500)",/ENCR_A,B.Cu,0.55,via,/ENCR_B,"via @(181.750,125.500)"
+via,"via Net-(U4-VDD) @(194.500,153.750)",Net-(U4-VDD),B.Cu,0.55,track,Net-(U4-CT),track 0.10mm B.Cu
+via,"via /USART1_TX @(202.500,138.750)",/USART1_TX,B.Cu,0.55,via,/USART1_RX,"via @(202.500,139.750)"
+via,"via /USART1_RX @(202.500,139.750)",/USART1_RX,B.Cu,0.55,via,/USART1_TX,"via @(202.500,138.750)"
+via,"via /USART1_TX @(204.000,138.750)",/USART1_TX,B.Cu,0.55,via,/USART1_RX,"via @(204.000,139.750)"
+via,"via /USART1_RX @(204.000,139.750)",/USART1_RX,B.Cu,0.55,via,/USART1_TX,"via @(204.000,138.750)"
+via,"via /ENCR_B @(225.500,125.500)",/ENCR_B,B.Cu,0.55,via,/ENCR_A,"via @(225.500,126.500)"
+via,"via /ENCR_A @(225.500,126.500)",/ENCR_A,B.Cu,0.55,via,/ENCR_B,"via @(225.500,125.500)"
+via,"via /TAC_SWITCH_2 @(166.000,146.500)",/TAC_SWITCH_2,F.Cu,0.5513,via,/LED_2_G,"via @(167.000,146.449)"
+via,"via /TAC_SWITCH_2 @(166.000,146.500)",/TAC_SWITCH_2,B.Cu,0.5513,via,/LED_2_G,"via @(167.000,146.449)"
+via,"via AUDIO_IN_L @(191.750,140.000)",AUDIO_IN_L,F.Cu,0.5612,via,/USART1_RX,"via @(191.900,139.000)"
+via,"via AUDIO_IN_L @(191.750,140.000)",AUDIO_IN_L,B.Cu,0.5612,via,/USART1_RX,"via @(191.900,139.000)"
+via,"via /SCLK_SPI @(154.750,128.750)",/SCLK_SPI,F.Cu,0.5678,track,/CS_SPI,track 0.30mm F.Cu
+via,"via /USB_IN_MCU_P @(108.000,119.000)",/USB_IN_MCU_P,F.Cu,0.5808,via,/USB_IN_MCU_N,"via @(109.000,118.750)"
+via,"via /USB_IN_MCU_N @(109.000,118.750)",/USB_IN_MCU_N,F.Cu,0.5808,via,/USB_IN_MCU_P,"via @(108.000,119.000)"
+via,"via /ENCL_A @(111.000,118.500)",/ENCL_A,F.Cu,0.5808,via,/ENCL_B,"via @(112.000,118.750)"
+via,"via /ENCL_B @(112.000,118.750)",/ENCL_B,F.Cu,0.5808,via,/ENCL_A,"via @(111.000,118.500)"
+via,"via AUDIO_OUT_R @(194.750,147.500)",AUDIO_OUT_R,F.Cu,0.5808,via,/TAC_SWITCH_2,"via @(195.000,146.500)"
+via,"via /TAC_SWITCH_2 @(195.000,146.500)",/TAC_SWITCH_2,F.Cu,0.5808,via,AUDIO_OUT_R,"via @(194.750,147.500)"
+via,"via AUDIO_IN_L @(195.500,140.000)",AUDIO_IN_L,F.Cu,0.5808,via,/USART1_RX,"via @(196.500,139.750)"
+via,"via /USB_IN_MCU_P @(108.000,119.000)",/USB_IN_MCU_P,B.Cu,0.5808,via,/USB_IN_MCU_N,"via @(109.000,118.750)"
+via,"via /USB_IN_MCU_N @(109.000,118.750)",/USB_IN_MCU_N,B.Cu,0.5808,via,/USB_IN_MCU_P,"via @(108.000,119.000)"
+via,"via /ENCL_A @(111.000,118.500)",/ENCL_A,B.Cu,0.5808,via,/ENCL_B,"via @(112.000,118.750)"
+via,"via /ENCL_B @(112.000,118.750)",/ENCL_B,B.Cu,0.5808,via,/ENCL_A,"via @(111.000,118.500)"
+via,"via /TAC_SWITCH_2 @(195.000,146.500)",/TAC_SWITCH_2,B.Cu,0.5808,via,AUDIO_OUT_R,"via @(194.750,147.500)"
+via,"via AUDIO_IN_L @(195.500,140.000)",AUDIO_IN_L,B.Cu,0.5808,via,/USART1_RX,"via @(196.500,139.750)"
+via,"via /ENCR_CLICK @(189.500,144.500)",/ENCR_CLICK,F.Cu,0.5839,track,/DC_SPI,track 0.30mm F.Cu
+pth,U6.9,GND,B.Cu,0.5974,pad,/+9V_FLAG,U6.3
+pth,U6.9,GND,B.Cu,0.5977,pad,/+9V_FLAG,U6.2
+via,"via Net-(Q4-B) @(167.000,130.500)",Net-(Q4-B),F.Cu,0.6,track,/+9V_FLAG,track 0.50mm F.Cu
+via,"via Net-(Q1-B) @(151.500,141.000)",Net-(Q1-B),F.Cu,0.6014,track,/USART1_TX,track 0.30mm F.Cu
+via,"via /SD_IN_SPI @(136.250,132.000)",/SD_IN_SPI,B.Cu,0.6107,via,/TAC_SHIFT_R,"via @(135.500,132.750)"
+via,"via /SD_D1 @(93.750,147.000)",/SD_D1,B.Cu,0.625,pad,/+3V3_D,C27.2
+via,"via /SD_IN_SPI @(144.500,131.250)",/SD_IN_SPI,B.Cu,0.625,pad,Net-(LED1-KB),R25.1
+via,"via Net-(LED1-KR-Pad2) @(152.750,135.000)",Net-(LED1-KR-Pad2),B.Cu,0.6339,track,Net-(LED1-AB),track 0.20mm B.Cu
+pth,A1.40,GND,F.Cu,0.649,track,/+3V3_D,track 0.30mm F.Cu
+pth,A1.39,/DSY_VIN,F.Cu,0.649,track,/+3V3_D,track 0.30mm F.Cu
+via,"via /SD_D1 @(93.795,142.250)",/SD_D1,F.Cu,0.65,via,/SD_D0,"via @(94.895,142.250)"
+via,"via /SD_D0 @(94.895,142.250)",/SD_D0,F.Cu,0.65,via,/SD_D1,"via @(93.795,142.250)"
+via,"via /SD_D1 @(93.795,142.250)",/SD_D1,B.Cu,0.65,via,/SD_D0,"via @(94.895,142.250)"
+via,"via /SD_D0 @(94.895,142.250)",/SD_D0,B.Cu,0.65,via,/SD_D1,"via @(93.795,142.250)"
+via,"via /+3V3_D @(248.750,96.286)",/+3V3_D,F.Cu,0.6501,zone,GND,zone GND F.Cu
+via,"via /+3V3_D @(248.750,96.286)",/+3V3_D,B.Cu,0.6501,zone,GND,zone GND B.Cu
+via,"via /+3V3_A @(187.750,159.074)",/+3V3_A,F.Cu,0.6503,zone,GND,zone GND F.Cu
+via,"via /+3V3_A @(197.750,159.074)",/+3V3_A,F.Cu,0.6503,zone,GND,zone GND F.Cu
+via,"via /+3V3_A @(187.750,159.074)",/+3V3_A,B.Cu,0.6504,zone,GND,zone GND B.Cu
+via,"via /+3V3_D @(91.750,149.750)",/+3V3_D,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /+3V3_D @(93.250,95.750)",/+3V3_D,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /+3V3_D @(93.250,101.250)",/+3V3_D,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /SD_D1 @(93.750,147.000)",/SD_D1,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /SD_D1 @(94.500,138.000)",/SD_D1,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /SD_D0 @(95.250,147.000)",/SD_D0,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /SD_D0 @(96.750,136.500)",/SD_D0,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /SD_CK @(97.250,142.250)",/SD_CK,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /USB_IN_MCU_P @(99.250,102.500)",/USB_IN_MCU_P,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /USB_IN_MCU_P @(99.250,105.250)",/USB_IN_MCU_P,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /USB_IN_MCU_N @(100.500,73.750)",/USB_IN_MCU_N,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /USB_IN_MCU_N @(100.500,102.750)",/USB_IN_MCU_N,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /SD_D3 @(101.750,139.500)",/SD_D3,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /SD_CMD @(102.750,135.500)",/SD_CMD,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /ENCL_B @(103.500,95.500)",/ENCL_B,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /SD_D2 @(104.000,147.250)",/SD_D2,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /TAC_SHIFT_L @(106.250,70.250)",/TAC_SHIFT_L,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /TAC_SHIFT_L @(106.250,73.500)",/TAC_SHIFT_L,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /DSY_VIN @(106.750,148.500)",/DSY_VIN,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /ENCL_B @(112.250,95.500)",/ENCL_B,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /SD_D3 @(118.000,140.000)",/SD_D3,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /USB_IN_MCU_P @(120.750,77.000)",/USB_IN_MCU_P,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /SD_D0 @(121.750,136.500)",/SD_D0,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /USB_IN_MCU_N @(122.000,75.250)",/USB_IN_MCU_N,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /SD_D1 @(122.250,138.500)",/SD_D1,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /SD_CMD @(123.750,135.500)",/SD_CMD,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /USB_IN_P @(124.250,69.500)",/USB_IN_P,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /USB_IN_P @(125.500,75.750)",/USB_IN_P,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /USB_IN_P @(126.000,78.000)",/USB_IN_P,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /SD_CK @(130.000,143.250)",/SD_CK,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via Net-(SW1-A) @(136.000,68.250)",Net-(SW1-A),F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /+3V3_D @(152.250,104.000)",/+3V3_D,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via Net-(SW1-A) @(154.750,67.750)",Net-(SW1-A),F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /+3V3_D @(157.500,104.000)",/+3V3_D,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /+3V3_D @(177.250,104.000)",/+3V3_D,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /ENCR_CLICK @(180.500,144.750)",/ENCR_CLICK,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /MIC_HOT @(182.500,153.500)",/MIC_HOT,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /MIC_HOT @(182.500,156.250)",/MIC_HOT,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via Net-(U4-MICIN) @(186.750,156.500)",Net-(U4-MICIN),F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via Net-(U4-MICIN) @(188.300,156.500)",Net-(U4-MICIN),F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /+3V3_D @(189.750,104.000)",/+3V3_D,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via Net-(U6-PG) @(193.000,119.500)",Net-(U6-PG),F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via AUDIO_MIC_IN_R @(193.500,156.750)",AUDIO_MIC_IN_R,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via Net-(U4-VDD) @(194.500,153.750)",Net-(U4-VDD),F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via Net-(U4-VDD) @(194.500,155.500)",Net-(U4-VDD),F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via Net-(U6-PG) @(200.000,121.250)",Net-(U6-PG),F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /+3V3_D @(202.500,104.000)",/+3V3_D,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /USART1_TX @(202.750,76.250)",/USART1_TX,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /USART1_TX @(202.750,97.750)",/USART1_TX,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via Net-(U3-VO1) @(204.250,150.500)",Net-(U3-VO1),F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /+3V3_A @(204.250,160.250)",/+3V3_A,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /USART1_TX @(206.500,97.250)",/USART1_TX,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via Net-(C2-Pad2) @(207.500,152.250)",Net-(C2-Pad2),F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /+3V3_D @(208.500,104.000)",/+3V3_D,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /ENCR_CLICK @(210.000,142.250)",/ENCR_CLICK,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /USART1_RX @(210.250,92.500)",/USART1_RX,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via Net-(C2-Pad2) @(210.750,152.250)",Net-(C2-Pad2),F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /+3V3_D @(211.750,94.250)",/+3V3_D,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /+3V3_A @(218.500,159.250)",/+3V3_A,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via AUDIO_OUT_R @(219.750,148.500)",AUDIO_OUT_R,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /+3V3_D @(225.250,95.000)",/+3V3_D,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /TAC_SHIFT_R @(225.500,130.250)",/TAC_SHIFT_R,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /ENCR_A @(228.750,126.500)",/ENCR_A,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /TAC_SHIFT_R @(228.750,130.250)",/TAC_SHIFT_R,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /ENCR_B @(232.750,125.500)",/ENCR_B,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via Net-(U3-VO1) @(239.500,149.250)",Net-(U3-VO1),F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /ENCR_CLICK @(244.250,83.750)",/ENCR_CLICK,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /+3V3_D @(248.750,101.500)",/+3V3_D,F.Cu,0.6505,zone,GND,zone GND F.Cu
+via,"via /+3V3_D @(91.750,149.750)",/+3V3_D,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /+3V3_D @(93.250,95.750)",/+3V3_D,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /+3V3_D @(93.250,101.250)",/+3V3_D,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /SD_D1 @(94.500,138.000)",/SD_D1,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /SD_D0 @(96.750,136.500)",/SD_D0,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /SD_CK @(97.250,142.250)",/SD_CK,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /USB_IN_MCU_P @(99.250,102.500)",/USB_IN_MCU_P,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /USB_IN_MCU_P @(99.250,105.250)",/USB_IN_MCU_P,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /USB_IN_MCU_N @(100.500,71.500)",/USB_IN_MCU_N,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /USB_IN_MCU_N @(100.500,73.750)",/USB_IN_MCU_N,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /USB_IN_MCU_N @(100.500,102.750)",/USB_IN_MCU_N,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /USB_IN_MCU_N @(100.500,105.000)",/USB_IN_MCU_N,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /SD_CMD @(102.750,135.500)",/SD_CMD,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCL_B @(103.500,95.500)",/ENCL_B,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /SD_D2 @(104.000,147.250)",/SD_D2,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /TAC_SHIFT_L @(106.250,70.250)",/TAC_SHIFT_L,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /TAC_SHIFT_L @(106.250,73.500)",/TAC_SHIFT_L,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /DSY_VIN @(106.750,134.750)",/DSY_VIN,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /DSY_VIN @(106.750,148.500)",/DSY_VIN,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCL_A @(108.000,104.750)",/ENCL_A,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /USB_IN_MCU_P @(108.000,122.750)",/USB_IN_MCU_P,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /USB_IN_MCU_N @(109.000,121.750)",/USB_IN_MCU_N,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /TAC_SWITCH_1 @(110.000,132.250)",/TAC_SWITCH_1,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCL_B @(112.000,105.000)",/ENCL_B,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCL_B @(112.250,95.500)",/ENCL_B,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /RES_SPI @(115.750,134.500)",/RES_SPI,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /SD_D3 @(118.000,140.000)",/SD_D3,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /SD_D2 @(120.000,147.500)",/SD_D2,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCL_B @(121.250,152.500)",/ENCL_B,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /SD_D0 @(121.750,136.500)",/SD_D0,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /SD_D1 @(122.250,138.500)",/SD_D1,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /USB_IN_N @(123.700,70.500)",/USB_IN_N,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /DSY_VIN @(123.750,120.500)",/DSY_VIN,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /SD_CMD @(123.750,135.500)",/SD_CMD,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /USB_IN_P @(125.500,75.750)",/USB_IN_P,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /USB_IN_P @(126.000,78.000)",/USB_IN_P,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /SD_CK @(130.000,143.250)",/SD_CK,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /SCLK_SPI @(132.000,131.000)",/SCLK_SPI,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(LED1-AR) @(134.500,125.250)",Net-(LED1-AR),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(SW1-A) @(136.000,68.250)",Net-(SW1-A),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCR_A @(137.250,129.250)",/ENCR_A,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(LED1-AR) @(141.500,135.500)",Net-(LED1-AR),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(LED1-AG) @(142.750,136.250)",Net-(LED1-AG),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /SD_IN_SPI @(144.500,129.000)",/SD_IN_SPI,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /+9V_FLAG @(145.250,105.750)",/+9V_FLAG,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /+9V_FLAG @(145.250,127.000)",/+9V_FLAG,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(LED1-AB) @(145.500,140.000)",Net-(LED1-AB),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(LED1-KB) @(147.500,138.250)",Net-(LED1-KB),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(Q1-B) @(151.500,141.000)",Net-(Q1-B),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /+3V3_D @(152.250,104.000)",/+3V3_D,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /USART1_TX @(152.250,142.000)",/USART1_TX,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /USART1_TX @(152.250,143.250)",/USART1_TX,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(Q2-B) @(153.750,139.000)",Net-(Q2-B),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCL_CLICK @(154.000,123.500)",/ENCL_CLICK,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(SW1-A) @(154.750,67.750)",Net-(SW1-A),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /TAC_SHIFT_R @(154.750,132.000)",/TAC_SHIFT_R,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /+3V3_D @(157.500,104.000)",/+3V3_D,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /+9V_FLAG @(157.500,129.500)",/+9V_FLAG,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /TAC_SHIFT_R @(157.500,132.000)",/TAC_SHIFT_R,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /TAC_SHIFT_L @(159.750,132.750)",/TAC_SHIFT_L,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /LED_1_B @(159.750,142.750)",/LED_1_B,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /LED_1_R @(161.000,141.500)",/LED_1_R,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCL_CLICK @(161.250,132.750)",/ENCL_CLICK,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /DC_SPI @(162.750,158.000)",/DC_SPI,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /LED_1_G @(163.000,140.750)",/LED_1_G,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCR_CLICK @(163.250,157.000)",/ENCR_CLICK,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(Q4-B) @(165.500,124.250)",Net-(Q4-B),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(Q4-B) @(167.000,130.500)",Net-(Q4-B),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(LED2-AB) @(167.500,133.000)",Net-(LED2-AB),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(Q4-B) @(169.750,123.750)",Net-(Q4-B),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(Q4-B) @(170.000,130.750)",Net-(Q4-B),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /TAC_SHIFT_L @(172.500,142.000)",/TAC_SHIFT_L,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /TAC_SHIFT_L @(172.500,149.250)",/TAC_SHIFT_L,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCL_CLICK @(174.000,149.250)",/ENCL_CLICK,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCL_CLICK @(174.250,142.400)",/ENCL_CLICK,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /+3V3_D @(177.250,104.000)",/+3V3_D,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCR_A @(177.250,126.500)",/ENCR_A,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCR_B @(177.750,125.500)",/ENCR_B,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCR_CLICK @(180.250,148.750)",/ENCR_CLICK,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCR_CLICK @(180.500,144.750)",/ENCR_CLICK,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /DC_SPI @(181.500,145.499)",/DC_SPI,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /DC_SPI @(181.500,148.750)",/DC_SPI,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /MIC_HOT @(182.500,153.500)",/MIC_HOT,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /MIC_HOT @(182.500,156.250)",/MIC_HOT,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /TAC_SHIFT_L @(185.750,137.500)",/TAC_SHIFT_L,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /TAC_SHIFT_L @(186.000,140.750)",/TAC_SHIFT_L,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(U4-MICIN) @(186.750,156.500)",Net-(U4-MICIN),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCL_CLICK @(187.500,141.000)",/ENCL_CLICK,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(LED2-AB) @(189.250,141.000)",Net-(LED2-AB),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCR_CLICK @(189.500,142.250)",/ENCR_CLICK,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCR_CLICK @(189.500,144.500)",/ENCR_CLICK,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /+3V3_D @(189.750,104.000)",/+3V3_D,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /DC_SPI @(190.500,124.750)",/DC_SPI,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /DC_SPI @(190.500,132.500)",/DC_SPI,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /DC_SPI @(190.500,137.250)",/DC_SPI,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /DC_SPI @(191.000,144.250)",/DC_SPI,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCR_CLICK @(191.500,142.250)",/ENCR_CLICK,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(LED2-AR) @(192.250,135.000)",Net-(LED2-AR),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(LED2-AG) @(192.250,136.250)",Net-(LED2-AG),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(U6-PG) @(193.000,119.500)",Net-(U6-PG),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /+9V_FLAG @(193.750,129.500)",/+9V_FLAG,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCR_CLICK @(195.500,142.250)",/ENCR_CLICK,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via AUDIO_OUT_L @(195.750,148.250)",AUDIO_OUT_L,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(LED2-KB) @(197.500,138.000)",Net-(LED2-KB),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /+3V3_A @(197.750,159.074)",/+3V3_A,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(LED2-KR-Pad4) @(201.500,136.250)",Net-(LED2-KR-Pad4),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /+3V3_D @(202.500,104.000)",/+3V3_D,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /USART1_TX @(202.750,76.250)",/USART1_TX,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /USART1_TX @(202.750,97.750)",/USART1_TX,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via AUDIO_IN_L @(203.750,124.750)",AUDIO_IN_L,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via AUDIO_IN_L @(203.750,127.150)",AUDIO_IN_L,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via AUDIO_IN_L @(203.750,131.000)",AUDIO_IN_L,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(U3-VO1) @(204.250,150.500)",Net-(U3-VO1),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /+3V3_A @(204.250,160.250)",/+3V3_A,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /USART1_TX @(206.500,97.250)",/USART1_TX,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(C2-Pad2) @(207.500,152.250)",Net-(C2-Pad2),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCR_CLICK @(208.000,142.250)",/ENCR_CLICK,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /+3V3_D @(208.500,104.000)",/+3V3_D,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCR_CLICK @(210.000,142.250)",/ENCR_CLICK,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(C2-Pad2) @(210.750,152.250)",Net-(C2-Pad2),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /+3V3_D @(211.750,94.250)",/+3V3_D,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via AUDIO_OUT_L @(218.500,148.750)",AUDIO_OUT_L,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /+3V3_A @(218.500,159.250)",/+3V3_A,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via AUDIO_OUT_R @(219.750,148.500)",AUDIO_OUT_R,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /+3V3_D @(225.250,95.000)",/+3V3_D,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /TAC_SHIFT_R @(225.500,130.250)",/TAC_SHIFT_R,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCR_A @(228.750,126.500)",/ENCR_A,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /TAC_SHIFT_R @(228.750,130.250)",/TAC_SHIFT_R,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCR_B @(232.750,125.500)",/ENCR_B,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via Net-(U3-VO1) @(239.500,149.250)",Net-(U3-VO1),B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /ENCR_CLICK @(244.250,83.750)",/ENCR_CLICK,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /+3V3_D @(248.750,101.500)",/+3V3_D,B.Cu,0.6505,zone,GND,zone GND B.Cu
+via,"via /USART1_TX @(152.250,142.000)",/USART1_TX,F.Cu,0.6514,track,Net-(Q1-B),track 0.20mm F.Cu
+via,"via /DC_SPI @(162.750,158.000)",/DC_SPI,F.Cu,0.6682,via,/ENCR_CLICK,"via @(163.250,157.000)"
+via,"via /ENCR_CLICK @(163.250,157.000)",/ENCR_CLICK,F.Cu,0.6682,via,/DC_SPI,"via @(162.750,158.000)"
+via,"via Net-(LED2-KB) @(197.500,138.000)",Net-(LED2-KB),F.Cu,0.6682,via,/USART1_TX,"via @(197.000,139.000)"
+pth,MK1.2,/MIC_HOT,F.Cu,0.6754,zone,GND,zone GND F.Cu
+pth,MK1.2,/MIC_HOT,B.Cu,0.6754,zone,GND,zone GND B.Cu
+via,"via /USB_IN_P @(124.250,69.500)",/USB_IN_P,B.Cu,0.6913,via,/USB_IN_N,"via @(123.700,70.500)"
+via,"via /+9V_FLAG @(145.250,127.000)",/+9V_FLAG,F.Cu,0.698,track,/ENCR_B,track 0.20mm F.Cu
+via,"via /USB_IN_MCU_N @(100.500,105.000)",/USB_IN_MCU_N,F.Cu,0.7,track,/+3V3_D,track 0.30mm F.Cu
+via,"via /USB_IN_MCU_P @(108.000,122.750)",/USB_IN_MCU_P,F.Cu,0.7,track,/USB_IN_MCU_N,track 0.30mm F.Cu
+via,"via /TAC_SWITCH_1 @(110.000,132.250)",/TAC_SWITCH_1,F.Cu,0.7,track,/USB_IN_MCU_N,track 0.30mm F.Cu
+via,"via /ENCL_B @(112.000,105.000)",/ENCL_B,F.Cu,0.7,track,/+3V3_D,track 0.30mm F.Cu
+via,"via /RES_SPI @(115.750,134.500)",/RES_SPI,F.Cu,0.7,track,/SD_CMD,track 0.30mm F.Cu
+via,"via Net-(LED1-AR) @(141.500,135.500)",Net-(LED1-AR),F.Cu,0.7,track,/RES_SPI,track 0.30mm F.Cu
+via,"via /TAC_SHIFT_L @(159.750,132.750)",/TAC_SHIFT_L,F.Cu,0.7,track,/TAC_SHIFT_R,track 0.30mm F.Cu
+via,"via /ENCL_CLICK @(161.250,132.750)",/ENCL_CLICK,F.Cu,0.7,track,/TAC_SHIFT_R,track 0.30mm F.Cu
+via,"via Net-(LED2-AB) @(167.500,133.000)",Net-(LED2-AB),F.Cu,0.7,track,/ENCL_CLICK,track 0.30mm F.Cu
+via,"via Net-(Q4-B) @(170.000,130.750)",Net-(Q4-B),F.Cu,0.7,track,/TAC_SHIFT_R,track 0.30mm F.Cu
+via,"via /ENCL_CLICK @(187.500,141.000)",/ENCL_CLICK,F.Cu,0.7,track,AUDIO_IN_L,track 0.30mm F.Cu
+via,"via Net-(LED2-AB) @(189.000,137.250)",Net-(LED2-AB),F.Cu,0.7,track,/USART1_TX,track 0.30mm F.Cu
+via,"via Net-(LED2-AB) @(189.250,141.000)",Net-(LED2-AB),F.Cu,0.7,track,AUDIO_IN_L,track 0.30mm F.Cu
+via,"via /DC_SPI @(190.500,137.250)",/DC_SPI,F.Cu,0.7,track,/USART1_TX,track 0.30mm F.Cu
+via,"via Net-(LED2-KR-Pad2) @(202.250,134.750)",Net-(LED2-KR-Pad2),F.Cu,0.7,track,AUDIO_IN_L,track 0.30mm F.Cu
+pth,ENCL1.MP,,F.Cu,0.7005,zone,GND,zone GND F.Cu
+pth,ENCL1.MP,,F.Cu,0.7005,zone,GND,zone GND F.Cu
+pth,ENCR1.MP,,F.Cu,0.7005,zone,GND,zone GND F.Cu
+pth,ENCR1.MP,,F.Cu,0.7005,zone,GND,zone GND F.Cu
+pth,ENCL1.MP,,B.Cu,0.7005,zone,GND,zone GND B.Cu
+pth,ENCL1.MP,,B.Cu,0.7005,zone,GND,zone GND B.Cu
+pth,ENCR1.MP,,B.Cu,0.7005,zone,GND,zone GND B.Cu
+pth,ENCR1.MP,,B.Cu,0.7005,zone,GND,zone GND B.Cu
+via,"via Net-(LED1-AR) @(141.500,127.500)",Net-(LED1-AR),F.Cu,0.75,track,/ENCR_B,track 0.20mm F.Cu
+via,"via /ENCR_CLICK @(208.000,142.250)",/ENCR_CLICK,F.Cu,0.75,track,/TAC_SWITCH_2,track 0.20mm F.Cu
+via,"via Net-(LED2-AB) @(189.000,137.250)",Net-(LED2-AB),B.Cu,0.75,track,Net-(LED2-AG),track 0.20mm B.Cu
+pth,ENCL1.S1,/ENCL_CLICK,F.Cu,0.7505,zone,GND,zone GND F.Cu
+pth,ENCR1.S1,/ENCR_CLICK,F.Cu,0.7505,zone,GND,zone GND F.Cu
+pth,ENCL1.S1,/ENCL_CLICK,B.Cu,0.7505,zone,GND,zone GND B.Cu
+pth,ENCR1.S1,/ENCR_CLICK,B.Cu,0.7505,zone,GND,zone GND B.Cu
+via,"via /TAC_SHIFT_L @(172.500,149.250)",/TAC_SHIFT_L,F.Cu,0.7607,track,/ENCL_CLICK,track 0.30mm F.Cu
+pth,MK1.1,GND,F.Cu,0.775,track,/TAC_SHIFT_L,track 0.30mm F.Cu
+pth,TAC_SHIFT_R1.2,/TAC_SHIFT_R,B.Cu,0.775,track,HEADPHONE_OUT_L,track 0.30mm B.Cu
+pth,TAC_SHIFT_R1.1,GND,B.Cu,0.775,track,HEADPHONE_OUT_L,track 0.30mm B.Cu
+via,"via /ENCL_B @(121.250,152.500)",/ENCL_B,F.Cu,0.8,via,/ENCL_A,"via @(121.250,153.750)"
+via,"via /+9V_FLAG @(157.500,129.500)",/+9V_FLAG,F.Cu,0.8,via,/SCLK_SPI,"via @(157.500,128.250)"
+via,"via Net-(LED2-AR) @(192.250,135.000)",Net-(LED2-AR),F.Cu,0.8,via,Net-(LED2-AG),"via @(192.250,136.250)"
+via,"via Net-(LED2-AG) @(192.250,136.250)",Net-(LED2-AG),F.Cu,0.8,via,Net-(LED2-AR),"via @(192.250,135.000)"
+pth,TAC_SWITCH_1.3,GND,F.Cu,0.8,track,/TAC_SHIFT_R,track 0.30mm F.Cu
+pth,TAC_SWITCH_2.1,/TAC_SWITCH_2,F.Cu,0.8,track,/TAC_SHIFT_R,track 0.30mm F.Cu
+pth,TAC_SWITCH_2.4,/TAC_SWITCH_2,F.Cu,0.8,track,/TAC_SHIFT_R,track 0.30mm F.Cu
+pth,A1.1,/RES_SPI,F.Cu,0.8005,zone,GND,zone GND F.Cu
+pth,A1.2,/SD_D3,F.Cu,0.8005,zone,GND,zone GND F.Cu
+pth,A1.3,/SD_D2,F.Cu,0.8005,zone,GND,zone GND F.Cu
+pth,A1.4,/SD_D1,F.Cu,0.8005,zone,GND,zone GND F.Cu
+pth,A1.5,/SD_D0,F.Cu,0.8005,zone,GND,zone GND F.Cu
+pth,A1.6,/SD_CMD,F.Cu,0.8005,zone,GND,zone GND F.Cu
+pth,A1.7,/SD_CK,F.Cu,0.8005,zone,GND,zone GND F.Cu
+pth,A1.9,/SCLK_SPI,F.Cu,0.8005,zone,GND,zone GND F.Cu
+pth,A1.19,AUDIO_OUT_R,F.Cu,0.8005,zone,GND,zone GND F.Cu
+pth,A1.21,/+3V3_A,F.Cu,0.8005,zone,GND,zone GND F.Cu
+pth,A1.1,/RES_SPI,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.2,/SD_D3,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.39,/DSY_VIN,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.3,/SD_D2,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.38,/+3V3_D,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.4,/SD_D1,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.37,/USB_IN_MCU_P,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.5,/SD_D0,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.36,/USB_IN_MCU_N,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.6,/SD_CMD,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.35,/TAC_SWITCH_2,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.7,/SD_CK,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.8,/CS_SPI,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.9,/SCLK_SPI,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.32,/ENCL_B,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.10,/TAC_SHIFT_R,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.31,/LED_2_G,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.11,/SD_IN_SPI,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.30,/LED_2_B,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.12,/ENCR_A,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.29,/ENCR_CLICK,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.13,/ENCR_B,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.28,/DC_SPI,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.14,/USART1_TX,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.27,/LED_1_R,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.15,/USART1_RX,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.26,/LED_1_G,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.16,AUDIO_IN_L,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.25,/LED_1_B,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.17,AUDIO_MIC_IN_R,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.24,/LED_2_R,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.18,AUDIO_OUT_L,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.23,/TAC_SHIFT_L,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.19,AUDIO_OUT_R,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.22,/ENCL_CLICK,B.Cu,0.8005,zone,GND,zone GND B.Cu
+pth,A1.21,/+3V3_A,B.Cu,0.8005,zone,GND,zone GND B.Cu
+via,"via /TAC_SHIFT_L @(172.500,142.000)",/TAC_SHIFT_L,F.Cu,0.8248,via,/LED_1_G,"via @(171.250,142.250)"
+via,"via /ENCR_CLICK @(189.500,142.250)",/ENCR_CLICK,F.Cu,0.8248,via,Net-(LED2-AB),"via @(189.250,141.000)"
+pth,SW1.1,Net-(SW1-A),F.Cu,0.825,zone,GND,zone GND F.Cu
+pth,SW1.2,Net-(D3-A),F.Cu,0.825,zone,GND,zone GND F.Cu
+pth,SW1.3,,F.Cu,0.825,zone,GND,zone GND F.Cu
+pth,SW1.2,Net-(D3-A),B.Cu,0.825,zone,GND,zone GND B.Cu
+pth,SW1.3,,B.Cu,0.825,zone,GND,zone GND B.Cu
+pth,SW1.1,Net-(SW1-A),B.Cu,0.8252,zone,GND,zone GND B.Cu
+pth,SW1.,,F.Cu,0.8253,zone,GND,zone GND F.Cu
+pth,SW1.,,F.Cu,0.8253,zone,GND,zone GND F.Cu
+pth,SW1.,,B.Cu,0.8253,zone,GND,zone GND B.Cu
+pth,SW1.,,B.Cu,0.8253,zone,GND,zone GND B.Cu
+via,"via /USB_IN_MCU_N @(109.000,121.750)",/USB_IN_MCU_N,F.Cu,0.85,track,/DSY_VIN,track 0.50mm F.Cu
+via,"via /ENCL_CLICK @(174.250,142.400)",/ENCL_CLICK,F.Cu,0.85,track,/TAC_SHIFT_L,track 0.30mm F.Cu
+via,"via Net-(LED2-KR-Pad4) @(201.500,136.250)",Net-(LED2-KR-Pad4),F.Cu,0.85,track,Net-(LED2-KR-Pad2),track 0.50mm F.Cu
+pth,TAC_SWITCH_2.2,GND,F.Cu,0.85,track,/TAC_SWITCH_2,track 0.20mm F.Cu
+pth,J8.18,unconnected-(J8-Pin_18-Pad18),F.Cu,0.8504,zone,GND,zone GND F.Cu
+pth,J8.17,/CS_SPI,F.Cu,0.8504,zone,GND,zone GND F.Cu
+pth,J8.16,/RES_SPI,F.Cu,0.8504,zone,GND,zone GND F.Cu
+pth,J8.15,unconnected-(J8-Pin_15-Pad15),F.Cu,0.8504,zone,GND,zone GND F.Cu
+pth,J8.9,unconnected-(J8-Pin_9-Pad9),F.Cu,0.8504,zone,GND,zone GND F.Cu
+pth,J8.8,/SD_IN_SPI,F.Cu,0.8504,zone,GND,zone GND F.Cu
+pth,J8.7,/SCLK_SPI,F.Cu,0.8504,zone,GND,zone GND F.Cu
+pth,J8.4,/DC_SPI,F.Cu,0.8504,zone,GND,zone GND F.Cu
+pth,J8.3,unconnected-(J8-Pin_3-Pad3),F.Cu,0.8504,zone,GND,zone GND F.Cu
+pth,J8.2,/+3V3_OLED,F.Cu,0.8504,zone,GND,zone GND F.Cu
+pth,J8.18,unconnected-(J8-Pin_18-Pad18),B.Cu,0.8504,zone,GND,zone GND B.Cu
+pth,J8.17,/CS_SPI,B.Cu,0.8504,zone,GND,zone GND B.Cu
+pth,J8.16,/RES_SPI,B.Cu,0.8504,zone,GND,zone GND B.Cu
+pth,J8.15,unconnected-(J8-Pin_15-Pad15),B.Cu,0.8504,zone,GND,zone GND B.Cu
+pth,J8.9,unconnected-(J8-Pin_9-Pad9),B.Cu,0.8504,zone,GND,zone GND B.Cu
+pth,J8.8,/SD_IN_SPI,B.Cu,0.8504,zone,GND,zone GND B.Cu
+pth,J8.7,/SCLK_SPI,B.Cu,0.8504,zone,GND,zone GND B.Cu
+pth,J8.4,/DC_SPI,B.Cu,0.8504,zone,GND,zone GND B.Cu
+pth,J8.3,unconnected-(J8-Pin_3-Pad3),B.Cu,0.8504,zone,GND,zone GND B.Cu
+pth,J8.2,/+3V3_OLED,B.Cu,0.8504,zone,GND,zone GND B.Cu
+pth,TAC_SHIFT_L1.2,/TAC_SHIFT_L,F.Cu,0.8505,zone,GND,zone GND F.Cu
+pth,TAC_SHIFT_R1.2,/TAC_SHIFT_R,F.Cu,0.8505,zone,GND,zone GND F.Cu
+pth,TAC_SHIFT_L1.2,/TAC_SHIFT_L,B.Cu,0.8505,zone,GND,zone GND B.Cu
+pth,J6.R,/MIDI_IN_RING,B.Cu,0.9,track,Net-(J3-PadR),track 0.30mm B.Cu
+pth,C23.2,/+3V3_OLED,F.Cu,0.9005,zone,GND,zone GND F.Cu
+pth,C24.1,/+3V3_OLED,F.Cu,0.9005,zone,GND,zone GND F.Cu
+pth,J5.R,HEADPHONE_OUT_R,F.Cu,0.9005,zone,GND,zone GND F.Cu
+pth,J5.T,HEADPHONE_OUT_L,F.Cu,0.9005,zone,GND,zone GND F.Cu
+pth,J4.T,AUDIO_IN_L,F.Cu,0.9005,zone,GND,zone GND F.Cu
+pth,J3.R,Net-(J3-PadR),F.Cu,0.9005,zone,GND,zone GND F.Cu
+pth,J3.T,Net-(J3-PadT),F.Cu,0.9005,zone,GND,zone GND F.Cu
+pth,J6.R,/MIDI_IN_RING,F.Cu,0.9005,zone,GND,zone GND F.Cu
+pth,J6.T,/MIDI_IN_TIP,F.Cu,0.9005,zone,GND,zone GND F.Cu
+pth,J5.RN,,F.Cu,0.9005,zone,GND,zone GND F.Cu
+pth,J5.TN,,F.Cu,0.9005,zone,GND,zone GND F.Cu
+pth,J4.RN,,F.Cu,0.9005,zone,GND,zone GND F.Cu
+pth,J4.TN,,F.Cu,0.9005,zone,GND,zone GND F.Cu
+pth,J3.RN,,F.Cu,0.9005,zone,GND,zone GND F.Cu
+pth,J3.TN,,F.Cu,0.9005,zone,GND,zone GND F.Cu
+pth,J6.RN,,F.Cu,0.9005,zone,GND,zone GND F.Cu
+pth,J6.TN,,F.Cu,0.9005,zone,GND,zone GND F.Cu
+pth,C23.2,/+3V3_OLED,B.Cu,0.9005,zone,GND,zone GND B.Cu
+pth,C24.1,/+3V3_OLED,B.Cu,0.9005,zone,GND,zone GND B.Cu
+pth,J5.R,HEADPHONE_OUT_R,B.Cu,0.9005,zone,GND,zone GND B.Cu
+pth,J5.T,HEADPHONE_OUT_L,B.Cu,0.9005,zone,GND,zone GND B.Cu
+pth,J4.T,AUDIO_IN_L,B.Cu,0.9005,zone,GND,zone GND B.Cu
+pth,J3.R,Net-(J3-PadR),B.Cu,0.9005,zone,GND,zone GND B.Cu
+pth,J3.T,Net-(J3-PadT),B.Cu,0.9005,zone,GND,zone GND B.Cu
+pth,J6.T,/MIDI_IN_TIP,B.Cu,0.9005,zone,GND,zone GND B.Cu
+pth,J5.RN,,B.Cu,0.9005,zone,GND,zone GND B.Cu
+pth,J5.TN,,B.Cu,0.9005,zone,GND,zone GND B.Cu
+pth,J4.RN,,B.Cu,0.9005,zone,GND,zone GND B.Cu
+pth,J4.TN,,B.Cu,0.9005,zone,GND,zone GND B.Cu
+pth,J3.RN,,B.Cu,0.9005,zone,GND,zone GND B.Cu
+pth,J3.TN,,B.Cu,0.9005,zone,GND,zone GND B.Cu
+pth,J6.RN,,B.Cu,0.9005,zone,GND,zone GND B.Cu
+pth,J6.TN,,B.Cu,0.9005,zone,GND,zone GND B.Cu
+via,"via /SD_D0 @(95.250,147.000)",/SD_D0,B.Cu,0.9125,track,/+3V3_D,track 0.30mm B.Cu
+via,"via Net-(LED1-AG) @(142.750,136.250)",Net-(LED1-AG),F.Cu,0.9201,pad,Net-(LED1-AR),LED1.1
+via,"via /TAC_SHIFT_R @(157.500,132.000)",/TAC_SHIFT_R,F.Cu,0.95,track,/RES_SPI,track 0.30mm F.Cu
+via,"via Net-(Q4-B) @(165.500,124.250)",Net-(Q4-B),F.Cu,0.95,track,/ENCR_B,track 0.30mm F.Cu
+via,"via /ENCL_CLICK @(174.000,149.250)",/ENCL_CLICK,F.Cu,0.95,track,AUDIO_OUT_L,track 0.30mm F.Cu
+via,"via /ENCL_CLICK @(187.500,137.000)",/ENCL_CLICK,F.Cu,0.95,track,/USART1_TX,track 0.30mm F.Cu
+pth,TAC_SHIFT_L1.,,F.Cu,0.9505,zone,GND,zone GND F.Cu
+pth,TAC_SHIFT_L1.,,F.Cu,0.9505,zone,GND,zone GND F.Cu
+pth,TAC_SHIFT_R1.,,F.Cu,0.9505,zone,GND,zone GND F.Cu
+pth,TAC_SHIFT_R1.,,F.Cu,0.9505,zone,GND,zone GND F.Cu
+pth,TAC_SWITCH_1.1,/TAC_SWITCH_1,B.Cu,0.9505,zone,GND,zone GND B.Cu
+pth,TAC_SWITCH_1.4,/TAC_SWITCH_1,B.Cu,0.9505,zone,GND,zone GND B.Cu
+pth,TAC_SWITCH_2.1,/TAC_SWITCH_2,B.Cu,0.9505,zone,GND,zone GND B.Cu
+pth,TAC_SWITCH_2.4,/TAC_SWITCH_2,B.Cu,0.9505,zone,GND,zone GND B.Cu
+pth,TAC_SHIFT_L1.,,B.Cu,0.9505,zone,GND,zone GND B.Cu
+pth,TAC_SHIFT_L1.,,B.Cu,0.9505,zone,GND,zone GND B.Cu
+pth,TAC_SHIFT_R1.,,B.Cu,0.9505,zone,GND,zone GND B.Cu
+pth,TAC_SHIFT_R1.,,B.Cu,0.9505,zone,GND,zone GND B.Cu
+pth,TAC_SWITCH_1.4,/TAC_SWITCH_1,F.Cu,0.9528,via,/TAC_SHIFT_R,"via @(135.500,132.750)"
+pth,ENCL1.A,/ENCL_A,F.Cu,1.0005,zone,GND,zone GND F.Cu
+pth,ENCL1.B,/ENCL_B,F.Cu,1.0005,zone,GND,zone GND F.Cu
+pth,ENCR1.A,/ENCR_A,F.Cu,1.0005,zone,GND,zone GND F.Cu
+pth,ENCR1.B,/ENCR_B,F.Cu,1.0005,zone,GND,zone GND F.Cu
+pth,ENCL1.A,/ENCL_A,B.Cu,1.0005,zone,GND,zone GND B.Cu
+pth,ENCL1.B,/ENCL_B,B.Cu,1.0005,zone,GND,zone GND B.Cu
+pth,ENCR1.A,/ENCR_A,B.Cu,1.0005,zone,GND,zone GND B.Cu
+pth,ENCR1.B,/ENCR_B,B.Cu,1.0005,zone,GND,zone GND B.Cu
+pth,TAC_SWITCH_1.3,GND,B.Cu,1.0101,via,/TAC_SHIFT_R,"via @(135.500,135.150)"
+pth,A1.38,/+3V3_D,F.Cu,1.0961,track,/USB_IN_MCU_P,track 0.30mm F.Cu
+pth,A1.37,/USB_IN_MCU_P,F.Cu,1.0961,track,/USB_IN_MCU_N,track 0.30mm F.Cu
+pth,A1.8,/CS_SPI,F.Cu,1.0961,track,/SCLK_SPI,track 0.30mm F.Cu
+pth,A1.10,/TAC_SHIFT_R,F.Cu,1.0961,track,/SD_IN_SPI,track 0.30mm F.Cu
+pth,A1.11,/SD_IN_SPI,F.Cu,1.0961,track,/ENCR_A,track 0.30mm F.Cu
+pth,A1.12,/ENCR_A,F.Cu,1.0961,track,/ENCR_B,track 0.30mm F.Cu
+pth,A1.15,/USART1_RX,F.Cu,1.0961,track,/USART1_TX,track 0.30mm F.Cu
+pth,A1.16,AUDIO_IN_L,F.Cu,1.0961,track,/USART1_RX,track 0.30mm F.Cu
+pth,A1.17,AUDIO_MIC_IN_R,F.Cu,1.0961,track,AUDIO_IN_L,track 0.30mm F.Cu
+pth,A1.34,/TAC_SWITCH_1,B.Cu,1.0961,track,/ENCL_A,track 0.30mm B.Cu
+pth,A1.33,/ENCL_A,B.Cu,1.0961,track,/ENCL_B,track 0.30mm B.Cu
+pth,MK1.1,GND,B.Cu,1.1398,track,Net-(Q4-B),track 0.20mm B.Cu
+via,"via Net-(LED1-KB) @(147.500,138.250)",Net-(LED1-KB),F.Cu,1.1587,pad,Net-(LED1-KR-Pad4),LED1.4
+pth,TAC_SHIFT_L1.1,GND,F.Cu,1.1956,pad,,TAC_SHIFT_L1.
+pth,TAC_SHIFT_R1.1,GND,F.Cu,1.1956,pad,,TAC_SHIFT_R1.
+pth,TAC_SHIFT_L1.1,GND,B.Cu,1.1956,pad,,TAC_SHIFT_L1.
+via,"via Net-(LED1-KR-Pad4) @(151.500,136.500)",Net-(LED1-KR-Pad4),F.Cu,1.2713,pad,Net-(LED1-KR-Pad2),LED1.2
+via,"via /LED_1_R @(161.000,141.500)",/LED_1_R,F.Cu,1.3178,via,/LED_1_B,"via @(159.750,142.750)"
+pth,A1.20,GND,B.Cu,1.3228,track,/LED_2_G,track 0.20mm B.Cu
+via,"via Net-(LED1-AR) @(141.500,127.500)",Net-(LED1-AR),B.Cu,1.7005,zone,GND,zone GND B.Cu
+pth,J8.1,GND,B.Cu,2.048,track,/+3V3_OLED,track 0.50mm B.Cu
+pth,ENCL1.S2,GND,F.Cu,2.1784,track,/TAC_SHIFT_L,track 0.30mm F.Cu
+via,"via /SD_D2 @(120.000,147.500)",/SD_D2,F.Cu,2.5714,zone,GND,zone GND F.Cu
+pth,A1.22,/ENCL_CLICK,F.Cu,2.7812,zone,GND,zone GND F.Cu
+npth,"REF** @(175.750,153.500)",,F.Cu,2.9926,track,/ENCL_CLICK,track 0.30mm F.Cu
+pth,TAC_SWITCH_1.1,/TAC_SWITCH_1,F.Cu,3.0833,zone,GND,zone GND F.Cu
+pth,A1.23,/TAC_SHIFT_L,F.Cu,5.2044,zone,GND,zone GND F.Cu
+via,"via /ENCR_CLICK @(191.500,142.250)",/ENCR_CLICK,F.Cu,5.6199,zone,GND,zone GND F.Cu
+via,"via /ENCR_CLICK @(195.500,142.250)",/ENCR_CLICK,F.Cu,5.8709,zone,GND,zone GND F.Cu
+pth,A1.24,/LED_2_R,F.Cu,7.6981,zone,GND,zone GND F.Cu
+pth,A1.36,/USB_IN_MCU_N,F.Cu,7.9043,zone,GND,zone GND F.Cu
+pth,A1.25,/LED_1_B,F.Cu,10.2136,zone,GND,zone GND F.Cu
+pth,A1.35,/TAC_SWITCH_2,F.Cu,10.4249,zone,GND,zone GND F.Cu
+via,"via /+9V_FLAG @(193.750,129.500)",/+9V_FLAG,F.Cu,11.6483,zone,GND,zone GND F.Cu
+pth,A1.26,/LED_1_G,F.Cu,12.7382,zone,GND,zone GND F.Cu
+pth,A1.34,/TAC_SWITCH_1,F.Cu,12.9528,zone,GND,zone GND F.Cu
+via,"via /DSY_VIN @(123.750,120.500)",/DSY_VIN,F.Cu,14.5278,zone,GND,zone GND F.Cu
+pth,A1.27,/LED_1_R,F.Cu,15.2679,zone,GND,zone GND F.Cu
+pth,A1.18,AUDIO_OUT_L,F.Cu,15.4277,zone,GND,zone GND F.Cu
+pth,A1.28,/DC_SPI,F.Cu,17.8005,zone,GND,zone GND F.Cu
+pth,A1.29,/ENCR_CLICK,F.Cu,20.3347,zone,GND,zone GND F.Cu
+via,"via /+9V_FLAG @(145.250,105.750)",/+9V_FLAG,F.Cu,21.7505,zone,GND,zone GND F.Cu
+pth,A1.14,/USART1_TX,F.Cu,21.7847,zone,GND,zone GND F.Cu
+pth,A1.30,/LED_2_B,F.Cu,22.8702,zone,GND,zone GND F.Cu
+pth,A1.13,/ENCR_B,F.Cu,23.7333,zone,GND,zone GND F.Cu
+pth,A1.31,/LED_2_G,F.Cu,25.4067,zone,GND,zone GND F.Cu
+via,"via Net-(Q4-B) @(169.750,123.750)",Net-(Q4-B),F.Cu,27.7773,zone,GND,zone GND F.Cu
+via,"via Net-(LED1-KR-Pad2) @(152.750,135.000)",Net-(LED1-KR-Pad2),F.Cu,27.8666,zone,GND,zone GND F.Cu
+pth,A1.32,/ENCL_B,F.Cu,27.9437,zone,GND,zone GND F.Cu
+via,"via Net-(LED1-AB) @(145.500,140.000)",Net-(LED1-AB),F.Cu,28.1565,zone,GND,zone GND F.Cu
+pth,A1.33,/ENCL_A,F.Cu,30.4813,zone,GND,zone GND F.Cu
+via,"via Net-(LED1-AR) @(134.500,125.250)",Net-(LED1-AR),F.Cu,41.2505,zone,GND,zone GND F.Cu
