@@ -1,0 +1,17 @@
+{
+ "headphone_jack": "J7",
+ "rows": 36,
+ "signal_nets": 60,
+ "u3_bulk": [],
+ "usb_n_p2_to_u2_mm": 8.458,
+ "usb_p_p2_to_u2_mm": 9.541,
+ "values_from_bom": 0,
+ "verdicts": {
+  "JUDGMENT": 2,
+  "NO": 2,
+  "VIOLATION": 1,
+  "info": 4,
+  "n/a": 3,
+  "ok": 24
+ }
+}

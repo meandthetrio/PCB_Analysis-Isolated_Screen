@@ -1,0 +1,7 @@
+chain,nets,length_mm,vias,missing_nets
+audio out L (Seed → U3 → jack),AUDIO_OUT_L Net-(C2-Pad2) Net-(U3-IN1-) Net-(U3-VO1) HEADPHONE_OUT_L,317.569,7,
+audio out R (Seed → U3 → jack),AUDIO_OUT_R Net-(C3-Pad2) Net-(U3-IN2-) Net-(U3-VO2) HEADPHONE_OUT_R,321.585,3,
+audio in (J4 → Seed),AUDIO_IN_L,140.723,8,
+mic (MK1 → U4 → Seed),/MIC_HOT Net-(U4-MICIN) Net-(U4-MICOUT) AUDIO_MIC_IN_R,92.980,5,
+USB D+ (P2 → U2 → Seed),/USB_IN_P /USB_IN_MCU_P,146.073,11,
+USB D− (P2 → U2 → Seed),/USB_IN_N /USB_IN_MCU_N,144.612,11,

@@ -66,14 +66,15 @@ Governed by `../SOURCE_OF_TRUTH.md` (§8 for Rev5). Same pass structure as the r
 - **Handoffs:** H11L1 VCC 3–15 V on /+3V3_D (MIDI input) and the DM3AT card-detect question (catalogue "Card Detection: No" vs DET pads, with F-022) → Pass 5. U1's real body (6.6 × 8.9 mm) vs neighbours' courtyards, U1/L1 land patterns and U1 paste reduction, J1 opening vs the board edge → Pass 6. Q-R5-8 (how V4.1 was assembled) asked
 
 ## Pass 5 — Signal-specific
-**Status: NOT STARTED**
-- [ ] Display SPI bus (CS/DC/RES/SCLK/SD_IN) vs NHD-2.7-12864WDW3 interface requirements and Seed3 pin tolerance
-- [ ] Audio: new output path (U3 → C6/C7 → J5), TPA6110A2 bulk cap (F-031), MAX9814 mic path, run lengths (F-030)
-- [ ] USB FS pair (F-028), MIDI (F-029), SD; confirm no I2C remains (F-027)
-- [ ] From Pass 2: MAX9814 GAIN pin and supply current; NHD R/W, E, BS0/BS1 straps (TPA6110A2 SHDN polarity closed in Pass 3)
-- [ ] From Pass 3: TPA6110A2 start-up rule C(B)·230 kΩ ≥ Ci·Ri (SLOS314B eq. 6) with C4 grounded; encoder clicks rely on internal pull-ups
-- [ ] From Pass 4: H11L1 (U1) supply 3–15 V (onsemi p5) vs /+3V3_D and the MIDI input current; P1 DM3AT-SF-PEJM5 card-detect switch (Hirose drawing) with F-022
+**Status: COMPLETE (2026-12-07)** → `PASS5_SIGNALS.md`; scripts and results in `pass5/` (`run_pass5.sh`; method A schematic + pcbnew vs method B Gerber X2 + BOM/catalogue, also on V4.1: 46 circuit rows, 58 nets, 0 disagreements)
+- [x] Display SPI bus (CS/DC/RES/SCLK/SD_IN) vs NHD-2.7-12864WDW3 interface requirements and Seed3 pin tolerance: all on the right pins (SCLK/SDIN on SPI1_SCK/MOSI), straps select 4-wire SPI, pin 28 (3.3 V-only) drives a 3.3 V input
+- [x] Audio: new output path (U3 → C6/C7 → J5) right, but clips above −1.8 dBFS and has a small pop margin (R5-029) and now runs 176–179 mm (R5-032); F-031 fixed on V5 by C29 (still on V4.1); MAX9814 path matches Maxim's circuit; run lengths (F-030) reduced; line input ring grounded, unprotected (R5-031)
+- [x] USB FS pair (F-028, still present, low), MIDI (F-029 corrected: **J6 sleeve on GND, R5-028 VIOLATION**; MIDI OUT fault current R5-030), SD (F-022 still present, switch confirmed); no I2C remains (F-027 gone)
+- [x] From Pass 2: MAX9814 GAIN (40 dB, ≤ 33 µA leakage through the 0.10 mm neck) and supply current (≤ 6 mA); NHD R/W, E, BS0/BS1 straps correct
+- [x] From Pass 3: TPA6110A2 eq. 6 passes (23.0 ≥ 10.34 ms) once C4 is grounded (R5-003); encoder clicks and tact switches need internal pull-ups (firmware)
+- [x] From Pass 4: H11L1 at 3.3 V inside 3–15 V, LED current 4.33–5.92 mA worst case vs ≥ 1.76 mA; P1 card-detect switch real (Hirose p1, p3), F-022 unchanged
 - **Deliverable:** `PASS5_SIGNALS.md`
+- **Handoffs:** firmware list (SCLK ≤ 3.33 MHz, internal pull-ups, audio ≤ −2 dBFS, USB VBUS sensing off, no card detect) → final report. Room at J6 for the sleeve fix, U3/C6/C7/R22/R23 next to J5 → Pass 6. R5-028 fix and C4 ground → any V6 re-review. Q-R5-9 (V4.1: MIDI hum, USB enumeration, headphone distortion) asked
 
 ## Pass 6 — Mechanical & assembly (check against: Gerbers)
 **Status: NOT STARTED**

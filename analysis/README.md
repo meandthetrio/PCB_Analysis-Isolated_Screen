@@ -21,10 +21,12 @@ Start here: **`FINAL_REPORT.md`** — the tiered red-flag summary, including the
 - `rev5/PASS2_POWER.md` — Rev5 power distribution: rail map, U6 buck, LED drive (Würth 150505M173300), input budget, copper, decoupling, GND thermals
 - `rev5/PASS3_CONNECTIVITY.md` — Rev5 connectivity: schematic vs pcb pin by pin, copper opens/shorts/islands (C4 has no ground, R5-003), ERC dispositions, symbol-vs-library pins
 - `rev5/PASS4_BOM.md` — Rev5 BOM cross-check: BOM ↔ schematic ↔ pcb ↔ position file, every BOM part number against the catalogue and four land patterns against the makers' drawings (LEDs still not in the BOM, R5-009; U1 land pattern, R5-025)
+- `rev5/PASS5_SIGNALS.md` — Rev5 signal review: display SPI, MIDI, headphone amp, line and mic inputs, USB, SD and control inputs against their datasheets and MIDI CA-033 (MIDI IN sleeve grounded, R5-028; amp clips above −1.8 dBFS, R5-029)
 - `rev5/gerber_x2.py` — shared Gerber X2 / Excellon parser used by the Pass 1 and Pass 2 Gerber scripts
 - `rev5/pass2/` — Pass 2 scripts (`pass2_power.py` pcbnew + schematic, `pass2_gerber.py` Gerber re-measure, `pass2_crosscheck.py`; `run_pass2.sh` rebuilds all) and `results/` (rail map, copper paths, decoupling, thermals, LED drive, input budget, cross-check)
 - `rev5/pass3/` — Pass 3 scripts (`pass3_pcb.py` pcbnew + netlist, `pass3_gerber.py` merged-copper connectivity from Gerbers, `pass3_symbols.py`, `pass3_c4_figure.py`, `pass3_crosscheck.py`; `run_pass3.sh` rebuilds all) and `results/` (pin nets, copper groups/pieces, vias, symbols, C4 figure, cross-check)
 - `rev5/pass4/` — Pass 4 scripts (`pass4_join.py` BOM/schematic/pcbnew/position join, `pass4_parts.py` catalogue + land patterns, `pass4_placement.py` position rows vs Gerber pads on V5 and V4.1, `pass4_crosscheck.py`; `run_pass4.sh` rebuilds all), `catalogue/` (LCSC/JLCPCB records read 2026-12-07) and `results/`
+- `rev5/pass5/` — Pass 5 scripts (`pass5_rules.py` the circuit rules and thresholds, `pass5_pcb.py` schematic + pcbnew, `pass5_gerber.py` Gerber X2 + BOM/catalogue on V5 and V4.1, `pass5_crosscheck.py`; `run_pass5.sh` rebuilds all) and `results/`
 
 ## Data files (derived, machine-generated)
 Extracted from the fabbed Gerbers, with net names assigned by geometrically cross-referencing copper connectivity against the schematic netlist (anchored at Daisy Seed pins). Net attribution is inferred, not authoritative — `island_*` entries are copper the matcher could not identify.

@@ -1,0 +1,27 @@
+{
+ "aout_L_clip_dBFS": -1.8,
+ "aout_L_eq8_ratio_32ohm": 1.47,
+ "aout_R_clip_dBFS": -1.8,
+ "aout_R_eq8_ratio_32ohm": 1.47,
+ "headphone_jack": "J5",
+ "mic_attack_ms": 0.24,
+ "mic_release_ms": 120.0,
+ "mic_vth_V": 0.8,
+ "midi_in_if_worst_mA": 4.329,
+ "midi_out_i_nom_mA": 7.224,
+ "midi_out_i_worst_mA": 4.472,
+ "rows": 46,
+ "signal_nets": 58,
+ "u3_bulk": [
+  "C29"
+ ],
+ "usb_n_p2_to_u2_mm": 8.458,
+ "usb_p_p2_to_u2_mm": 9.541,
+ "verdicts": {
+  "JUDGMENT": 5,
+  "VIOLATION": 1,
+  "info": 4,
+  "n/a": 2,
+  "ok": 34
+ }
+}

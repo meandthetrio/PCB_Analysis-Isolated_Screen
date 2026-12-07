@@ -1,0 +1,47 @@
+Pass 5 method B (Gerber X2 + BOM/catalogue values): rev5/ManifoldGerbs_V5
+[ok] spi.J8.4: /DC_SPI: A1.28, J8.4; Seed pin = PC4 GPIO (3.3 V-only)
+[ok] spi.J8.7: /SCLK_SPI: A1.9, J8.7; Seed pin = PG11 SPI1_SCK
+[ok] spi.J8.8: /SD_IN_SPI: A1.11, J8.8; Seed pin = PB5 SPI1_MOSI
+[ok] spi.J8.16: /RES_SPI: A1.1, J8.16; Seed pin = PB12 GPIO
+[ok] spi.J8.17: /CS_SPI: A1.8, J8.17; Seed pin = PG10 SPI1_NSS
+[ok] spi.straps: GND: 1,5,6,10,11,12,13,14,19,20; open: 3,9,15,18; pin 2: /+3V3_OLED
+[ok] midi_out.path: J3.T → [Net-(J3-PadT)] R1 → [/USART1_TX] A1.14; J3.R → [Net-(J3-PadR)] R4 → [/+3V3_D] 16 pads; J3.S = GND
+[ok] midi_out.values: RA 33 Ω, RC 10 Ω; into a CA-033 receiver 7.22 mA nominal (VF 1.4 V), 4.472 mA worst case
+[ok] midi_out.RA_short: 111 mA, 0.383 W in R4 (R4 rated 0.5 W)
+[JUDGMENT] midi_out.RC_rating: RC = R1 10 Ω (R1 rated 0.1 W)
+[JUDGMENT] midi_out.pin_fault: tip-ring short, TX low: 85 mA into the pin; tip-sleeve short, TX high: up to 365 mA (limited only by the pin driver); pin limit 20 mA
+[ok] midi_in.path: J6.R → [/MIDI_IN_RING] R2 → [Net-(R2-Pad2)] R5 → [Net-(D1-K)] D1.1, U1.1; J6.T → [/MIDI_IN_TIP] R3 → [Net-(D1-A)] D1.2, U1.2
+[ok] midi_in.diode: D1.1 (K) on Net-(D1-K) with U1.1; D1.2 (A) on Net-(D1-A) with U1.2
+[VIOLATION] midi_in.sleeve: J6.S = GND
+[ok] midi_in.supply: U1.6 = /+3V3_D; U1.5 = GND; U1.3 = open
+[ok] midi_in.output: /USART1_RX: A1.15, R6.1, U1.4; pull-up R6 to /+3V3_D
+[ok] midi_in.current: receiver series 220 Ω; worst case 4.33 mA (5 V sender), 5.92 mA (3.3 V sender); need 1.76 mA; 5.5 V with no sender resistance 22.7 mA (limit 30 mA)
+[ok] midi_in.pullup: R6 270 Ω: 12.2 mA when low
+[info] midi_in.decoupling: C1 100 nF at 8.57 mm (pad centres)
+[ok] aout.L.path: A1.18 → [AUDIO_OUT_L] C2 → [Net-(C2-Pad2)] R12 → [Net-(U3-IN1-)] R14.1, U3.8; R14 between Net-(U3-IN1-) and Net-(U3-VO1); U3.7 → [Net-(U3-VO1) +R14.2] C6 → [HEADPHONE_OUT_L] J5.T, R22.1
+[ok] aout.L.polarity: C6 pad 1 on Net-(U3-VO1) (U3 output, DC at VDD/2); other pad to the jack at 0 V
+[ok] aout.L.values: gain −1; input corner 15.4 Hz; output corner 45.2 Hz (16 Ω), 22.6 Hz (32 Ω); C4·230 kΩ = 23.0 ms vs Ci·Ri = 10.34 ms; Ci·Ri / (RL·C(C)) = 2.94 (16 Ω), 1.47 (32 Ω)
+[JUDGMENT] aout.L.headroom: Seed full scale 2.83 Vpp × 1 = 2.83 Vpp vs 2.3 Vpp: clips above -1.8 dBFS
+[ok] aout.R.path: A1.19 → [AUDIO_OUT_R] C3 → [Net-(C3-Pad2)] R13 → [Net-(U3-IN2-)] R15.1, U3.4; R15 between Net-(U3-IN2-) and Net-(U3-VO2); U3.5 → [Net-(U3-VO2) +R15.2] C7 → [HEADPHONE_OUT_R] J5.R, R23.2
+[ok] aout.R.polarity: C7 pad 1 on Net-(U3-VO2) (U3 output, DC at VDD/2); other pad to the jack at 0 V
+[ok] aout.R.values: gain −1; input corner 15.4 Hz; output corner 45.2 Hz (16 Ω), 22.6 Hz (32 Ω); C4·230 kΩ = 23.0 ms vs Ci·Ri = 10.34 ms; Ci·Ri / (RL·C(C)) = 2.94 (16 Ω), 1.47 (32 Ω)
+[JUDGMENT] aout.R.headroom: Seed full scale 2.83 Vpp × 1 = 2.83 Vpp vs 2.3 Vpp: clips above -1.8 dBFS
+[ok] aout.bypass: Net-(U3-BYPASS): C4.1, U3.1; C4 between Net-(U3-BYPASS) and GND
+[ok] aout.supply: C5 100 nF at 5.65 mm; C29 100 µF at 13.02 mm
+[ok] ain.path: J4.T AUDIO_IN_L: A1.16, J4.T; J4.R = GND; J4.S = GND
+[JUDGMENT] ain.ring: J4.R = GND
+[ok] mic.path: MK1.2 → [/MIC_HOT +R20.1] C11 → [Net-(U4-MICIN)] U4.8; U4.13 → [Net-(U4-MICBIAS) +R19.1] R20 → [/MIC_HOT] C11.1, MK1.2; U4.6 → [Net-(U4-MICOUT)] C12 → [AUDIO_MIC_IN_R] A1.17; MK1.1 = GND
+[ok] mic.straps: A/R (9) = GND; GAIN (10) = /+3V3_A; SHDN (2) = Net-(U4-VDD); VDD (5) = Net-(U4-VDD) → A/R 1:500, gain 40 dB, enabled
+[ok] mic.parts: R19 Net-(U4-MICBIAS) – Net-(U4-TH); R18 GND – Net-(U4-TH); C8 Net-(U4-CT)–GND; C9 Net-(U4-CG)–GND; C10 Net-(U4-BIAS)–GND; C13 Net-(U4-VDD)–GND
+[ok] mic.values: VTH 0.80 V → output clamp 1.60 Vpp (Seed input 3.6 Vpp); attack 0.24 ms, release 120 ms; input corner 15.9 Hz; BIAS cap 470 nF, VDD cap 2.2 µF, CG 2.2 µF, output cap 4.7 µF, R20 2.2 kΩ
+[ok] mic.supply: FB2 between /+3V3_A and Net-(U4-VDD); C13 2.2 µF at 5.67 mm
+[ok] usb.p: /USB_IN_P: P2.A6, P2.B6, U2.3; /USB_IN_MCU_P: A1.37, U2.4; U2 pins 3/4 = I/O2/I/O2; Seed pin = PB15 USB_HS_D+; P2 pad → U2 pad 9.54 mm
+[ok] usb.n: /USB_IN_N: P2.A7, P2.B7, U2.1; /USB_IN_MCU_N: A1.36, U2.6; U2 pins 1/6 = I/O1/I/O1; Seed pin = PB14 USB_HS_D-; P2 pad → U2 pad 8.46 mm
+[ok] usb.vbus: /+5V_USB: P2.A4, P2.A9, P2.B4, P2.B9, U2.5; U2.2 = GND
+[ok] usb.cc: R16 5.1 kΩ P2.A5→GND; R17 5.1 kΩ P2.B5→GND (tolerance R16 ±1%, R17 ±1%)
+[ok] sd.map: D0 P1.7→A1.5 +R8 47 kΩ→/+3V3_D; D1 P1.8→A1.4 +R7 47 kΩ→/+3V3_D; D2 P1.1→A1.3 +R11 47 kΩ→/+3V3_D; D3 P1.2→A1.2 +R10 47 kΩ→/+3V3_D; CMD P1.3→A1.6 +R9 47 kΩ→/+3V3_D; CLK P1.5→A1.7; VDD P1.4 = /+3V3_D
+[JUDGMENT] sd.detect: P1.10 DET_A = open; P1.9 DET_B = GND
+[info] inputs.pullups: /ENCR_A R34 10 kΩ C21 10 nF τ 100 µs; /ENCR_B R41 10 kΩ C22 10 nF τ 100 µs; /ENCL_B R32 10 kΩ C20 10 nF τ 100 µs; /ENCL_A R31 10 kΩ C19 10 nF τ 100 µs
+[info] inputs.internal: /TAC_SHIFT_R (A1.10); /ENCL_CLICK (A1.22); /TAC_SHIFT_L (A1.23); /ENCR_CLICK (A1.29); /TAC_SWITCH_1 (A1.34); /TAC_SWITCH_2 (A1.35)
+[ok] i2c.none: 0 nets: none; Seed pins 12/13 (I2C1) carry /ENCR_A, /ENCR_B
+[info] seed.3v3only: A1.24 /LED_2_R: R39.1; A1.25 /LED_1_B: R37.1; A1.28 /DC_SPI: J8.4; A1.29 /ENCR_CLICK: ENCR1.S1; A1.30 /LED_2_B: R40.1
