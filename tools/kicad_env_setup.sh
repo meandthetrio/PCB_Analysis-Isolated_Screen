@@ -75,6 +75,12 @@ if [ ! -d /usr/lib/python3/dist-packages/xlrd ]; then
   apt-get update -qq
   apt-get install -y --no-install-recommends python3-xlrd
 fi
+# shapely (geometry for the Pass 1 clearance scripts) has a compiled part, so
+# the apt build only loads in Ubuntu's own Python 3.12. The image's python3
+# is newer, so install shapely with that interpreter's pip instead.
+if ! python3 -c 'import shapely' 2>/dev/null; then
+  python3 -m pip install --quiet shapely
+fi
 
 echo "kicad-cli $(kicad-cli version) ready; lib tables in $CFG"
 echo "freerouting $FR_VERSION ready at /usr/local/bin/freerouting (java: $FR_JAVA)"
