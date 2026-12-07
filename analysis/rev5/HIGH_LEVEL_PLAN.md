@@ -33,13 +33,15 @@ Governed by `../SOURCE_OF_TRUTH.md` (§8 for Rev5). Same pass structure as the r
 - **Handoffs:** /+3V3_A neck current → Pass 2; USB neck → Pass 5; dangling vias → Pass 3; U6 solder wicking, jack slot vs tab, SW1 notch, M2 screw head over the GND pour → Pass 6
 
 ## Pass 2 — Power distribution (check against: KiCad files)
-**Status: NOT STARTED**
-- [ ] Fetch datasheets: TPS62172, Murata DFE201610P-2R2M, NHD-2.7-12864WDW3 (supply section), MMBT3904, CLS6B-FKW
-- [ ] Rail map: barrel → D2–D5 → `/+9V_FLAG` / `/DSY_VIN` (R29/R30) → Daisy VIN; U6 → `/+3V3_OLED`; Daisy 3v3D/3v3A loads
-- [ ] U6 buck vs TPS62172 datasheet (input/output caps, inductor, PG, layout guidance)
-- [ ] New LED drive (Q1–Q6) vs Seed3 GPIO ratings and LED Vf (F-001/F-018 carry-forward)
-- [ ] R5-004 starved thermals; F-019, F-020, F-021 against Seed3 datasheet (R5-010)
+**Status: COMPLETE (2026-12-07)** — `PASS2_POWER.md`; evidence in `pass2/results/` (rebuild: `pass2/run_pass2.sh`); datasheets in `rev5/datasheets/`
+- [x] Fetch datasheets: TPS62172, Murata DFE201610P-2R2M, NHD-2.7-12864WDW3 (supply section), MMBT3904, CLS6B-FKW; also 1N5817W, BLM18PG121SN1, STM32H750 (GPIO limits) and the user-supplied Würth 150505M173300 (the fitted LED)
+- [x] Rail map: barrel → D2–D5 → `/+9V_FLAG` / `/DSY_VIN` (R29/R30) → Daisy VIN; U6 → `/+3V3_OLED`; Daisy 3v3D/3v3A loads (sch = pcb membership on all power nets)
+- [x] U6 buck vs TPS62172 datasheet (input/output caps, inductor, PG, layout guidance) → parts and straps OK; layout R5-022
+- [x] New LED drive (Q1–Q6) vs Seed3 GPIO ratings and LED Vf (F-001/F-018 carry-forward) → R5-019, R5-020, R5-021
+- [x] R5-004 starved thermals (closed, acceptable); F-019, F-020, F-021 against Seed3 datasheet (R5-010): all ✅
+- [x] Pass 1 handoff: /+3V3_A 0.10 mm neck reaches only U4.10 GAIN (no supply current); input path narrowest copper → R5-023
 - **Deliverable:** `PASS2_POWER.md`
+- **Handoffs:** MAX9814 datasheet (GAIN input, supply current; analog.com refused the fetch), TPA6110A2 SHDN-to-GND polarity, NHD R/W, E, BS0/BS1 straps → Pass 5. LED land pattern vs Würth's recommendation, LED pin-1/cathode mark, U6 exposed-pad thermal relief → Pass 6. LED BOM line must name the Würth part → Pass 4. Q-R5-6 (V4.1 display noise) and Q-R5-7 (adapter voltage) open
 
 ## Pass 3 — Connectivity (check against: KiCad files)
 **Status: NOT STARTED**
@@ -51,7 +53,7 @@ Governed by `../SOURCE_OF_TRUTH.md` (§8 for Rev5). Same pass structure as the r
 ## Pass 4 — Three-way BOM cross-check
 **Status: NOT STARTED**
 - [ ] Full join: 38 BOM lines / 93 designators ↔ 111 sch ↔ 112 pcb ↔ 99 position rows; values and LCSC part numbers vs schematic
-- [ ] R5-009 LEDs (needs Q-R5-3); F-003, F-025, F-026 confirmations
+- [ ] R5-009 LEDs (needs Q-R5-3; part is the Würth 150505M173300, R5-019); F-003, F-025, F-026 confirmations
 - **Deliverable:** `PASS4_BOM.md`
 
 ## Pass 5 — Signal-specific
@@ -59,6 +61,7 @@ Governed by `../SOURCE_OF_TRUTH.md` (§8 for Rev5). Same pass structure as the r
 - [ ] Display SPI bus (CS/DC/RES/SCLK/SD_IN) vs NHD-2.7-12864WDW3 interface requirements and Seed3 pin tolerance
 - [ ] Audio: new output path (U3 → C6/C7 → J5), TPA6110A2 bulk cap (F-031), MAX9814 mic path, run lengths (F-030)
 - [ ] USB FS pair (F-028), MIDI (F-029), SD; confirm no I2C remains (F-027)
+- [ ] From Pass 2: MAX9814 GAIN pin and supply current; TPA6110A2 SHDN tied to GND (polarity); NHD R/W, E, BS0/BS1 straps
 - **Deliverable:** `PASS5_SIGNALS.md`
 
 ## Pass 6 — Mechanical & assembly (check against: Gerbers)
@@ -66,6 +69,7 @@ Governed by `../SOURCE_OF_TRUTH.md` (§8 for Rev5). Same pass structure as the r
 - [ ] Outline vs rev-1 (identical bbox; SW1 notch, R5-006); M2 mounting hole (R5-008, F-032)
 - [ ] J8 display module placement and mounting vs the Newhaven drawing; panel-component positions vs V4.1 (TAC_SHIFT moved)
 - [ ] Silk (441 warnings, F-033), paste/mask, courtyards
+- [ ] From Pass 2: LED1/LED2 land pattern vs Würth 150505M173300 recommended pattern (p1) and pin-1/cathode mark; U6 exposed-pad thermal relief (R5-022)
 - **Deliverable:** `PASS6_MECHANICAL.md`
 
 ## Final — Synthesis

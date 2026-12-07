@@ -1,0 +1,134 @@
+# Pass 2 power extraction (pcbnew + schematic netlist)
+pcb: rev5/WavetableController.kicad_pcb
+
+## Rail map: 126 pins on 16 power nets + 24 LED-drive nets; schematic vs pcb membership differences: 0 
+
+## Copper per power net (tracks; no power net has a zone)
+Net-(SW1-A)      tracks   6  F   18.96 mm  B    7.15 mm  min width 0.5  vias 2  IPC-2221 @min width 1.45 A
+Net-(D3-A)       tracks   6  F    0.00 mm  B   10.76 mm  min width 0.3  vias 0  IPC-2221 @min width 1.00 A
+Net-(D2-A)       tracks   4  F    0.00 mm  B   14.37 mm  min width 0.5  vias 0  IPC-2221 @min width 1.45 A
+Net-(D2-K)       tracks   7  F    0.00 mm  B    9.83 mm  min width 0.5  vias 0  IPC-2221 @min width 1.45 A
+Net-(FB3-Pad2)   tracks   1  F    0.00 mm  B    1.68 mm  min width 0.5  vias 0  IPC-2221 @min width 1.45 A
+Net-(FB4-Pad2)   tracks   1  F    0.00 mm  B    1.68 mm  min width 0.5  vias 0  IPC-2221 @min width 1.45 A
+Net-(C15-Pad1)   tracks   7  F    0.00 mm  B   15.75 mm  min width 0.2  vias 0  IPC-2221 @min width 0.74 A
+/+9V_FLAG        tracks  29  F   57.50 mm  B   60.16 mm  min width 0.2  vias 4  IPC-2221 @min width 0.74 A
+Net-(C17-Pad1)   tracks  12  F    0.00 mm  B   23.28 mm  min width 0.5  vias 0  IPC-2221 @min width 1.45 A
+/DSY_VIN         tracks  13  F   52.64 mm  B   24.53 mm  min width 0.5  vias 3  IPC-2221 @min width 1.45 A
+Net-(U6-SW)      tracks   5  F    0.00 mm  B    4.94 mm  min width 0.2  vias 0  IPC-2221 @min width 0.74 A
+/+3V3_OLED       tracks  12  F    4.00 mm  B   50.93 mm  min width 0.2  vias 0  IPC-2221 @min width 0.74 A
+/+3V3_D          tracks  72  F  212.55 mm  B  109.97 mm  min width 0.2  vias 13  IPC-2221 @min width 0.74 A
+/+3V3_A          tracks  19  F   49.39 mm  B   23.44 mm  min width 0.1  vias 4  IPC-2221 @min width 0.45 A
+Net-(U4-VDD)     tracks   9  F    1.75 mm  B   10.15 mm  min width 0.1  vias 2  IPC-2221 @min width 0.45 A
+/+5V_USB         tracks  12  F    0.00 mm  B   20.14 mm  min width 0.3  vias 0  IPC-2221 @min width 1.00 A
+
+## Copper paths from each rail's source pad (lowest resistance; pads/pour = 0)
+Net-(SW1-A)         J1.2 -> SW1.1      26.111 mm   27.999 mohm  min w   0.5  vias 2 
+Net-(D3-A)         SW1.2 -> D3.2        8.244 mm   13.504 mohm  min w   0.3  vias 0 
+Net-(D3-A)         SW1.2 -> D4.1       10.694 mm   17.518 mohm  min w   0.3  vias 0 
+Net-(D2-A)          J1.1 -> D2.2          5.3 mm    5.209 mohm  min w   0.5  vias 0 
+Net-(D2-A)          J1.1 -> D5.1          7.8 mm    7.666 mohm  min w   0.5  vias 0 
+Net-(D2-K)          D2.1 -> C14.1       7.513 mm    7.384 mohm  min w   0.5  vias 0 
+Net-(D2-K)          D2.1 -> D3.1          2.0 mm    1.966 mohm  min w   0.5  vias 0 
+Net-(D2-K)          D2.1 -> FB3.1       9.201 mm    9.043 mohm  min w   0.5  vias 0 
+Net-(FB3-Pad2)     FB3.2 -> FB4.1       1.675 mm    1.646 mohm  min w   0.5  vias 0 
+Net-(FB4-Pad2)     FB4.2 -> FB5.1       1.675 mm    1.646 mohm  min w   0.5  vias 0 
+Net-(C15-Pad1)     FB5.2 -> C15.1       4.487 mm    4.411 mohm  min w   0.5  vias 0 
+Net-(C15-Pad1)     FB5.2 -> C16.1       9.912 mm    9.743 mohm  min w   0.5  vias 0 
+Net-(C15-Pad1)     FB5.2 -> FB6.1       15.63 mm   23.791 mohm  min w   0.2  vias 0 
+/+9V_FLAG          FB6.2 -> C25.1     103.527 mm  106.424 mohm  min w   0.5  vias 4 
+/+9V_FLAG          FB6.2 -> R21.2      51.888 mm   53.335 mohm  min w   0.5  vias 2 
+/+9V_FLAG          FB6.2 -> R24.2      48.138 mm   49.649 mohm  min w   0.5  vias 2 
+/+9V_FLAG          FB6.2 -> R25.2      44.388 mm   45.963 mohm  min w   0.5  vias 2 
+/+9V_FLAG          FB6.2 -> R26.2     101.139 mm  104.077 mohm  min w   0.5  vias 4 
+/+9V_FLAG          FB6.2 -> R27.2      97.389 mm  100.392 mohm  min w   0.5  vias 4 
+/+9V_FLAG          FB6.2 -> R28.2      94.639 mm   97.689 mohm  min w   0.5  vias 4 
+/+9V_FLAG          FB6.2 -> R29.1       5.422 mm   13.323 mohm  min w   0.2  vias 0 
+/+9V_FLAG          FB6.2 -> U6.2      104.937 mm  113.781 mohm  min w   0.2  vias 4 
+/+9V_FLAG          FB6.2 -> U6.3      105.437 mm   115.01 mohm  min w   0.2  vias 4 
+Net-(C17-Pad1)     R29.2 -> C17.1      10.936 mm   10.749 mohm  min w   0.5  vias 0 
+Net-(C17-Pad1)     R29.2 -> R30.1      21.553 mm   21.184 mohm  min w   0.5  vias 0 
+/DSY_VIN           R30.2 -> A1.39      75.928 mm    78.13 mohm  min w   0.5  vias 3 
+/DSY_VIN           R30.2 -> C18.1       4.596 mm    4.517 mohm  min w   0.5  vias 0 
+Net-(U6-SW)         U6.7 -> L1.1        4.936 mm   12.128 mohm  min w   0.2  vias 0 
+/+3V3_OLED          L1.2 -> C23.2       40.95 mm   43.123 mohm  min w   0.2  vias 0 
+/+3V3_OLED          L1.2 -> C24.1       44.95 mm   47.055 mohm  min w   0.2  vias 0 
+/+3V3_OLED          L1.2 -> C26.1       6.888 mm    9.644 mohm  min w   0.2  vias 0 
+/+3V3_OLED          L1.2 -> J8.2       41.262 mm   43.429 mohm  min w   0.2  vias 0 
+/+3V3_OLED          L1.2 -> R33.2        1.95 mm    4.791 mohm  min w   0.2  vias 0 
+/+3V3_OLED          L1.2 -> U6.6        4.397 mm   10.805 mohm  min w   0.2  vias 0 
+/+3V3_D            A1.38 -> C1.1      212.259 mm  355.877 mohm  min w   0.3  vias 7 
+/+3V3_D            A1.38 -> C27.2      50.042 mm   83.142 mohm  min w   0.3  vias 1 
+/+3V3_D            A1.38 -> C28.2      46.555 mm   77.429 mohm  min w   0.3  vias 1 
+/+3V3_D            A1.38 -> P1.4       50.422 mm   83.765 mohm  min w   0.3  vias 1 
+/+3V3_D            A1.38 -> R10.1       47.85 mm   79.552 mohm  min w   0.3  vias 1 
+/+3V3_D            A1.38 -> R11.1      49.441 mm   82.157 mohm  min w   0.3  vias 1 
+/+3V3_D            A1.38 -> R31.1      92.379 mm  152.493 mohm  min w   0.3  vias 1 
+/+3V3_D            A1.38 -> R32.1      97.775 mm  161.333 mohm  min w   0.3  vias 1 
+/+3V3_D            A1.38 -> R34.1     245.678 mm  410.619 mohm  min w   0.3  vias 7 
+/+3V3_D            A1.38 -> R4.1      219.996 mm   368.55 mohm  min w   0.3  vias 7 
+/+3V3_D            A1.38 -> R41.1     253.642 mm  426.001 mohm  min w   0.3  vias 9 
+/+3V3_D            A1.38 -> R6.2      215.963 mm  361.944 mohm  min w   0.3  vias 7 
+/+3V3_D            A1.38 -> R7.1       37.179 mm   62.071 mohm  min w   0.3  vias 1 
+/+3V3_D            A1.38 -> R8.1       38.679 mm   64.528 mohm  min w   0.3  vias 1 
+/+3V3_D            A1.38 -> R9.1       46.192 mm   76.835 mohm  min w   0.3  vias 1 
+/+3V3_D            A1.38 -> U1.6      226.405 mm  379.048 mohm  min w   0.3  vias 7 
+/+3V3_A            A1.21 -> C29.1      60.804 mm   77.672 mohm  min w   0.3  vias 3 
+/+3V3_A            A1.21 -> C5.1       38.819 mm   39.321 mohm  min w   0.5  vias 1 
+/+3V3_A            A1.21 -> FB2.1      36.261 mm   36.807 mohm  min w   0.5  vias 1 
+/+3V3_A            A1.21 -> U3.6       44.433 mm   48.519 mohm  min w   0.3  vias 1 
+/+3V3_A            A1.21 -> U4.10      29.557 mm   49.217 mohm  min w   0.1  vias 1 
+Net-(U4-VDD)       FB2.2 -> C13.2       1.438 mm    7.064 mohm  min w   0.1  vias 0 
+Net-(U4-VDD)       FB2.2 -> U4.2        6.964 mm   34.222 mohm  min w   0.1  vias 0 
+Net-(U4-VDD)       FB2.2 -> U4.5        9.264 mm   47.861 mohm  min w   0.1  vias 2 
+/+5V_USB           P2.A4 -> P2.A9       9.154 mm   14.995 mohm  min w   0.3  vias 0 
+/+5V_USB           P2.A4 -> P2.B4       9.154 mm   14.995 mohm  min w   0.3  vias 0 
+/+5V_USB           P2.A4 -> P2.B9         0.0 mm      0.0 mohm  min w        vias 0 
+/+5V_USB           P2.A4 -> U2.5         9.77 mm   16.004 mohm  min w   0.3  vias 0 
+
+## Decoupling: capacitors on each power pin's net (centre distance; copper path length)
+U6.2   /+9V_FLAG    C25.1 10UF 4.85 mm (path 6.69 mm)
+U6.6   /+3V3_OLED   C26.1 22UF 5.89 mm (path 7.385 mm); C24.1 100UF 32.13 mm (path 45.448 mm); C23.2 100NF 36.09 mm (path 41.448 mm)
+J8.2   /+3V3_OLED   C23.2 100NF 5.33 mm (path 10.462 mm); C24.1 100UF 9.16 mm (path 14.462 mm); C26.1 22UF 35.21 mm (path 38.349 mm)
+P1.4   /+3V3_D      C28.2 10UF 5.24 mm (path 6.442 mm); C27.2 100NF 6.92 mm (path 9.93 mm); C1.1 100NF 120.21 mm (path 192.173 mm)
+U1.6   /+3V3_D      C1.1 100NF 8.57 mm (path 14.146 mm); C28.2 10UF 126.50 mm (path 202.451 mm); C27.2 100NF 129.57 mm (path 205.939 mm)
+U3.6   /+3V3_A      C5.1 100NF 5.65 mm (path 5.615 mm); C29.1 100UF 13.03 mm (path 27.6 mm)
+U4.5   Net-(U4-VDD) C13.2 2.2UF 5.67 mm (path 7.826 mm)
+A1.39  /DSY_VIN     C18.1 100UF 45.42 mm (path 71.331 mm)
+A1.38  /+3V3_D      C28.2 10UF 27.89 mm (path 46.555 mm); C27.2 100NF 30.91 mm (path 50.042 mm); C1.1 100NF 110.94 mm (path 212.259 mm)
+A1.21  /+3V3_A      C5.1 100NF 38.16 mm (path 38.819 mm); C29.1 100UF 56.72 mm (path 60.804 mm)
+U6 loop (pad centre to pad centre): C25.2-U6.1 (GND) 6.596 mm; C26.2-U6.1 (GND) 9.037 mm; C25.1-U6.2 (/+9V_FLAG) 4.847 mm; L1.1-U6.7 (Net-(U6-SW)) 3.788 mm; C26.1-L1.2 (/+3V3_OLED) 4.99 mm; C26.1-U6.6 (/+3V3_OLED) 5.895 mm
+U6 loop sides: {'U6': 'B.Cu', 'L1': 'B.Cu', 'C25': 'B.Cu', 'C26': 'B.Cu', 'C23': 'B.Cu', 'C24': 'B.Cu'}
+
+## GND thermals (zone gap 0.5 mm, spoke 0.5 mm, IPC-2221 per spoke 1.45 A): 128 pad-layer connections to the pour, 16 with fewer than 2 spokes
+  C10.1            B.Cu func='' spokes 1 gnd tracks on pad 0 
+  C28.1            B.Cu func='' spokes 1 gnd tracks on pad 0 
+  C9.1             B.Cu func='' spokes 1 gnd tracks on pad 0 
+  P2.A12           B.Cu func='GND' spokes 1 gnd tracks on pad 0 
+  P2.B1            B.Cu func='GND' spokes 1 gnd tracks on pad 0 
+  R18.1            B.Cu func='' spokes 1 gnd tracks on pad 0 
+  TAC_SHIFT_R1.1   B.Cu func='1' spokes 1 gnd tracks on pad 0 
+  TAC_SWITCH_1.3   F.Cu func='K' spokes 1 gnd tracks on pad 0 
+  U1.5             B.Cu func='' spokes 1 gnd tracks on pad 0 
+  U2.2             B.Cu func='GND' spokes 1 gnd tracks on pad 1 0.3mm->pour
+  U3.2             B.Cu func='GND' spokes 1 gnd tracks on pad 2 0.3mm->U3.9 0.3mm->U3.3
+  U3.3             B.Cu func='SHDN' spokes 1 gnd tracks on pad 1 0.3mm->U3.2
+  U4.7             B.Cu func='GND' spokes 1 gnd tracks on pad 1 0.1mm->pour
+  U6.1             B.Cu func='PGND' spokes 1 gnd tracks on pad 1 0.1mm->pour
+  U6.4             B.Cu func='AGND' spokes 1 gnd tracks on pad 1 0.1mm->pour
+  U6.5             B.Cu func='FB' spokes 1 gnd tracks on pad 1 0.1mm->pour
+
+## LED drive (Wurth 150505M173300 pinout)
+LED1 B: +9V_FLAG -> R21 390R -> LED1.2 (anode) -> LED1.1 (cathode) -> Q1 C, E=GND; base R37 1K <- /LED_1_B (Daisy pin 25 PA7, 3.3 V-only) | forward | IF 11.3-14.9 mA (ceiling 23.1) vs 30.0 | R 86 mW vs 100 | LED 51 mW vs 102 | IB 1.95-3.30 mA, forced beta <= 7.6
+LED1 R: +9V_FLAG -> R24 510R -> LED1.4 (anode) -> LED1.3 (cathode) -> Q2 C, E=GND; base R36 1K <- /LED_1_R (Daisy pin 27 PC1) | forward | IF 10.6-13.7 mA (ceiling 17.6) vs 30.0 | R 96 mW vs 100 | LED 33 mW vs 72 | IB 1.95-3.30 mA, forced beta <= 7.0
+LED1 G: +9V_FLAG -> R25 390R -> LED1.6 (anode) -> LED1.5 (cathode) -> Q3 C, E=GND; base R35 1K <- /LED_1_G (Daisy pin 26 PA6) | forward | IF 11.3-14.9 mA (ceiling 23.1) vs 30.0 | R 86 mW vs 100 | LED 51 mW vs 102 | IB 1.95-3.30 mA, forced beta <= 7.6
+LED2 B: +9V_FLAG -> R26 390R -> LED2.2 (anode) -> LED2.1 (cathode) -> Q4 C, E=GND; base R40 1K <- /LED_2_B (Daisy pin 30 PA4, 3.3 V-only) | forward | IF 11.3-14.9 mA (ceiling 23.1) vs 30.0 | R 86 mW vs 100 | LED 51 mW vs 102 | IB 1.95-3.30 mA, forced beta <= 7.6
+LED2 R: +9V_FLAG -> R27 510R -> LED2.4 (anode) -> LED2.3 (cathode) -> Q5 C, E=GND; base R39 1K <- /LED_2_R (Daisy pin 24 PB1, 3.3 V-only) | forward | IF 10.6-13.7 mA (ceiling 17.6) vs 30.0 | R 96 mW vs 100 | LED 33 mW vs 72 | IB 1.95-3.30 mA, forced beta <= 7.0
+LED2 G: +9V_FLAG -> R28 390R -> LED2.6 (anode) -> LED2.5 (cathode) -> Q6 C, E=GND; base R38 1K <- /LED_2_G (Daisy pin 31 PA1) | forward | IF 11.3-14.9 mA (ceiling 23.1) vs 30.0 | R 86 mW vs 100 | LED 51 mW vs 102 | IB 1.95-3.30 mA, forced beta <= 7.6
+
+## Input budget (9.0 V in; bridge <= 0.9 V; ferrites <= 0.20 ohm; input copper 91 mohm; R29+R30 6.6 ohm + 113 mohm copper)
+Daisy VIN 0.1 A: U6 in 0.182 A, LEDs 0.087 A, total 0.369 A (bridge 1 A, ferrite 2 A, 0.2 mm input neck 0.74 A @dT10) -> /+9V_FLAG >= 7.99 V, DSY_VIN >= 7.32 V (Seed3 min 4 V), R29/R30 0.033 W each (1 W)
+Daisy VIN 0.2 A: U6 in 0.183 A, LEDs 0.087 A, total 0.470 A (bridge 1 A, ferrite 2 A, 0.2 mm input neck 0.74 A @dT10) -> /+9V_FLAG >= 7.96 V, DSY_VIN >= 6.62 V (Seed3 min 4 V), R29/R30 0.132 W each (1 W)
+Daisy VIN 0.3 A: U6 in 0.184 A, LEDs 0.087 A, total 0.570 A (bridge 1 A, ferrite 2 A, 0.2 mm input neck 0.74 A @dT10) -> /+9V_FLAG >= 7.93 V, DSY_VIN >= 5.92 V (Seed3 min 4 V), R29/R30 0.297 W each (1 W)
+Daisy VIN 0.4 A: U6 in 0.184 A, LEDs 0.087 A, total 0.671 A (bridge 1 A, ferrite 2 A, 0.2 mm input neck 0.74 A @dT10) -> /+9V_FLAG >= 7.90 V, DSY_VIN >= 5.22 V (Seed3 min 4 V), R29/R30 0.528 W each (1 W)
+Daisy VIN 0.5 A: U6 in 0.185 A, LEDs 0.087 A, total 0.772 A (bridge 1 A, ferrite 2 A, 0.2 mm input neck 0.74 A @dT10) -> /+9V_FLAG >= 7.88 V, DSY_VIN >= 4.52 V (Seed3 min 4 V), R29/R30 0.825 W each (1 W)
+Daisy current at which DSY_VIN would reach 4.0 V: 0.59 A; at which R29/R30 reach 1 W: 0.55 A; at which the input total reaches the 0.2 mm neck's ΔT10 capacity: 0.48 A

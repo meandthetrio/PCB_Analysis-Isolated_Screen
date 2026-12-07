@@ -17,6 +17,7 @@ status is in [../analysis/rev5/](../analysis/rev5/).
 | `Manifold_BOM_Rev5.xls` | JLCPCB-format BOM (Excel 97 .xls) | last saved 2026-12-03 |
 | `prior_V4.1/` | The previous fab outputs that were in the same zip: V4.1 Gerbers (unzipped from `ManifoldGerbs_V4.1.zip`) and `bottom-posv4_1.csv`. Kept for provenance: which version the physical boards were built from is still to be confirmed. | 2026-10-13 |
 | `datasheets/Daisy_Seed3_datasheet_v2.1.0.pdf` | Daisy Seed3 datasheet v2.1 (dated 28 Aug 2026), supplied by the user | — |
+| `datasheets/` (other files) | Datasheets the review cites, fetched or supplied during the review; not design inputs. Provenance and sha256 in [datasheets/README.md](datasheets/README.md) | — |
 
 **Left out of the zip on purpose:** `WavetableController-backups/` (KiCad
 autosave zips, plus a 2026-08-03 snapshot of the rev-1 project),
