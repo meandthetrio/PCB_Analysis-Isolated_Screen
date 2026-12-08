@@ -288,7 +288,7 @@ This matches Pass 0's position-file diff (R5-012) from independent data.
 ## Handoffs
 
 - **Final report:**
-  - V6 fixes: jack slots (S/T/R 0.5 × 1.5, TN/RN 0.8 × 1.7, revised after Q-R5-10 a); Würth LED pattern; display standoff holes; U3/U6 paste per TI and U6's vias plugged or moved out of the paste; the "subtract soldermask from silkscreen" plot option; an M2 keepout or the `_Pad` variant; U1 land (R5-025).
+  - V6 fixes: jack slots (S/T/R 0.5 × 1.5, TN/RN 0.8 × 1.7, revised after Q-R5-10 a); Würth LED pattern; display standoff holes; U3/U6 paste per TI and U6's vias plugged or moved out of the paste; the "subtract soldermask from silkscreen" plot option; U1 land (R5-025). M2: no change needed with a plastic brace and the screw from F (answer below); a B.Cu keepout only if metal will sit on B.
   - Firmware list unchanged.
 - **Not covered:** ENCL1/ENCR1 tab slots (R5-014) need the encoder drawing. SW1's actuator vs the edge needs E-Switch's drawing (host unreachable).
 
@@ -313,7 +313,11 @@ This matches Pass 0's position-file diff (R5-012) from independent data.
 - **(c) "header only, which i dont like but i cant convince trey otherwise".**
   - R5-034 stays as a recommendation.
   - The enclosure can hold the module with no board change: bosses or screws at its four Ø2.5 holes, or the panel bearing on its frame.
-  - The M2 chassis-ground question was not answered (R5-038 open).
+  - **M2, answered afterwards:** "The M2 hole was meant to print a brace on a 3d printer to hold th PCB up so it doesnt push back when you press front buttons". So it is not a chassis ground, and R5-038 is dispositioned.
+    - With a plastic brace on B and the screw from F, nothing metal bears on the B GND pour. No board change is needed.
+    - F is copper-free to r 3.35 mm from the hole centre, so any M2 head fits there.
+    - No courtyard is within r 7.275 mm on either side, so a brace boss up to about Ø14 mm is clear of every part.
+    - The hole is 42.7 mm from TAC_SWITCH_2 and 49.0 mm from TAC_SWITCH_1, and 84–89 mm from the encoders. One brace here supports the board between the tact switches, not under them. Ribs pressing on part-free B areas need no holes.
 - **(d) "i dont know but the boards worked".**
   - V4.1 has the same artwork, and it did not stop assembly or function there. That is a report, not an inspection.
   - R5-036 is lowered to JUDGMENT (low). The plot-setting fix still costs nothing.
