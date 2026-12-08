@@ -85,7 +85,7 @@ Governed by `../SOURCE_OF_TRUTH.md` (§8 for Rev5). Same pass structure as the r
 - [x] From Pass 4: U1 maximum body reaches R6 pad 1 (0.000 mm), clear at minimum size; paste 1:1 (R5-025). L1 paste 1:1, land as Pass 4 (R5-026). J1 checked (+0.40 mm)
 - [x] Jack slots: stock KiCad SJ1-3525N; CUI terminals t 0.20 / 0.40 (p2) → fix sizes in R5-013/R5-014. Room for the R5-028 fix at J6 and for the R5-032 move at J5
 - **Deliverable:** ✅ `PASS6_MECHANICAL.md`, R5-033…R5-038, 12 updated rows, carry-forward F-010/F-032/F-033/F-035/F-034 closed
-- **Handoffs:** V6 fix list (slots, LED pattern, display standoffs, U3/U6 paste and U6 vias, the silk plot option, M2 keepout or `_Pad`, U1 land) → final report. Not covered: ENCL1/ENCR1 tab slots (no Alps encoder drawing), SW1 actuator vs the edge (E-Switch drawing unreachable). Q-R5-10 (jack part, V4.1 enclosure, display mounting and chassis ground, silk on V4.1 pads) asked
+- **Handoffs:** V6 fix list (slots, drill-only: S/T/R 0.5 × 1.5, TN/RN 0.8 × 1.7; LED pattern, display standoffs, U3/U6 paste and U6 vias, the silk plot option, M2 keepout or `_Pad`, U1 land) → final report. Not covered: ENCL1/ENCR1 tab slots (no Alps encoder drawing), SW1 actuator vs the edge (E-Switch drawing unreachable). Q-R5-10 (jack part, V4.1 enclosure, display mounting and chassis ground, silk on V4.1 pads) asked; answered 2026-12-08 except the M2 chassis-ground intent (jack part unknown, so the slot fix only enlarges: S/T/R 0.5 × 1.5, TN/RN 0.8 × 1.7; enclosure being made to V5; display header-only by the designer's choice; V4.1 boards worked)
 
 ## Final — Synthesis
 **Status: NOT STARTED**

@@ -28,7 +28,7 @@ Classes and status follow SOURCE_OF_TRUTH §4. Findings are in `FINDINGS.md`.
 - **Rev-1 F-010 was wrong; this is a record correction.** There is no notch at SW1, on rev-1 or since. SW1's anchor pads are 0.41 mm from the edge on all three boards. The figure comes from three sources: pcbnew 0.4110; the Gerbers 0.4105, including rev-1's own fab set; and today's KiCad DRC of the rev-1 pcb, "actual 0.4105 mm". The 0.41 mm passes JLCPCB's 0.20 mm. It fails only Trey's own 0.5 mm board rule (R5-006).
 - **The jack slots can be fixed without upsetting the jack.** The footprint is KiCad's stock SJ1-3525N, pad for pad; its 0.4 mm slots come from KiCad, not from CUI. CUI's terminals are 0.20 mm thick (T/R/S) and 0.40 mm (TN/RN) (p2).
   - **Fix for R5-013:** 0.5 × 1.5 mm T/R/S slots. These meet JLCPCB's two slot rules and leave 0.30 mm of play on the terminal.
-  - **Fix for R5-014:** 0.6 × 1.5 mm TN/RN slots.
+  - **Fix for R5-014:** 0.8 × 1.7 mm TN/RN slots (longer only). *Revised after Q-R5-10 a: the fitted jack is unknown, so the fix only enlarges slots; it was 0.6 × 1.5, which narrows them.*
 - **New, all JUDGMENT:**
   - **R5-033:** the LED land pattern is KiCad's 5050-6, not Würth's. Its rows are 1.7 mm apart instead of 1.5 mm, so 89 % of each outer terminal lands on its pad.
   - **R5-034:** the display module hangs on its 20-pin header alone. The board has no holes at the module's four Ø2.5 mounting holes.
@@ -137,6 +137,7 @@ So the narrow slots are a library choice, not a need of the part.
 **Candidates that satisfy CUI's terminals and both JLCPCB rules:**
 - **S/T/R: 0.5 × 1.5.** Play 0.30, and still 0.22 at JLCPCB's −0.08 slot tolerance; L/W 3.0.
 - **TN/RN: 0.6 × 1.5.** Play 0.20; L/W 2.5. The alternative is 0.8 × 1.6 (L/W 2.0).
+- *Revised after Q-R5-10 a (below): use **TN/RN 0.8 × 1.7** (L/W 2.1), not 0.6 × 1.5.*
 
 CUI's own 0.8 × 1.5 is itself 1.88 (L/W).
 
@@ -287,7 +288,7 @@ This matches Pass 0's position-file diff (R5-012) from independent data.
 ## Handoffs
 
 - **Final report:**
-  - V6 fixes: jack slots (S/T/R 0.5 × 1.5, TN/RN 0.6 × 1.5); Würth LED pattern; display standoff holes; U3/U6 paste per TI and U6's vias plugged or moved out of the paste; the "subtract soldermask from silkscreen" plot option; an M2 keepout or the `_Pad` variant; U1 land (R5-025).
+  - V6 fixes: jack slots (S/T/R 0.5 × 1.5, TN/RN 0.8 × 1.7, revised after Q-R5-10 a); Würth LED pattern; display standoff holes; U3/U6 paste per TI and U6's vias plugged or moved out of the paste; the "subtract soldermask from silkscreen" plot option; an M2 keepout or the `_Pad` variant; U1 land (R5-025).
   - Firmware list unchanged.
 - **Not covered:** ENCL1/ENCR1 tab slots (R5-014) need the encoder drawing. SW1's actuator vs the edge needs E-Switch's drawing (host unreachable).
 
@@ -298,3 +299,21 @@ This matches Pass 0's position-file diff (R5-012) from independent data.
   - (b) Is there an enclosure, front panel or set of button caps made for the built V4.1 boards? On V5 the TAC_SHIFT switches sit 6.25 mm further out each side (R5-037).
   - (c) How is the display held: only by its header, or by a bracket or panel (R5-034)? And is the M2 hole meant to ground the board to a metal chassis (R5-038)?
   - (d) On the built V4.1 boards, did the bottom artwork print onto any pads, or did JLCPCB clip it (R5-036)?
+
+### Answers (user, 2026-12-08)
+
+- **(a) "i dont know".** The built V4.1 boards used this same jack footprint and worked, so the fitted jack already goes into 0.40 × 1.40 and 0.80 × 1.50 slots. With the part unknown, the slot fix must only enlarge:
+  - **S/T/R 0.5 × 1.5**, which is wider and longer;
+  - **TN/RN 0.8 × 1.7**, which is longer only (L/W 2.1; 0.8 × 1.6 meets the rule exactly). This replaces 0.6 × 1.5, which narrows the slot.
+  - Both fit inside the existing pads, so only the drill sizes change. Ring all round: S/T/R 0.35; RN 0.40 side, 0.30 end; TN 0.40 end. That is above JLCPCB's 0.25 mm recommended ring.
+- **(b) "yes, we are making the enclosure. I'll have to adjust the button caps for the encoders later".**
+  - Nothing made for V4.1 is lost: draw the enclosure from V5 (`pass6/results/pcbnew/edge_parts.csv`, `centres.csv`).
+  - Only TAC_SHIFT_L1/R1 moved since V4.1 (±6.25 mm in x).
+  - ENCL1/ENCR1 are within 0.01 mm of V4.1 (two methods), so encoder knobs or caps made for V4.1 fit V5 → R5-037 dispositioned.
+- **(c) "header only, which i dont like but i cant convince trey otherwise".**
+  - R5-034 stays as a recommendation.
+  - The enclosure can hold the module with no board change: bosses or screws at its four Ø2.5 holes, or the panel bearing on its frame.
+  - The M2 chassis-ground question was not answered (R5-038 open).
+- **(d) "i dont know but the boards worked".**
+  - V4.1 has the same artwork, and it did not stop assembly or function there. That is a report, not an inspection.
+  - R5-036 is lowered to JUDGMENT (low). The plot-setting fix still costs nothing.
