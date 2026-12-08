@@ -88,7 +88,7 @@ Governed by `../SOURCE_OF_TRUTH.md` (§8 for Rev5). Same pass structure as the r
 - **Handoffs:** V6 fix list (slots, drill-only: S/T/R 0.5 × 1.5, TN/RN 0.8 × 1.7; LED pattern, display standoffs, U3/U6 paste and U6 vias, the silk plot option, U1 land; M2 needs no change with a plastic brace and the screw from F) → final report. Not covered: ENCL1/ENCR1 tab slots (no Alps encoder drawing), SW1 actuator vs the edge (E-Switch drawing unreachable). Q-R5-10 (jack part, V4.1 enclosure, display mounting and chassis ground, silk on V4.1 pads) asked; answered 2026-12-08 (jack part unknown, so the slot fix only enlarges: S/T/R 0.5 × 1.5, TN/RN 0.8 × 1.7; enclosure being made to V5; display header-only by the designer's choice; V4.1 boards worked; M2 holds a 3D-printed brace, not a chassis ground)
 
 ## Final — Synthesis
-**Status: NOT STARTED**
-- [ ] Verification sweep of all `plausible` R5 findings; close every carry-forward row
-- [ ] Ranked report + questions for Trey
-- **Deliverable:** `FINAL_REPORT.md`
+**Status: COMPLETE (2026-12-08)** → `FINAL_REPORT.md`
+- [x] Verification sweep: 0 `plausible` findings (all 38 confirmed); the last open carry-forward row (F-015/F-017) closed with an independent check (input sha256 6/6; vias 249 by pcbnew, drill file and Gerber via pads); all six `run_passN.sh` re-run and reproduce the committed evidence (only KiCad's DRC timestamp differs); every cited JLCPCB limit unchanged in the 2026-12-08 capture
+- [x] Ranked report (Tier 1: R5-003, R5-028, R5-019/R5-009, R5-013/R5-014), firmware list, V6 change list by where the change is made, and the four open questions (Q-R5-3, Q-R5-4/8, Q-R5-10a, Q-R5-7)
+- **Deliverable:** ✅ `FINAL_REPORT.md`

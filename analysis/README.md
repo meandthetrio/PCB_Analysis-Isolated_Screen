@@ -10,7 +10,8 @@ Start here: **`FINAL_REPORT.md`** — the tiered red-flag summary, including the
 - `PASS1_FAB_CONSTRAINTS.md` … `PASS6_MECHANICAL.md` — per-pass detail (fab limits, power, connectivity, BOM, signals, mechanical)
 - `REV2_OLED_PLAN.md` — OLED/I2C rev-2 planning
 
-## Rev5 review (`rev5/`, from 2026-12-07)
+## Rev5 review (`rev5/`, 2026-12-07 to 2026-12-08)
+- **`rev5/FINAL_REPORT.md`** — start here for Rev5: the tiered summary, what V5 fixed, firmware list, V6 change list and the open questions
 - `rev5/HIGH_LEVEL_PLAN.md` — Rev5 pass plan and status
 - `rev5/FINDINGS.md` — Rev5 ledger (R5-xxx), carry-forward table for F-001…F-035, open questions
 - `rev5/PASS0_BASELINE.md` — environment, pcb ↔ Gerber equivalence, parser validation, ERC/DRC baselines, change maps

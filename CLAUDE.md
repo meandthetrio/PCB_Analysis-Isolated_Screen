@@ -5,7 +5,8 @@ Design review + rev-2 planning for Trey's WavetableController board (KiCad 9,
 `analysis/FINAL_REPORT.md`. Do not re-derive findings that are already in
 `analysis/FINDINGS.md`.
 
-**Rev5 review in progress (from 2026-12-07):** inputs in `rev5/`, work in
+**Rev5 review complete (2026-12-07 to 2026-12-08):** read
+`analysis/rev5/FINAL_REPORT.md` first. Inputs in `rev5/`, work in
 `analysis/rev5/` (`HIGH_LEVEL_PLAN.md` for status, `FINDINGS.md` for R5-xxx
 and the rev-1 carry-forward table). `analysis/SOURCE_OF_TRUTH.md` §8 governs
 Rev5.

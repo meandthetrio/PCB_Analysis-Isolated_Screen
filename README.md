@@ -4,11 +4,11 @@
 
 **If you are Claude opening this fresh:** the authoritative output is [analysis/FINAL_REPORT.md](analysis/FINAL_REPORT.md) (tiered red flags + open questions for Trey), backed by the full findings ledger F-001…F-035 in [analysis/FINDINGS.md](analysis/FINDINGS.md). Do not re-derive anything before checking those. Methodology and which-file-is-truth rules are in [analysis/SOURCE_OF_TRUTH.md](analysis/SOURCE_OF_TRUTH.md).
 
-## Rev5 review (in progress, from 2026-12-07)
+## Rev5 review (complete, 2026-12-07 to 2026-12-08)
 
 Trey's Rev5 project arrived on 2026-12-07 and is in [rev5/](rev5/README.md), byte-identical to what was sent. Unlike the rev-1 files, the Rev5 pcb **has** the GND pour and is geometrically identical to its V5 fab Gerbers, so it can be trusted as fab truth. Rev5 reworks the display (SPI Newhaven NHD-2.7-12864WDW3 on its own TPS62172 buck rail), LED drive (Q1–Q6 transistors), audio output jack and power entry, and drops the duplicate R21.
 
-Status and findings: [analysis/rev5/HIGH_LEVEL_PLAN.md](analysis/rev5/HIGH_LEVEL_PLAN.md) (Passes 0–1 complete), [analysis/rev5/FINDINGS.md](analysis/rev5/FINDINGS.md) (R5-xxx + the rev-1 carry-forward table + open questions Q-R5-1…4), [analysis/rev5/PASS0_BASELINE.md](analysis/rev5/PASS0_BASELINE.md), [analysis/rev5/PASS1_FAB_CONSTRAINTS.md](analysis/rev5/PASS1_FAB_CONSTRAINTS.md). Rules: [analysis/SOURCE_OF_TRUTH.md](analysis/SOURCE_OF_TRUTH.md) §8. Everything below this section describes the rev-1 review.
+**Start with [analysis/rev5/FINAL_REPORT.md](analysis/rev5/FINAL_REPORT.md).** Behind it: [analysis/rev5/HIGH_LEVEL_PLAN.md](analysis/rev5/HIGH_LEVEL_PLAN.md) (Passes 0–6 and the Final synthesis, all complete), [analysis/rev5/FINDINGS.md](analysis/rev5/FINDINGS.md) (R5-001…R5-038, the rev-1 carry-forward table and questions Q-R5-1…10), and the pass reports `analysis/rev5/PASS0_BASELINE.md` … `PASS6_MECHANICAL.md`. Rules: [analysis/SOURCE_OF_TRUTH.md](analysis/SOURCE_OF_TRUTH.md) §8. Everything below this section describes the rev-1 review.
 
 ## Folder contents
 

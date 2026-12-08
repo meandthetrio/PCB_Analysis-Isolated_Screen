@@ -83,7 +83,7 @@ This section overrides §1, §3 and §7 for Rev5. §2, §4, §5 and §6 apply un
 **Built vs next build (Q-R5-1, answered by the user 2026-12-07).** The physical boards were built from **V4.1**; V5 has not been built. So:
 - `rev5/prior_V4.1/ManifoldGerbs_V4.1/` is the fab truth for the boards that exist. There is no V4.1 pcb, so V4.1 evidence is Gerber/drill-level only.
 - V5 (= the Rev5 pcb) is the design for the next build, and the subject of the Rev5 findings.
-- A Rev5 finding may say "also on the built V4.1 boards" (or "fabbed once") only if a Gerber-level measurement of V4.1 shows the same geometry. Whether the V4.1 boards work hasn't been stated, so nothing may be called "proven working"; rev-1's "boards physically work" (§7) does not transfer.
+- A Rev5 finding may say "also on the built V4.1 boards" (or "fabbed once") only if a Gerber-level measurement of V4.1 shows the same geometry. Whether the V4.1 boards work hasn't been stated, so nothing may be called "proven working"; rev-1's "boards physically work" (§7) does not transfer. *Update 2026-12-08: the user reports "the boards worked" (Q-R5-10 d), with the headphone output distorting near full volume (Q-R5-9 c). That is a report, not a test, so findings still say "no symptom reported", never "proven working".*
 
 ### 8.2 Threshold sources (Rev5)
 
