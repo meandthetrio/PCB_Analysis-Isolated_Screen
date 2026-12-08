@@ -8,7 +8,7 @@
 
 Trey's Rev5 project arrived on 2026-12-07 and is in [rev5/](rev5/README.md), byte-identical to what was sent. Unlike the rev-1 files, the Rev5 pcb **has** the GND pour and is geometrically identical to its V5 fab Gerbers, so it can be trusted as fab truth. Rev5 reworks the display (SPI Newhaven NHD-2.7-12864WDW3 on its own TPS62172 buck rail), LED drive (Q1–Q6 transistors), audio output jack and power entry, and drops the duplicate R21.
 
-**Start with [analysis/rev5/FINAL_REPORT.md](analysis/rev5/FINAL_REPORT.md).** Behind it: [analysis/rev5/HIGH_LEVEL_PLAN.md](analysis/rev5/HIGH_LEVEL_PLAN.md) (Passes 0–6 and the Final synthesis, all complete), [analysis/rev5/FINDINGS.md](analysis/rev5/FINDINGS.md) (R5-001…R5-038, the rev-1 carry-forward table and questions Q-R5-1…10), and the pass reports `analysis/rev5/PASS0_BASELINE.md` … `PASS6_MECHANICAL.md`. Rules: [analysis/SOURCE_OF_TRUTH.md](analysis/SOURCE_OF_TRUTH.md) §8. Everything below this section describes the rev-1 review.
+**Start with [analysis/rev5/FINAL_REPORT.md](analysis/rev5/FINAL_REPORT.md).** Behind it: [analysis/rev5/HIGH_LEVEL_PLAN.md](analysis/rev5/HIGH_LEVEL_PLAN.md) (Passes 0–6 and the Final synthesis, all complete), [analysis/rev5/FINDINGS.md](analysis/rev5/FINDINGS.md) (R5-001…R5-038, the rev-1 carry-forward table and questions Q-R5-1…10), and the pass reports `analysis/rev5/PASS0_BASELINE.md` … `PASS6_MECHANICAL.md`. Rules: [analysis/SOURCE_OF_TRUTH.md](analysis/SOURCE_OF_TRUTH.md) §8. V6 work (Rev5 plus changes, built by script) is in [v6/](v6/README.md); so far the shift buttons are moved 5 mm outward. Everything below this section describes the rev-1 review.
 
 ## Folder contents
 
@@ -18,6 +18,7 @@ Trey's Rev5 project arrived on 2026-12-07 and is in [rev5/](rev5/README.md), byt
 | `Manifold_Gerb_LedFix/` | The Gerbers + drill files actually sent to JLCPCB ("LedFix" round, 2nd proto). **Fab truth for copper.** |
 | `ManifoldRe_BOM_NEW - Excel Format.xls` | JLCPCB-format BOM |
 | `analysis/` | The full review: FINAL_REPORT, findings ledger, SOURCE_OF_TRUTH, PASS1–6 reports, REV2 OLED plan, routing CSVs extracted from Gerbers, board SVG, parser script. Has its own [README](analysis/README.md) index. |
+| `v6/` | Rev5 + V6 changes, rebuilt by `tools/v6_build.sh`, checked by `tools/v6_verify.sh`. See [v6/README.md](v6/README.md) |
 | `rev5/` | Rev5 inputs as received: KiCad pro/sch/pcb, V5 Gerbers, V5 position file, Rev5 BOM, Daisy Seed3 datasheet, plus the prior V4.1 fab outputs. See [rev5/README.md](rev5/README.md) |
 | `screen mounting solution.md` | Mechanical mounting guide for the rev-2 Crystalfontz CFAL12864G-024W COG OLED (tape+gasket sandwich, plus 3D-printed bezel alternative) |
 

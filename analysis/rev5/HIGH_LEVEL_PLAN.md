@@ -100,3 +100,8 @@ Governed by `../SOURCE_OF_TRUTH.md` (§8 for Rev5). Same pass structure as the r
   - Pass 2 and Pass 6 were re-run with 0 disagreements.
   - LEDs run at about 1/4 brightness and no mode holds full brightness for minutes: R5-021 closed, no change; Q-R5-7 no longer needed. The only open question is Q-R5-10 a (which jacks).
   - A designer-facing version of FINAL_REPORT for Trey was written as a shared Claude doc (same findings, no process detail).
+
+## V6 — changes (started 2026-12-08)
+**Status: change 1 done** → `v6/README.md`; build `tools/v6_build.sh`, checks `tools/v6_verify.sh` (results in `analysis/v6/results/`)
+- [x] Change 1: TAC_SHIFT_L1/R1 5 mm outward (user request), two F.Cu stubs rerouted. Gerbers differ from V5 only at the two switches (pour included); DRC, schematic parity and Gerber-only connectivity as V5; smallest gap to other-net copper 0.425 mm (as V5)
+- [ ] The FINAL_REPORT V6 change list (Tier 1 first): not started

@@ -56,6 +56,9 @@ these are harmless. Everything else ERC/DRC reports is a real finding.
   scratchpad, never next to the design files.
 - Don't modify the design files unless asked. Rev-2 work should go on a
   branch with a clear commit message per change.
+- `v6/` is generated: `tools/v6_build.sh` copies `rev5/` and applies each V6 change by
+  script; `tools/v6_verify.sh` checks it against Rev5/V5. Never hand-edit `v6/`; add a
+  change script, list it in `v6_build.sh` and `v6/README.md`, rebuild, re-verify.
 - The rev-1 board has a duplicate refdes R21 (a known finding). Tools that
   require unique refs (Specctra export) need the temporary rename in
   `tools/autoroute.py`. Rev5 has no duplicate refs.

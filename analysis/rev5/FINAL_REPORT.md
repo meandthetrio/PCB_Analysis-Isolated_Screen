@@ -159,6 +159,7 @@ V5 moved the headphone output to J5: 175.6 / 179.2 mm of B.Cu (V4.1: 12 mm). The
 - **LEDs (R5-009):** Trey hand-solders LED1/LED2; JLCPCB doesn't fit them.
 - **Display mounting (R5-034):** the display stays held by its header (Trey's choice). The enclosure can hold the module instead, at its four Ø2.5 holes or by the panel bearing on its frame. Trim the C23, C24 and SW1 pin 3 leads under the module below the header stand-off.
 - **Enclosure (R5-037):** it is being drawn to V5. Only TAC_SHIFT_L1/R1 moved since V4.1 (±6.25 mm); the encoders and every other edge part didn't. Coordinates are in `pass6/results/pcbnew/edge_parts.csv` and `centres.csv`.
+- **Shift buttons 5 mm further out (user, 2026-12-08):** done in `v6/` (see `v6/README.md`). Stem centres are x 101.25 and 243.50 (V5: 106.25 and 238.50), y unchanged. Use these for the enclosure's shift-button openings; every other edge part is still at its V5 position.
 - **M2 hole (R5-038):** it fastens a 3D-printed brace. With the screw put in from the front, nothing metal touches the B GND pour, so no board change is needed. A brace boss up to about Ø14 mm clears every part. The hole is 43–49 mm from the front tact switches, so ribs on part-free areas of the back help under them.
 
 ---
@@ -250,6 +251,8 @@ The MAX9814 datasheet came from a mirror (analog.com refused automated fetches).
 ---
 
 ## V6 change list (by where the change is made)
+
+`v6/` holds Rev5 with the changes made so far, built by `tools/v6_build.sh` and checked by `tools/v6_verify.sh` (see `v6/README.md`). Done so far: the shift buttons moved 5 mm outward (user request, not a finding). None of the items below is in it yet.
 
 **Schematic**
 - [ ] J6.S off GND, optional 100 nF to GND (R5-028)
