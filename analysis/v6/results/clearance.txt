@@ -1,0 +1,51 @@
+## rev5/ManifoldGerbs_V5
+F_Cu  /TAC_SHIFT_L   pad TAC_SHIFT_L1.peg (109.75,69.17) nearest other-net copper  0.501 mm: GND pour
+F_Cu  /TAC_SHIFT_L   pad TAC_SHIFT_L1.peg (102.75,69.17) nearest other-net copper  0.501 mm: GND pour
+F_Cu  /TAC_SHIFT_L   pad TAC_SHIFT_L1.1 (108.50,66.68) nearest other-net copper  0.846 mm: (no net) pad TAC_SHIFT_L1.
+F_Cu  /TAC_SHIFT_L   pad TAC_SHIFT_L1.2 (104.00,66.68) nearest other-net copper  0.501 mm: GND pour
+F_Cu  /TAC_SHIFT_L   track (106.250,70.250)-(106.250,68.925) nearest other-net copper  0.500 mm: GND pour
+F_Cu  /TAC_SHIFT_L   track (106.250,68.925)-(104.000,66.675) nearest other-net copper  0.500 mm: GND pour
+F_Cu  /TAC_SHIFT_R   pad TAC_SHIFT_R1.2 (236.25,66.67) nearest other-net copper  0.500 mm: GND pour
+F_Cu  /TAC_SHIFT_R   pad TAC_SHIFT_R1.1 (240.75,66.67) nearest other-net copper  0.846 mm: (no net) pad TAC_SHIFT_R1.
+F_Cu  /TAC_SHIFT_R   pad TAC_SHIFT_R1.peg (235.00,69.17) nearest other-net copper  0.500 mm: GND pour
+F_Cu  /TAC_SHIFT_R   pad TAC_SHIFT_R1.peg (242.00,69.17) nearest other-net copper  0.500 mm: GND pour
+F_Cu  /TAC_SHIFT_R   track (242.500,72.925)-(236.250,66.675) nearest other-net copper  0.500 mm: GND pour
+F_Cu  /TAC_SHIFT_R   track (242.500,129.000)-(242.500,72.925) nearest other-net copper  0.500 mm: GND pour
+B_Cu  /TAC_SHIFT_L   pad TAC_SHIFT_L1.peg (109.75,69.17) nearest other-net copper  0.501 mm: GND pour
+B_Cu  /TAC_SHIFT_L   pad TAC_SHIFT_L1.peg (102.75,69.17) nearest other-net copper  0.501 mm: GND pour
+B_Cu  /TAC_SHIFT_L   pad TAC_SHIFT_L1.1 (108.50,66.68) nearest other-net copper  0.846 mm: (no net) pad TAC_SHIFT_L1.
+B_Cu  /TAC_SHIFT_L   pad TAC_SHIFT_L1.2 (104.00,66.68) nearest other-net copper  0.501 mm: GND pour
+B_Cu  /TAC_SHIFT_L   track (106.250,73.500)-(106.250,70.250) nearest other-net copper  0.500 mm: GND pour
+B_Cu  /TAC_SHIFT_R   pad TAC_SHIFT_R1.2 (236.25,66.67) nearest other-net copper  0.425 mm: HEADPHONE_OUT_L track
+B_Cu  /TAC_SHIFT_R   pad TAC_SHIFT_R1.1 (240.75,66.67) nearest other-net copper  0.425 mm: HEADPHONE_OUT_L track
+B_Cu  /TAC_SHIFT_R   pad TAC_SHIFT_R1.peg (235.00,69.17) nearest other-net copper  0.500 mm: GND pour
+B_Cu  /TAC_SHIFT_R   pad TAC_SHIFT_R1.peg (242.00,69.17) nearest other-net copper  0.500 mm: GND pour
+smallest gap: 0.425 mm (net class Default clearance 0.2; JLCPCB 2-layer min 0.1)
+
+## kicad_out/v6_verify/plot_v6
+F_Cu  /TAC_SHIFT_L   pad TAC_SHIFT_L1.peg (104.75,69.17) nearest other-net copper  0.446 mm: /TAC_SHIFT_L via
+F_Cu  /TAC_SHIFT_L   pad TAC_SHIFT_L1.peg (97.75,69.17) nearest other-net copper  0.501 mm: GND pour
+F_Cu  /TAC_SHIFT_L   pad TAC_SHIFT_L1.1 (103.50,66.68) nearest other-net copper  0.846 mm: (no net) pad TAC_SHIFT_L1.
+F_Cu  /TAC_SHIFT_L   pad TAC_SHIFT_L1.2 (99.00,66.68) nearest other-net copper  0.501 mm: GND pour
+F_Cu  /TAC_SHIFT_L   track (107.250,69.250)-(107.250,64.000) nearest other-net copper  0.500 mm: GND pour
+F_Cu  /TAC_SHIFT_L   track (107.250,64.000)-(101.675,64.000) nearest other-net copper  0.500 mm: GND pour
+F_Cu  /TAC_SHIFT_L   track (101.675,64.000)-(99.000,66.675) nearest other-net copper  0.500 mm: GND pour
+F_Cu  /TAC_SHIFT_L   track (106.250,70.250)-(107.250,69.250) nearest other-net copper  0.500 mm: GND pour
+F_Cu  /TAC_SHIFT_R   pad TAC_SHIFT_R1.peg (247.00,69.17) nearest other-net copper  0.500 mm: GND pour
+F_Cu  /TAC_SHIFT_R   pad TAC_SHIFT_R1.peg (240.00,69.17) nearest other-net copper  0.500 mm: GND pour
+F_Cu  /TAC_SHIFT_R   pad TAC_SHIFT_R1.1 (245.75,66.67) nearest other-net copper  0.846 mm: (no net) pad TAC_SHIFT_R1.
+F_Cu  /TAC_SHIFT_R   pad TAC_SHIFT_R1.2 (241.25,66.67) nearest other-net copper  0.500 mm: GND pour
+F_Cu  /TAC_SHIFT_R   track (242.500,72.925)-(242.500,67.925) nearest other-net copper  0.500 mm: GND pour
+F_Cu  /TAC_SHIFT_R   track (242.500,67.925)-(241.250,66.675) nearest other-net copper  0.500 mm: GND pour
+F_Cu  /TAC_SHIFT_R   track (242.500,129.000)-(242.500,72.925) nearest other-net copper  0.500 mm: GND pour
+B_Cu  /TAC_SHIFT_L   pad TAC_SHIFT_L1.peg (104.75,69.17) nearest other-net copper  0.446 mm: /TAC_SHIFT_L via
+B_Cu  /TAC_SHIFT_L   pad TAC_SHIFT_L1.peg (97.75,69.17) nearest other-net copper  0.501 mm: GND pour
+B_Cu  /TAC_SHIFT_L   pad TAC_SHIFT_L1.1 (103.50,66.68) nearest other-net copper  0.846 mm: (no net) pad TAC_SHIFT_L1.
+B_Cu  /TAC_SHIFT_L   pad TAC_SHIFT_L1.2 (99.00,66.68) nearest other-net copper  0.501 mm: GND pour
+B_Cu  /TAC_SHIFT_L   track (106.250,73.500)-(106.250,70.250) nearest other-net copper  0.500 mm: GND pour
+B_Cu  /TAC_SHIFT_R   pad TAC_SHIFT_R1.peg (247.00,69.17) nearest other-net copper  0.500 mm: GND pour
+B_Cu  /TAC_SHIFT_R   pad TAC_SHIFT_R1.peg (240.00,69.17) nearest other-net copper  0.500 mm: GND pour
+B_Cu  /TAC_SHIFT_R   pad TAC_SHIFT_R1.1 (245.75,66.67) nearest other-net copper  0.425 mm: HEADPHONE_OUT_L track
+B_Cu  /TAC_SHIFT_R   pad TAC_SHIFT_R1.2 (241.25,66.67) nearest other-net copper  0.425 mm: HEADPHONE_OUT_L track
+smallest gap: 0.425 mm (net class Default clearance 0.2; JLCPCB 2-layer min 0.1)
+

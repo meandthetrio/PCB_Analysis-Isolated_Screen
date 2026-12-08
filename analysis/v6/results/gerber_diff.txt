@@ -1,0 +1,87 @@
+# 0. baseline: V5 fab Gerbers vs Rev5 plotted here
+F_Cu       flashes A=  389 B=  389 onlyA=   0 onlyB=   0 | draws A=   427 B=   427 onlyA=   0 onlyB=   0 | regions A=12 B=12
+B_Cu       flashes A=  631 B=  631 onlyA=   0 onlyB=   0 | draws A=   641 B=   641 onlyA=   0 onlyB=   0 | regions A=5 B=5
+F_Mask     flashes A=  162 B=  162 onlyA=   0 onlyB=   0 | draws A=     0 B=     0 onlyA=   0 onlyB=   0 | regions A=0 B=0
+B_Mask     flashes A=  405 B=  405 onlyA=   0 onlyB=   0 | draws A=     0 B=     0 onlyA=   0 onlyB=   0 | regions A=0 B=0
+F_Paste    flashes A=   12 B=   12 onlyA=   0 onlyB=   0 | draws A=     0 B=     0 onlyA=   0 onlyB=   0 | regions A=0 B=0
+B_Paste    flashes A=  266 B=  266 onlyA=   0 onlyB=   0 | draws A=     0 B=     0 onlyA=   0 onlyB=   0 | regions A=0 B=0
+Edge_Cuts  flashes A=    0 B=    0 onlyA=   0 onlyB=   0 | draws A=   132 B=   132 onlyA=   0 onlyB=   0 | regions A=0 B=0
+PTH   holes A=348 B=348 onlyA=0 onlyB=0 slots A=28 B=28
+NPTH  holes A=24 B=24 onlyA=0 onlyB=0 slots A=1 B=1
+F_Cu     area A  10867.71 B  10867.71 mm2; differing pieces   0 (  0.00 mm2): ; outside the windows: 0
+B_Cu     area A  13786.64 B  13786.64 mm2; differing pieces   0 (  0.00 mm2): ; outside the windows: 0
+F_Mask   area A    395.16 B    395.16 mm2; differing pieces   0 (  0.00 mm2): ; outside the windows: 0
+B_Mask   area A    688.83 B    688.83 mm2; differing pieces   0 (  0.00 mm2): ; outside the windows: 0
+F_Paste  area A     26.40 B     26.40 mm2; differing pieces   0 (  0.00 mm2): ; outside the windows: 0
+B_Paste  area A    323.94 B    323.94 mm2; differing pieces   0 (  0.00 mm2): ; outside the windows: 0
+PTH      holes A 376 B 376; only in one set 0; outside the windows: 0
+NPTH     holes A 25 B 25; only in one set 0; outside the windows: 0
+RESULT: every difference is inside the windows
+
+# 1. v6 plot vs Rev5 plot (flashes, draws, holes)
+F_Cu       flashes A=  389 B=  389 onlyA=   8 onlyB=   8 | draws A=   427 B=   430 onlyA=   3 onlyB=   6 | regions A=12 B=12
+     flash only in A: (109.75, -69.175, 'C', (2.2,))
+     flash only in A: (102.75, -69.175, 'C', (2.2,))
+     flash only in A: (108.5, -66.675, 'C', (1.7,))
+     flash only in A: (104.0, -66.675, 'C', (1.7,))
+     flash only in B: (104.75, -69.175, 'C', (2.2,))
+     flash only in B: (97.75, -69.175, 'C', (2.2,))
+     flash only in B: (103.5, -66.675, 'C', (1.7,))
+     flash only in B: (99.0, -66.675, 'C', (1.7,))
+     draw only in A: ((236.25, -66.675), (242.5, -72.925), (0.3,))
+     draw only in A: ((104.0, -66.675), (106.25, -68.925), (0.3,))
+     draw only in A: ((106.25, -70.25), (106.25, -68.925), (0.3,))
+     draw only in B: ((242.5, -72.925), (242.5, -67.925), (0.3,))
+     draw only in B: ((241.25, -66.675), (242.5, -67.925), (0.3,))
+     draw only in B: ((107.25, -69.25), (107.25, -64.0), (0.3,))
+B_Cu       flashes A=  631 B=  631 onlyA=   8 onlyB=   8 | draws A=   641 B=   641 onlyA=   0 onlyB=   0 | regions A=5 B=5
+     flash only in A: (109.75, -69.175, 'C', (2.2,))
+     flash only in A: (102.75, -69.175, 'C', (2.2,))
+     flash only in A: (108.5, -66.675, 'C', (1.7,))
+     flash only in A: (104.0, -66.675, 'C', (1.7,))
+     flash only in B: (104.75, -69.175, 'C', (2.2,))
+     flash only in B: (97.75, -69.175, 'C', (2.2,))
+     flash only in B: (103.5, -66.675, 'C', (1.7,))
+     flash only in B: (99.0, -66.675, 'C', (1.7,))
+F_Mask     flashes A=  162 B=  162 onlyA=   8 onlyB=   8 | draws A=     0 B=     0 onlyA=   0 onlyB=   0 | regions A=0 B=0
+     flash only in A: (109.75, -69.175, 'C', (2.2,))
+     flash only in A: (102.75, -69.175, 'C', (2.2,))
+     flash only in A: (108.5, -66.675, 'C', (1.7,))
+     flash only in A: (104.0, -66.675, 'C', (1.7,))
+     flash only in B: (104.75, -69.175, 'C', (2.2,))
+     flash only in B: (97.75, -69.175, 'C', (2.2,))
+     flash only in B: (103.5, -66.675, 'C', (1.7,))
+     flash only in B: (99.0, -66.675, 'C', (1.7,))
+B_Mask     flashes A=  405 B=  405 onlyA=   8 onlyB=   8 | draws A=     0 B=     0 onlyA=   0 onlyB=   0 | regions A=0 B=0
+     flash only in A: (109.75, -69.175, 'C', (2.2,))
+     flash only in A: (102.75, -69.175, 'C', (2.2,))
+     flash only in A: (108.5, -66.675, 'C', (1.7,))
+     flash only in A: (104.0, -66.675, 'C', (1.7,))
+     flash only in B: (104.75, -69.175, 'C', (2.2,))
+     flash only in B: (97.75, -69.175, 'C', (2.2,))
+     flash only in B: (103.5, -66.675, 'C', (1.7,))
+     flash only in B: (99.0, -66.675, 'C', (1.7,))
+F_Paste    flashes A=   12 B=   12 onlyA=   0 onlyB=   0 | draws A=     0 B=     0 onlyA=   0 onlyB=   0 | regions A=0 B=0
+B_Paste    flashes A=  266 B=  266 onlyA=   0 onlyB=   0 | draws A=     0 B=     0 onlyA=   0 onlyB=   0 | regions A=0 B=0
+Edge_Cuts  flashes A=    0 B=    0 onlyA=   0 onlyB=   0 | draws A=   132 B=   132 onlyA=   0 onlyB=   0 | regions A=0 B=0
+PTH   holes A=348 B=348 onlyA=8 onlyB=8 slots A=28 B=28
+     hole only in A: (104.0, -66.675, 1.0)
+     hole only in A: (108.5, -66.675, 1.0)
+     hole only in A: (236.25, -66.675, 1.0)
+     hole only in A: (240.75, -66.675, 1.0)
+     hole only in B: (99.0, -66.675, 1.0)
+     hole only in B: (103.5, -66.675, 1.0)
+     hole only in B: (241.25, -66.675, 1.0)
+     hole only in B: (245.75, -66.675, 1.0)
+NPTH  holes A=24 B=24 onlyA=0 onlyB=0 slots A=1 B=1
+
+# 2. copper locality, V5 fab vs v6 plot
+F_Cu     area A  10867.71 B  10861.87 mm2; differing pieces  41 ( 70.96 mm2): TAC_SHIFT_L1 39.54, TAC_SHIFT_R1 31.43; outside the windows: 0
+B_Cu     area A  13786.64 B  13787.14 mm2; differing pieces  27 ( 48.27 mm2): TAC_SHIFT_R1 23.65, TAC_SHIFT_L1 24.62; outside the windows: 0
+F_Mask   area A    395.16 B    395.16 mm2; differing pieces  16 ( 42.33 mm2): TAC_SHIFT_L1 21.17, TAC_SHIFT_R1 21.17; outside the windows: 0
+B_Mask   area A    688.83 B    688.83 mm2; differing pieces  16 ( 42.33 mm2): TAC_SHIFT_L1 21.17, TAC_SHIFT_R1 21.17; outside the windows: 0
+F_Paste  area A     26.40 B     26.40 mm2; differing pieces   0 (  0.00 mm2): ; outside the windows: 0
+B_Paste  area A    323.94 B    323.94 mm2; differing pieces   0 (  0.00 mm2): ; outside the windows: 0
+PTH      holes A 376 B 376; only in one set 16; outside the windows: 0
+NPTH     holes A 25 B 25; only in one set 0; outside the windows: 0
+RESULT: every difference is inside the windows

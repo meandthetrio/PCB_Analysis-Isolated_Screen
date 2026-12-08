@@ -1,0 +1,10 @@
+before: rev5/WavetableController.kicad_pcb
+  TAC_SHIFT_L1 B.Silk: area  15.14 mm2; over board silk 12.750; over other parts' silk  0.000; over pad mask openings  5.164 mm2
+  TAC_SHIFT_L1: pads 108.500,66.675; pad copper to outline 4.627 mm; body x 101.38-111.12; top edge y under it [61.000001, 61.000001, 61.000001]
+  TAC_SHIFT_R1 B.Silk: area  15.38 mm2; over board silk  8.585; over other parts' silk  0.000; over pad mask openings  5.164 mm2
+  TAC_SHIFT_R1: pads 240.750,66.675; pad copper to outline 4.627 mm; body x 233.62-243.38; top edge y under it [61.000001, 61.000001, 61.000001]
+after: v6/WavetableController.kicad_pcb
+  TAC_SHIFT_L1 B.Silk: area  15.14 mm2; over board silk 12.631; over other parts' silk  0.000; over pad mask openings  5.164 mm2
+  TAC_SHIFT_L1: pads 103.500,66.675; pad copper to outline 4.627 mm; body x 96.38-106.12; top edge y under it [61.2742917612082, 61.000001, 61.000001]
+  TAC_SHIFT_R1 B.Silk: area  15.38 mm2; over board silk  3.217; over other parts' silk  0.000; over pad mask openings  5.164 mm2
+  TAC_SHIFT_R1: pads 245.750,66.675; pad copper to outline 4.622 mm; body x 238.62-248.38; top edge y under it [61.000001, 61.000001, 61.41036494642857]

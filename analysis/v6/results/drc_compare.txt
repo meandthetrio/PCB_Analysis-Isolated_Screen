@@ -1,0 +1,27 @@
+# KiCad DRC, JLCPCB rules (analysis/rev5/pass1/jlcpcb_2layer_1oz.kicad_dru)
+counts by type:
+  type                           rev5  resave     v6
+  annular_width                     3      3      3
+  drill_out_of_range               12     12     12
+  lib_footprint_issues             17     17     17
+  lib_footprint_mismatch           75     75     75
+  silk_edge_clearance              43     43     43
+  silk_over_copper                199    199    199
+  silk_overlap                    199    199    199
+  starved_thermal                  10     10     10
+  via_dangling                      2      2      2
+unconnected items: rev5 1, resave 1, v6 1
+  rev5: Zone [GND] on F.Cu and B.Cu, priority 0 @(267.00,51.25) | Zone [GND] on F.Cu and B.Cu, priority 0 @(267.00,51.25)
+  resave: Zone [GND] on F.Cu and B.Cu, priority 0 @(267.00,51.25) | Zone [GND] on F.Cu and B.Cu, priority 0 @(267.00,51.25)
+  v6: Zone [GND] on F.Cu and B.Cu, priority 0 @(267.00,51.25) | Zone [GND] on F.Cu and B.Cu, priority 0 @(267.00,51.25)
+violations grouped by (type, parts named), re-saved Rev5 vs v6:
+  only re-saved Rev5: none
+  only v6: none
+items naming TAC_SHIFT_L1/R1 (other than library-link warnings):
+  rev5: [starved_thermal] Zone [GND] on F.Cu and B.Cu, priority 0 @(267.000,51.250) | PTH pad 1 [GND] of TAC_SHIFT_R1 @(240.750,66.675)
+  resave: [starved_thermal] Zone [GND] on F.Cu and B.Cu, priority 0 @(267.000,51.250) | PTH pad 1 [GND] of TAC_SHIFT_R1 @(240.750,66.675)
+  v6: [starved_thermal] Zone [GND] on F.Cu and B.Cu, priority 0 @(267.000,51.250) | PTH pad 1 [GND] of TAC_SHIFT_R1 @(245.750,66.675)
+schematic parity:
+  rev5: 9 items [('extra_footprint', 1), ('net_conflict', 8)]
+  resave: 9 items [('extra_footprint', 1), ('net_conflict', 8)]
+  v6: 9 items [('extra_footprint', 1), ('net_conflict', 8)]

@@ -1,0 +1,11 @@
+# diff of pass3_gerber.py summaries, V5 fab vs v6 plot
+1,2c1,2
+< # Pass 3 method B: rev5/ManifoldGerbs_V5
+< objects: F.Cu 828, B.Cu 1277; plated holes 376
+---
+> # Pass 3 method B: kicad_out/v6_verify/plot_v6
+> objects: F.Cu 831, B.Cu 1277; plated holes 376
+43c43
+<     piece 1: 85 pads; pour regions 16 (22152.28 mm2); bbox 90.08, 61.60, 254.18, 162.20
+---
+>     piece 2: 85 pads; pour regions 16 (22144.11 mm2); bbox 90.08, 61.60, 254.18, 162.20
