@@ -98,3 +98,5 @@ Governed by `../SOURCE_OF_TRUTH.md` (§8 for Rev5). Same pass structure as the r
   - V4.1 order history is not known (Q-R5-4/8).
   - The adapter reading is still unknown (Q-R5-7): R5-021 is now stated against the plug voltage (`pass2/adapter_sweep.py`; UNI-ROYAL datasheet archived).
   - Pass 2 and Pass 6 were re-run with 0 disagreements.
+  - LEDs run at about 1/4 brightness and no mode holds full brightness for minutes: R5-021 closed, no change; Q-R5-7 no longer needed. The only open question is Q-R5-10 a (which jacks).
+  - A designer-facing version of FINAL_REPORT for Trey was written as a shared Claude doc (same findings, no process detail).

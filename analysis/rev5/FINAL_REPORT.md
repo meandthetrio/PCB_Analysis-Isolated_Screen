@@ -25,7 +25,7 @@ V5 also fixes most of what the rev-1 review found (list below).
 
 **The adapter voltage, plainly** (R5-021, item 8):
 - **As the LEDs are actually run (about 1/4 brightness when on, user), the LED resistors are well inside their rating at 9 V and at 12 V:** at most 24 mW at 9 V and 50 mW at 12 V, against 100 mW.
-- **Only full brightness held on for a long stretch goes over:** from about 9.8 V at the plug, and 1.7–2× at 12 V. Even then nothing burns up on the spot; the parts run outside their rating and wear faster. Brief full-brightness flashes are fine.
+- **Only full brightness held on for a long stretch would go over,** from about 9.8 V at the plug, and no mode does that (user). Brief full-brightness flashes are fine.
 - So at the brightness used today, the board's adapter limit is the barrel jack's 12 V rating, not the resistors.
 
 Everything else is margin, robustness or tidiness (Tiers 2–4), and the V6 change list at the end collects it all by where the change is made. "V6" is the pass reports' name for the next revision.
@@ -84,7 +84,7 @@ V5 works without these changes, but each one leaves a cited margin thin.
 - **The faults:** RC is driven straight from USART1_TX. A tip–ring short with TX low puts 85 mA into the pin; a tip–sleeve short with TX high, up to 365 mA. The STM32 limit is 20 mA (DS12556 p94; CA-033 p5).
 - *Fix if wanted:* an open-drain buffer or transistor ahead of RC.
 
-**8. The LED resistors are inside their rating at the brightness the LEDs run at; only full brightness held on above about 9.8 V at the plug exceeds it.** (R5-021)
+**8. The LED resistors are inside their rating at the brightness the LEDs run at: no change needed.** (R5-021; only full brightness held on above about 9.8 V at the plug would exceed it, and no mode does that)
 R21 and R24–R28 are UNI-ROYAL 0603 parts rated 1/10 W (100 mW) up to 70 °C ambient. The LED transistors are switched fully on or off, so a dimmed LED is one that is on for part of the time. During each "on" moment the resistor carries the colour's full current, and its rating applies to the average.
 
 **As run (user, 2026-12-08):** "the LEDs never run at full brightness nonstop. They are typically running at 1/4 brightness when constantly on". Taking that as on 25 % of the time:
@@ -108,9 +108,9 @@ At 1/4 brightness both are under half their rating even at 12 V. The resistors' 
 
 - **What "over the rating" means:** the part runs hotter, drifts more and wears out sooner, by an amount nobody publishes. It doesn't burn up on the spot. UNI-ROYAL's own 5-second overload test runs the part at 6.25× its rated power and allows only about 1 % change (p7). The same test is why brief full-brightness flashes (≤ 2× for a moment) are no concern.
 - **If someone plugs in a 12 V adapter:** no part on the board is over a voltage rating, and J1 is exactly at its 12 V rating. The LEDs stay under their current and power limits (≤ 23 mA vs 30 mA), and the LED transistors are rated 40 V. At the brightness used today the LED resistors are inside their rating too. They would go over only if a colour were held above about half brightness for a long stretch. An adapter that reads above 12 V is past J1's rating.
-- **What still matters:** whether any mode holds an LED at full brightness for minutes. If one does, the 100 % table applies, and the adapter's real reading (Q-R5-7) decides it.
+- **No mode holds full brightness for minutes** (user, 2026-12-08). So the 100 % table never applies for long, and R5-021 needs no change whatever the adapter reads, up to J1's 12 V.
 
-*Fix (only if full brightness may be held on with an adapter above about 9.8 V):*
+*Fix (not needed as the LEDs are run; listed in case a future mode holds full brightness with an adapter above about 9.8 V):*
 - keep sustained brightness at or below 50 % in firmware: that covers 12 V with no hardware change;
 - or the same values in 1206, rated 1/4 W: good at full brightness to about 13.8 V (room on the board not checked);
 - or 680 Ω red and 470 Ω blue/green in 0603: good at full brightness to about 10.8 V, a BOM-only change, with 17–25 % less LED current.
@@ -292,11 +292,10 @@ The MAX9814 datasheet came from a mirror (analog.com refused automated fetches).
 
 ## Questions still open (for Trey, or anyone with a V4.1 board)
 
-1. **Does any mode hold an LED at full brightness for minutes?** If not, R5-021 needs nothing. If so, **what does the adapter read at the plug** (Q-R5-7), unloaded and with the board running? That picks the row in item 8's full-brightness table.
-2. **Which 3.5 mm jacks are fitted?** (Q-R5-10a) Is it the SJ1-3525N the footprint names? The enlarge-only slot fix works either way; the part number belongs on the hand-assembly list.
+1. **Which 3.5 mm jacks are fitted?** (Q-R5-10a) Is it the SJ1-3525N the footprint names? The enlarge-only slot fix works either way; the part number belongs on the hand-assembly list.
 
 Answered on 2026-12-08:
 - Q-R5-3: the LEDs are hand-soldered by Trey.
 - Q-R5-4 and Q-R5-8: not known whether JLCPCB adjusted anything, "but the boards worked".
 - The encoder is the Alpha RE111F, Tayda A-6331.
-- The LEDs typically run at 1/4 brightness when on and never at full brightness nonstop (R5-021).
+- The LEDs typically run at 1/4 brightness when on, and no mode holds full brightness for minutes (R5-021 closed; Q-R5-7 no longer needed).
