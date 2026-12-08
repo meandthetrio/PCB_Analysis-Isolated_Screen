@@ -1,0 +1,10 @@
+ref,front_y,beyond_edge,basis,bushing_beyond_edge
+J3,61.75,-0.65,CUI body front (connector edge),2.65
+J4,61.75,-0.65,CUI body front (connector edge),2.65
+J5,61.8,-0.7,CUI body front (connector edge),2.6
+J6,61.75,-0.65,CUI body front (connector edge),2.65
+J1,60.7,0.4,SOFNG body front,
+P2,60.4,0.7,Shouhan shell front,
+TAC_SHIFT_L1,60.325,0.775,Alps stem front,
+TAC_SHIFT_R1,60.075,1.025,Alps stem front,
+SW1,59.16,1.94,silk actuator outline (no maker drawing),

@@ -77,13 +77,15 @@ Governed by `../SOURCE_OF_TRUTH.md` (§8 for Rev5). Same pass structure as the r
 - **Handoffs:** firmware list (SCLK ≤ 3.33 MHz, internal pull-ups, audio ≤ −2 dBFS, USB VBUS sensing off, no card detect) → final report. Room at J6 for the sleeve fix, U3/C6/C7/R22/R23 next to J5 → Pass 6. R5-028 fix and C4 ground → any V6 re-review. Q-R5-9 (V4.1: MIDI hum, USB enumeration, headphone distortion) asked
 
 ## Pass 6 — Mechanical & assembly (check against: Gerbers)
-**Status: NOT STARTED**
-- [ ] Outline vs rev-1 (identical bbox; SW1 notch, R5-006); M2 mounting hole (R5-008, F-032)
-- [ ] J8 display module placement and mounting vs the Newhaven drawing; panel-component positions vs V4.1 (TAC_SHIFT moved)
-- [ ] Silk (441 warnings, F-033), paste/mask, courtyards
-- [ ] From Pass 2: LED1/LED2 land pattern vs Würth 150505M173300 recommended pattern (p1) and pin-1/cathode mark; U6 exposed-pad thermal relief (R5-022)
-- [ ] From Pass 4: U1 real body (6.10–6.60 × 8.13–8.89 mm) vs neighbouring courtyards, U1 paste/land pattern (R5-025), L1 land pattern (R5-026), J1 opening vs the board edge
-- **Deliverable:** `PASS6_MECHANICAL.md`
+**Status: COMPLETE (2026-12-08)** → `PASS6_MECHANICAL.md`; scripts and results in `pass6/` (`run_pass6.sh`; method A pcbnew + DRC vs method B Gerber X2 + Excellon, on V5, on the built V4.1, and for the outline on rev-1 too: 107 metrics and 111 part centres, 0 disagreements)
+- [x] Outline identical on rev-1, V4.1 and V5 (165.10 × 101.60, 0 concave vertices): **no SW1 notch**, SW1 0.41 mm from the edge on all three → F-010 refuted, record correction (R5-006). M2 hole: B GND under the screw head → R5-038 (F-032 changed)
+- [x] J8 display fully on the board, no F SMD part under it, but no holes at its four mounting holes → R5-034. Edge parts against the makers' drawings; only TAC_SHIFT moved since V4.1 (±6.25 mm) → R5-037. J1 +0.40 mm beyond the edge
+- [x] Silk: B artwork in 109 parts' mask openings (`subtractmaskfromsilk no`), 419 of the 441 warnings → R5-036 (F-033). Paste: every aperture on a pad; exposed pads below TI's examples, U6 holes under paste → R5-035. Mask: complete. Courtyards: 0 overlaps, none missing
+- [x] From Pass 2: LED land pattern is KiCad's 5050-6, not Würth's (89 % of the outer terminals on pad); pin-1 mark correct → R5-033. U6 exposed pad → R5-035 (with R5-022)
+- [x] From Pass 4: U1 maximum body reaches R6 pad 1 (0.000 mm), clear at minimum size; paste 1:1 (R5-025). L1 paste 1:1, land as Pass 4 (R5-026). J1 checked (+0.40 mm)
+- [x] Jack slots: stock KiCad SJ1-3525N; CUI terminals t 0.20 / 0.40 (p2) → fix sizes in R5-013/R5-014. Room for the R5-028 fix at J6 and for the R5-032 move at J5
+- **Deliverable:** ✅ `PASS6_MECHANICAL.md`, R5-033…R5-038, 12 updated rows, carry-forward F-010/F-032/F-033/F-035/F-034 closed
+- **Handoffs:** V6 fix list (slots, LED pattern, display standoffs, U3/U6 paste and U6 vias, the silk plot option, M2 keepout or `_Pad`, U1 land) → final report. Not covered: ENCL1/ENCR1 tab slots (no Alps encoder drawing), SW1 actuator vs the edge (E-Switch drawing unreachable). Q-R5-10 (jack part, V4.1 enclosure, display mounting and chassis ground, silk on V4.1 pads) asked
 
 ## Final — Synthesis
 **Status: NOT STARTED**

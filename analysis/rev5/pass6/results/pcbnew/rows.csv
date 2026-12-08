@@ -1,0 +1,64 @@
+key,group,item,measured,verdict,rule,extra
+outline.size,outline,Board outline bounding box,"165.10 x 101.60 mm, area 16704.3 mm2",info,rev-1 F-035: 165.1 x 101.6,top edge y = 61.100; corner radius 8.55 mm
+outline.notch,outline,Concave vertices (a notch needs at least two),0,PASS (no notch),rev-1 F-010 said SW1 sits in an Edge.Cuts notch,
+sw1.edge,outline,SW1 anchor pads to the board edge,0.4110 mm,PASS,JLCPCB copper to routed edge >= 0.20 mm,"anchor centres (133.50,62.76), (137.95,62.76)"
+holes.npth,holes,Non-plated holes,25: Ø0.65 x2; Ø1.20 x20; Ø1.50x2.00 x1; Ø2.00 x1; Ø2.20 x1,info,"rev-1 F-032: 28 NPTH, all component pegs",
+m2.cu_F,holes,"M2 hole: copper on F.Cu, hole edge to nearest copper",2.250 mm (/ENCR_CLICK; 3.350 from centre),info,"KiCad stock M2 heads: ISO 7380 r 1.75, ISO 14580 r 1.90, generic r 2.20, courtyard r 2.45",nets under a head of r 1.90: none
+m2.cu_B,holes,"M2 hole: copper on B.Cu, hole edge to nearest copper",0.250 mm (GND; 1.350 from centre),info,"KiCad stock M2 heads: ISO 7380 r 1.75, ISO 14580 r 1.90, generic r 2.20, courtyard r 2.45",nets under a head of r 1.90: GND
+m2.parts,holes,M2 hole centre to the nearest pad of another part,7.528 mm (R20.1),PASS,outside the generic M2 courtyard r 2.45,hole edge to board edge 8.10 mm
+m2.courtyards,holes,Other parts' courtyards within r 2.45 of the M2 hole,none,PASS,generic M2 courtyard r 2.45,nearest courtyard R20 at 7.275 mm from the centre
+edge.J3,panel,J3: CUI body front (connector edge) relative to the top edge,-0.65 mm (behind the edge),info,SJ1-352XN p2: connector edge 3.5 ahead of the sleeve slot,
+edge.J4,panel,J4: CUI body front (connector edge) relative to the top edge,-0.65 mm (behind the edge),info,SJ1-352XN p2: connector edge 3.5 ahead of the sleeve slot,
+edge.J5,panel,J5: CUI body front (connector edge) relative to the top edge,-0.70 mm (behind the edge),info,SJ1-352XN p2: connector edge 3.5 ahead of the sleeve slot,
+edge.J6,panel,J6: CUI body front (connector edge) relative to the top edge,-0.65 mm (behind the edge),info,SJ1-352XN p2: connector edge 3.5 ahead of the sleeve slot,
+edge.J1,panel,J1: SOFNG body front relative to the top edge,+0.40 mm (beyond the edge),info,"DC-050-T20 p1: front 9.5 ahead of the Ø2.0 peg, 5.0 ahead of the Ø1.6 peg (the two give 60.65 / 60.75)",
+edge.P2,panel,P2: Shouhan shell front relative to the top edge,+0.70 mm (beyond the edge),info,TYPE-C16PIN p1: face 2.60 ahead of the front tabs,
+edge.TAC_SHIFT_L1,panel,TAC_SHIFT_L1: Alps stem front relative to the top edge,+0.28 mm (beyond the edge),info,SKHH Drawing No.15: stem 5.85 ±0.25 ahead of the pins,
+edge.TAC_SHIFT_R1,panel,TAC_SHIFT_R1: Alps stem front relative to the top edge,+0.28 mm (beyond the edge),info,SKHH Drawing No.15: stem 5.85 ±0.25 ahead of the pins,
+edge.SW1,panel,SW1: silk actuator outline (no maker drawing) relative to the top edge,+1.94 mm (beyond the edge),info,footprint silk only: the E-Switch drawing host does not resolve,
+jack.slots,land,J3-J6 plated slots vs CUI terminals and JLCPCB slot rules,"T/R/S 12 x 0.40 x 1.40 (terminal t 0.20, gap 0.20; width below 0.5; L/W 3.50); TN/RN 8 x 0.80 x 1.50 (terminal t 0.40, gap 0.40; width ok; L/W 1.88)",VIOLATION,"CUI SJ1-352XN p2 (5 x 0.8 x 1.5 slots; t 0.20 / 0.40); JLCPCB plated slot >= 0.5 wide, L >= 2 W","12 below the width minimum, 8 below L/W 2 (R5-013, R5-014)"
+j8.pitch,display,J8 header: pin 1 to pin 20,48.260 mm,PASS,NHD p3: P2.54 x 19 = 48.26,
+j8.outline,display,"NHD module outline (82 x 47.5, header centred, row 2.5 from the edge) inside the board","100.00 % inside; module x 131.13-213.13, y 78.80-126.30",PASS,NHD p3 mechanical drawing,module edge to board edge 17.70 mm; FPC tail 2.0 below the far edge
+j8.f_smd,display,Top-side SMD pads under the module,none,PASS,nothing taller than the header gap may sit under the module,
+j8.tht,display,Through-hole parts whose leads come up under the module,C23 C24 SW1,info,lead ends must be trimmed below the module's rear (header height),
+j8.holes,display,Board holes at the module's 4 x Ø2.5 mounting holes (77 x 43),0 of 4,JUDGMENT,NHD p3: 4 x Ø2.50 on 77 x 43,"module positions (210.63,81.05) (210.63,124.05) (133.63,81.05) (133.63,124.05)"
+j8.courtyards,display,Top-side courtyards overlapping the module outline,none,PASS,KiCad courtyards (A only),"nearest: TAC_SWITCH_1 3.95 mm, TAC_SWITCH_2 3.95 mm, MK1 7.45 mm"
+led.LED1.pattern,land,"LED1 land pattern vs Würth p1 (2.8 x 1.0 pads, x ±2.2, rows 1.5 apart)","pads 2.00 x 1.10, x ±2.40, rows 1.70 apart",JUDGMENT,Würth 150505M173300 p1 recommended land pattern,"terminal area on its pad: min 89 %, max 100 %"
+led.LED1.pin1,land,LED1 silk polarity mark is next to pad,1,PASS,Würth p1: polarity mark (cathode) at pin 1,
+led.LED2.pattern,land,"LED2 land pattern vs Würth p1 (2.8 x 1.0 pads, x ±2.2, rows 1.5 apart)","pads 2.00 x 1.10, x ±2.40, rows 1.70 apart",JUDGMENT,Würth 150505M173300 p1 recommended land pattern,"terminal area on its pad: min 89 %, max 100 %"
+led.LED2.pin1,land,LED2 silk polarity mark is next to pad,1,PASS,Würth p1: polarity mark (cathode) at pin 1,
+u1.body_pads,courtyard,U1 real body (onsemi max 6.60 x 8.89) to the nearest pad of another part,0.000 mm (R6.1),JUDGMENT,onsemi H11L1M p10 body; KiCad's F.Fab body is 3.87 x 6.30,pads under the body: R6 (overlap 0.002 mm2); at the 8.13 mm minimum length: 0.262 mm
+u1.body_courtyards,courtyard,Other bottom-side courtyards overlapping U1's real body,R6 (0.12 mm2),JUDGMENT,a courtyard overlap means the bodies may collide or crowd rework,
+courtyard.overlaps,courtyard,Same-side courtyard overlaps (footprint courtyards as drawn),0,PASS,KiCad DRC courtyards_overlap (baseline: 0),
+courtyard.missing,courtyard,Footprints with no courtyard,none,PASS,KiCad library convention: every footprint has one,
+paste.smd_without,paste,SMD pads with no paste,U6.9,info,exposed pads take paste from separate windows,
+paste.orphans,paste,Paste apertures over no copper pad,"F 0, B 0 (of 12 / 266)",PASS,,
+paste.on_tht,paste,Through-hole pads with paste,P2.S1,info,paste on a plated hole runs into it,
+paste.ep_U3,paste,U3 exposed pad 9: paste coverage,"61.6 % (1.829 of 2.967 mm2, 4 windows)",JUDGMENT,"SLOS314B p27 (DGN0008G): exposed pad 9, 100 % printed solder coverage",
+paste.ep_U4,paste,U4 exposed pad 15: paste coverage,"64.9 % (2.716 of 4.183 mm2, 4 windows)",info,no maker stencil archived (Maxim MAX9814 rev3 has none),
+paste.ep_U6,paste,U6 exposed pad 9: paste coverage,"67.7 % (0.975 of 1.440 mm2, 2 windows)",JUDGMENT,"SLVSAT8E p36 (DSG0008A): exposed pad 9, 87 % printed solder coverage",
+paste.u6_holes,paste,U6 thermal holes: share of hole area under B paste; F side tented; B side open,2 x Ø0.25: 100 % under paste; F tented: True; B open: True,JUDGMENT,"SLVSAT8E p35 note 5: vias under paste should be filled, plugged or tented",
+mask.F,mask,F.Mask: copper pads without an opening; openings over no pad or NPTH,1 pads (U6.9); 0 openings,info,pads tented on purpose: thermal vias (U6) only,
+mask.B,mask,B.Mask: copper pads without an opening; openings over no pad or NPTH,0 pads (); 0 openings,info,pads tented on purpose: thermal vias (U6) only,
+silk.F.area,silk,F silk: area inside / outside the outline,50.0 / 0.0 mm2 (board artwork 0.0),info,silk outside the outline is cut away with the waste,
+silk.F.on_pads,silk,F silk inside solder-mask openings (would print on pads),0.000 mm2 over openings; parts whose copper it touches: 0,PASS,JLCPCB pad to silkscreen >= 0.15 mm (the fab clips it),0.000 mm2 more within 0.15 mm of an opening
+silk.B.area,silk,B silk: area inside / outside the outline,9763.1 / 696.0 mm2 (board artwork 10343.2),info,silk outside the outline is cut away with the waste,
+silk.B.on_pads,silk,B silk inside solder-mask openings (would print on pads),399.651 mm2 over openings; parts whose copper it touches: 109,JUDGMENT,JLCPCB pad to silkscreen >= 0.15 mm (the fab clips it),166.306 mm2 more within 0.15 mm of an opening
+silk.F.width,silk,F silk stroke widths (stroked objects by width),"0.120 x50, 0.150 x8",JUDGMENT,JLCPCB legend minimum line width 0.15 mm,50 strokes below 0.15
+silk.B.width,silk,B silk stroke widths (stroked objects by width),"0.100 x1, 0.120 x524, 0.150 x107, 0.300 x3",JUDGMENT,JLCPCB legend minimum line width 0.15 mm,525 strokes below 0.15
+handoff.j6s,handoff,J6 sleeve pad: nearest non-GND copper per layer; nearest other part's pad,F: 3.57 mm to no net; B: 0.75 mm to HEADPHONE_OUT_R; pad J3. at 8.30 mm,info,room to cut J6.S from GND and add 100 nF to GND (R5-028),
+drc.silk_overlap,silk,KiCad DRC silk_overlap,199 (196 involve the board artwork),info,baseline DRC (Pass 0),
+drc.silk_over_copper,silk,KiCad DRC silk_over_copper,199 (199 involve the board artwork),info,baseline DRC (Pass 0),
+drc.silk_edge_clearance,silk,KiCad DRC silk_edge_clearance,43 (24 involve the board artwork),info,baseline DRC (Pass 0),
+drc.courtyards_overlap,courtyard,KiCad DRC courtyards_overlap,0,PASS,baseline DRC (Pass 0),
+handoff.j5_room,handoff,B-side area within 20 mm of J5 free of courtyards and holes (A only),451.9 mm2 free (largest piece 451.9); U3+C6+C7+R22+R23 courtyards 136.4 mm2,info,"R5-032 respin: U3, C6/C7, R22/R23 next to J5","J5 pad centre (165.4, 69.3)"
+stock.J3,land,J3 (Connector_Audio:Jack_3.5mm_CUI_RetroactiveCustom) pads vs KiCad 9.0.9 Jack_3.5mm_CUI_SJ1-3525N_Horizontal (A only),"same geometry: 10 / 10 pads, unmatched 0, copper diff 0.0000 mm2, hole diff 0.0000 mm2",info,archived stock footprint (rev5/datasheets/KiCad_9.0.9_stock_footprints.pretty),same pad numbers
+stock.J4,land,J4 (Connector_Audio:Jack_3.5mm_CUI_RetroactiveCustom) pads vs KiCad 9.0.9 Jack_3.5mm_CUI_SJ1-3525N_Horizontal (A only),"same geometry: 10 / 10 pads, unmatched 0, copper diff 0.0000 mm2, hole diff 0.0000 mm2",info,archived stock footprint (rev5/datasheets/KiCad_9.0.9_stock_footprints.pretty),same pad numbers
+stock.J5,land,J5 (Connector_Audio:Jack_3.5mm_CUI_RetroactiveCustom) pads vs KiCad 9.0.9 Jack_3.5mm_CUI_SJ1-3525N_Horizontal (A only),"same geometry: 10 / 10 pads, unmatched 0, copper diff 0.0000 mm2, hole diff 0.0000 mm2",info,archived stock footprint (rev5/datasheets/KiCad_9.0.9_stock_footprints.pretty),same pad numbers
+stock.J6,land,J6 (Connector_Audio:Jack_3.5mm_CUI_RetroactiveCustom) pads vs KiCad 9.0.9 Jack_3.5mm_CUI_SJ1-3525N_Horizontal (A only),"same geometry: 10 / 10 pads, unmatched 0, copper diff 0.0000 mm2, hole diff 0.0000 mm2",info,archived stock footprint (rev5/datasheets/KiCad_9.0.9_stock_footprints.pretty),same pad numbers
+stock.LED1,land,LED1 (Retroactive_Custom_Parts:LED_RGB_5050-6_Retroactive Pin Out) pads vs KiCad 9.0.9 LED_RGB_5050-6 (A only),"same geometry: 6 / 6 pads, unmatched 0, copper diff 0.0000 mm2, hole diff 0.0000 mm2",info,archived stock footprint (rev5/datasheets/KiCad_9.0.9_stock_footprints.pretty),pad numbers board=stock: 2=6 3=2 4=5 5=3 6=4
+stock.LED2,land,LED2 (Retroactive_Custom_Parts:LED_RGB_5050-6_Retroactive Pin Out) pads vs KiCad 9.0.9 LED_RGB_5050-6 (A only),"same geometry: 6 / 6 pads, unmatched 0, copper diff 0.0000 mm2, hole diff 0.0000 mm2",info,archived stock footprint (rev5/datasheets/KiCad_9.0.9_stock_footprints.pretty),pad numbers board=stock: 2=6 3=2 4=5 5=3 6=4
+stock.REF**,land,REF** (MountingHole:MountingHole_2.2mm_M2) pads vs KiCad 9.0.9 MountingHole_2.2mm_M2 (A only),"same geometry: 1 / 1 pads, unmatched 0, copper diff 0.0000 mm2, hole diff 0.0000 mm2",info,archived stock footprint (rev5/datasheets/KiCad_9.0.9_stock_footprints.pretty),same pad numbers
+silk.F.text_height,silk,F silk texts shorter than 1.0 mm (A only),0,PASS,JLCPCB legend minimum text height 1.0 mm,
+silk.B.text_height,silk,B silk texts shorter than 1.0 mm (A only),0,PASS,JLCPCB legend minimum text height 1.0 mm,
+rev1.outline,outline,rev-1 top-level pcb: outline and SW1 (for F-010),"165.10 x 101.60, concave vertices 0, SW1 anchors 0.4110 mm from the edge",info,"rev-1 F-010: notch, 0.000 mm","SW1 anchors at (124.55,62.76), (129.00,62.76)"

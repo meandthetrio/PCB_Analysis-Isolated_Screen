@@ -1,0 +1,9 @@
+layer,radius,r_mm,nets
+F,iso7380,1.75,none
+F,iso14580,1.9,none
+F,generic,2.2,none
+F,courtyard,2.45,none
+B,iso7380,1.75,GND
+B,iso14580,1.9,GND
+B,generic,2.2,GND
+B,courtyard,2.45,GND

@@ -1,0 +1,8 @@
+ref,board_fpid,stock,pads_board,pads_stock,unmatched,copper_symdiff_max_mm2,hole_symdiff_max_mm2,renumbered
+J3,Connector_Audio:Jack_3.5mm_CUI_RetroactiveCustom,Jack_3.5mm_CUI_SJ1-3525N_Horizontal,10,10,0,0.0,0.0,
+J4,Connector_Audio:Jack_3.5mm_CUI_RetroactiveCustom,Jack_3.5mm_CUI_SJ1-3525N_Horizontal,10,10,0,0.0,0.0,
+J5,Connector_Audio:Jack_3.5mm_CUI_RetroactiveCustom,Jack_3.5mm_CUI_SJ1-3525N_Horizontal,10,10,0,0.0,0.0,
+J6,Connector_Audio:Jack_3.5mm_CUI_RetroactiveCustom,Jack_3.5mm_CUI_SJ1-3525N_Horizontal,10,10,0,0.0,0.0,
+LED1,Retroactive_Custom_Parts:LED_RGB_5050-6_Retroactive Pin Out,LED_RGB_5050-6,6,6,0,0.0,0.0,2=6 3=2 4=5 5=3 6=4
+LED2,Retroactive_Custom_Parts:LED_RGB_5050-6_Retroactive Pin Out,LED_RGB_5050-6,6,6,0,0.0,0.0,2=6 3=2 4=5 5=3 6=4
+REF**,MountingHole:MountingHole_2.2mm_M2,MountingHole_2.2mm_M2,1,1,0,0.0,0.0,

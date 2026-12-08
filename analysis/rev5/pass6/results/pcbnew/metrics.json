@@ -1,0 +1,357 @@
+{
+ "courtyard_missing": [],
+ "courtyard_overlaps": 0,
+ "drc_courtyards_overlap": 0,
+ "drc_silk": {
+  "silk_edge_clearance / footprint silk only": 19,
+  "silk_edge_clearance / involves board artwork": 24,
+  "silk_over_copper / involves board artwork": 199,
+  "silk_overlap / footprint silk only": 3,
+  "silk_overlap / involves board artwork": 196
+ },
+ "drc_silk_total": 441,
+ "edge": {
+  "J1": 0.4,
+  "J3": -0.65,
+  "J4": -0.65,
+  "J5": -0.7,
+  "J6": -0.65,
+  "P2": 0.7,
+  "SW1": 1.94,
+  "TAC_SHIFT_L1": 0.275,
+  "TAC_SHIFT_R1": 0.275
+ },
+ "ep_U3": {
+  "cu": 2.9673,
+  "paste": 1.8287,
+  "ratio": 0.616,
+  "windows": 4
+ },
+ "ep_U4": {
+  "cu": 4.183,
+  "paste": 2.716,
+  "ratio": 0.649,
+  "windows": 4
+ },
+ "ep_U6": {
+  "cu": 1.44,
+  "paste": 0.975,
+  "ratio": 0.677,
+  "windows": 2
+ },
+ "j5_room": {
+  "centre": [
+   165.4,
+   69.3
+  ],
+  "free_mm2": 451.9,
+  "largest_piece_mm2": 451.9,
+  "need_mm2": 136.4,
+  "radius": 20.0
+ },
+ "j6s": {
+  "noncu_B": 0.75,
+  "noncu_F": 3.57,
+  "pad": 8.3
+ },
+ "j8": {
+  "edge_margin": 17.701,
+  "f_courtyards": [],
+  "f_smd_under": [],
+  "inside": 1.0,
+  "module_holes": [
+   [
+    210.63,
+    81.05,
+    0
+   ],
+   [
+    210.63,
+    124.05,
+    0
+   ],
+   [
+    133.63,
+    81.05,
+    0
+   ],
+   [
+    133.63,
+    124.05,
+    0
+   ]
+  ],
+  "rect": [
+   131.128,
+   78.801,
+   213.128,
+   126.301
+  ],
+  "span": 48.26,
+  "tht_under": [
+   "C23",
+   "C24",
+   "SW1"
+  ]
+ },
+ "jack_slots": {
+  "below_ratio": 8,
+  "below_width": 12,
+  "n": 20,
+  "sizes": [
+   "R:0.40x1.40",
+   "RN:0.80x1.50",
+   "S:0.40x1.40",
+   "T:0.40x1.40",
+   "TN:0.80x1.50"
+  ]
+ },
+ "led_LED1": {
+  "col_x": 2.4,
+  "cover_min": 0.889,
+  "mark": "1",
+  "ph": 1.1,
+  "pitch": 1.7,
+  "pw": 2.0
+ },
+ "led_LED2": {
+  "col_x": 2.4,
+  "cover_min": 0.889,
+  "mark": "1",
+  "ph": 1.1,
+  "pitch": 1.7,
+  "pw": 2.0
+ },
+ "m2": {
+  "courtyard": 7.275,
+  "cu_B": 0.2505,
+  "cu_F": 2.25,
+  "d": 2.2,
+  "edge": 8.1,
+  "net_B": "GND",
+  "net_F": "/ENCR_CLICK",
+  "pad": 7.528,
+  "pad_ref": "R20.1",
+  "x": 175.75,
+  "y": 153.5
+ },
+ "mask_B": {
+  "openings": 405,
+  "orphans": 0,
+  "pads_without": []
+ },
+ "mask_F": {
+  "openings": 162,
+  "orphans": 0,
+  "pads_without": [
+   "U6.9"
+  ]
+ },
+ "outline": {
+  "area": 16704.3,
+  "concave": 0,
+  "corner_r": 8.55,
+  "h": 101.6,
+  "vertices": 132,
+  "w": 165.1,
+  "x0": 89.581,
+  "y0": 61.1
+ },
+ "paste_B_apertures": 266,
+ "paste_B_on_tht": [
+  "P2.S1"
+ ],
+ "paste_B_orphans": 0,
+ "paste_F_apertures": 12,
+ "paste_F_on_tht": [],
+ "paste_F_orphans": 0,
+ "rev1_pcb": {
+  "outline": {
+   "area": 16704.3,
+   "concave": 0,
+   "corner_r": 8.55,
+   "h": 101.6,
+   "vertices": 132,
+   "w": 165.1,
+   "x0": 89.581,
+   "y0": 61.1
+  },
+  "sw1_at": "(124.55,62.76), (129.00,62.76)",
+  "sw1_edge": 0.411
+ },
+ "rows": 63,
+ "silk_B": {
+  "board_art_mm2": 10343.16,
+  "inside_mm2": 9763.06,
+  "outside_mm2": 696.04,
+  "over_mask_openings_mm2": 399.651,
+  "refs_with_silk_on_copper": 109,
+  "side": "B",
+  "silk_mm2": 10459.1,
+  "within_0p15_of_openings_mm2": 166.306
+ },
+ "silk_B_refs_on_copper": [
+  "A1",
+  "C1",
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C6",
+  "C7",
+  "C8",
+  "C9",
+  "C10",
+  "C11",
+  "C12",
+  "C13",
+  "C14",
+  "C15",
+  "C16",
+  "C17",
+  "C18",
+  "C19",
+  "C20",
+  "C21",
+  "C22",
+  "C23",
+  "C24",
+  "C25",
+  "C26",
+  "C27",
+  "C28",
+  "C29",
+  "D1",
+  "D2",
+  "D3",
+  "D4",
+  "D5",
+  "ENCL1",
+  "ENCR1",
+  "FB2",
+  "FB3",
+  "FB4",
+  "FB5",
+  "FB6",
+  "J1",
+  "J3",
+  "J4",
+  "J5",
+  "J6",
+  "J8",
+  "L1",
+  "MK1",
+  "P1",
+  "P2",
+  "Q1",
+  "Q2",
+  "Q3",
+  "Q4",
+  "Q5",
+  "Q6",
+  "R1",
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R10",
+  "R11",
+  "R12",
+  "R13",
+  "R14",
+  "R15",
+  "R16",
+  "R17",
+  "R18",
+  "R19",
+  "R20",
+  "R21",
+  "R22",
+  "R23",
+  "R24",
+  "R25",
+  "R26",
+  "R27",
+  "R28",
+  "R29",
+  "R30",
+  "R31",
+  "R32",
+  "R33",
+  "R34",
+  "R35",
+  "R36",
+  "R37",
+  "R38",
+  "R39",
+  "R40",
+  "R41",
+  "SW1",
+  "TAC_SHIFT_L1",
+  "TAC_SHIFT_R1",
+  "TAC_SWITCH_1",
+  "TAC_SWITCH_2",
+  "U1",
+  "U2",
+  "U3",
+  "U4",
+  "U6"
+ ],
+ "silk_B_small_text": 0,
+ "silk_B_widths": {
+  "0.100": 1,
+  "0.120": 524,
+  "0.150": 107,
+  "0.300": 3
+ },
+ "silk_F": {
+  "board_art_mm2": 0.0,
+  "inside_mm2": 50.02,
+  "outside_mm2": 0.0,
+  "over_mask_openings_mm2": 0.0,
+  "refs_with_silk_on_copper": 0,
+  "side": "F",
+  "silk_mm2": 50.02,
+  "within_0p15_of_openings_mm2": 0.0
+ },
+ "silk_F_refs_on_copper": [],
+ "silk_F_small_text": 0,
+ "silk_F_widths": {
+  "0.120": 50,
+  "0.150": 8
+ },
+ "smd_without_paste": [
+  "U6.9"
+ ],
+ "sw1_edge": 0.411,
+ "u1_body": {
+  "courtyards": [
+   "R6:0.12"
+  ],
+  "nearest": 0.0,
+  "nearest_at_min_length": 0.262,
+  "nearest_pad": "R6.1",
+  "pad_overlap_mm2": 0.0016,
+  "under": [
+   "R6"
+  ]
+ },
+ "u6_holes": {
+  "d": 0.25,
+  "n": 2,
+  "open_B": true,
+  "tented_F": true,
+  "under_paste": 1.0
+ },
+ "verdicts": {
+  "JUDGMENT": 11,
+  "PASS": 16,
+  "PASS (no notch)": 1,
+  "VIOLATION": 1,
+  "info": 34
+ }
+}

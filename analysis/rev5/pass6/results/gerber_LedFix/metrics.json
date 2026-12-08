@@ -1,0 +1,23 @@
+{
+ "build_stats": {},
+ "edge_segments": 132,
+ "outline": {
+  "area": 16704.3,
+  "concave": 0,
+  "corner_r": 8.55,
+  "h": 101.6,
+  "vertices": 132,
+  "w": 165.1,
+  "x0": 89.581,
+  "y0": 61.1
+ },
+ "pads_total": 333,
+ "rows": 4,
+ "sw1_at": "(124.55,62.76), (129.00,62.76)",
+ "sw1_edge": 0.4105,
+ "verdicts": {
+  "PASS": 1,
+  "PASS (no notch)": 1,
+  "info": 2
+ }
+}

@@ -1,0 +1,3 @@
+side,silk_mm2,inside_mm2,outside_mm2,over_mask_openings_mm2,within_0p15_of_openings_mm2,board_art_mm2,refs_with_silk_on_copper
+F,50.05,50.05,0.0,0.0,0.0,15.15,0
+B,10474.86,9775.77,699.09,412.165,171.384,10397.87,110

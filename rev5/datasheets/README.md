@@ -29,6 +29,10 @@ input: `rev5/`'s design files are listed in `../README.md`.
 | `MIDI_org_TRS_Type_A_B_article.html` | midi.org, "Updated: How to make your own 3.5 mm mini stereo TRS-to-MIDI 5-pin DIN cables" | fetched 2026-12-07, https://midi.org/updated-how-to-make-your-own-3-5mm-mini-stereo-trs-to-midi-5-pin-din-cables (RP-054 itself is members-only and was not read) | — | J3/J6: TRS Type A mapping, tip = DIN pin 5, ring = pin 4, sleeve = pin 2 (Pass 5) |
 | `ST_AN4879_rev13.pdf` | ST AN4879 "Introduction to USB hardware and PCB guidelines using STM32 MCUs", rev. 13 | fetched 2026-12-07, https://www.st.com/resource/en/application_note/an4879-introduction-to-usb-hardware-and-pcb-guidelines-using-stm32-mcus-stmicroelectronics.pdf | — | U2/P2: ESD protection placed as close as possible to the USB connector (p14–p16). This revision has no FS trace-routing rules (Pass 5) |
 | `USB_Type-C_Spec_R2.0_excerpt_p1_p236.pdf` | USB Type-C Cable and Connector Specification R2.0 (August 2019), pages 1 and 236 only | fetched 2026-12-07, https://www.usb.org/sites/default/files/USB%20Type-C%20Spec%20R2.0%20-%20August%202019.pdf (full file 373 pages, sha256 87d15160bf8bd25129b27e0b7c5e261ed0b1806b3b0d3a7b5d8b1eb783dc9981; excerpted to keep the repository small) | 2019-08 | R16/R17: sink Rd = 5.1 kΩ ±20 % (±10 % when used to detect source current), Table 4-25 (spec p236 = excerpt p2) (Pass 5) |
+| `SameSky_CUI_SJ1-352XN.pdf` | Same Sky (formerly CUI Devices) SJ1-352XN series 3.5 mm jack, 4 pp | fetched 2026-12-08, https://www.cuidevices.com/product/resource/pdf/sj1-352xn.pdf | dated 09/12/2024 | J3–J6: terminal thickness (sleeve/tip/ring 0.20, switches 0.40) and recommended 0.8 × 1.5 slots (p2) (R5-013, R5-014, Pass 6) |
+| `Alps_SKHH_catalogue_TA01.pdf` | Alps Alpine SKHH series tact switch catalogue (TA01), 8 pp | fetched 2026-12-08, https://tech.alpsalpine.com/cms.media/product_catalog_ta_01_skhh_en_bf15276fa8.pdf (linked from https://tech.alpsalpine.com/e/products/detail/SKHHLUA010/) | — | TAC_SHIFT_L1/R1: Drawing No.15, pin and peg holes, stem 5.85 ± 0.25 ahead of the pins (p8) (R5-037, Pass 6) |
+| `JLCPCB_capabilities_2026-12-08.html`, `.txt` | JLCPCB rigid PCB capabilities page, as served and as text | fetched 2026-12-08, https://jlcpcb.com/capabilities/pcb-capabilities | 2026-12-08 | Plated slot ≥ 0.5 mm wide and ≥ 2 × its width long, slot tolerance +0.13/−0.08; legend line ≥ 0.15 mm, text ≥ 1.0 mm, pad to silk 0.15 mm; copper to routed edge ≥ 0.2 mm; solder mask ink ≥ 10 µm (Pass 6) |
+| `KiCad_9.0.9_stock_footprints.pretty/` | Six KiCad 9.0.9 stock footprints: `Jack_3.5mm_CUI_SJ1-3525N_Horizontal`, `LED_RGB_5050-6`, `MountingHole_2.2mm_M2` and its `_DIN965`, `_ISO14580`, `_ISO7380` variants | copied 2026-12-08 from the Ubuntu package kicad-footprints 9.0.9~ubuntu24.04.1 (`/usr/share/kicad/footprints`, installed by `tools/kicad_env_setup.sh`); KiCad library licence, CC-BY-SA 4.0 with the KiCad library exception (kicad.org/libraries/license) | — | Reference geometry: the board's J3–J6, LED1/LED2 and `REF**` footprints compared pad for pad; M2 screw-head radii (R5-013, R5-033, R5-038, Pass 6) |
 
 The user also supplied a Cree CLQ6A-FKW datasheet and STEP model on
 2026-12-07. It is not the fitted part and no finding cites it, so it is not
@@ -57,4 +61,14 @@ a1670586320e88a60723145e4833723157dfa29ce3fb807954d0b4c0df3fbd0a  MIDI_CA-033_El
 35cc289ebbf9f53ed176bcb16e7bb73da2daf58c81ba046ff9d828c156d9cdca  MIDI_org_TRS_Type_A_B_article.html
 a5fd13b823bcc1d60c118f5320aef16bc332fccdd9b8bc3f898c6096d2251959  ST_AN4879_rev13.pdf
 fcea358359c5692f42a94ace70fdece87d52404afbcb608e1707bdd7c85e73dc  USB_Type-C_Spec_R2.0_excerpt_p1_p236.pdf
+2da3b72add7e70922b71c10c82c07aee9adb6f09b22d3838e1fabe22f142134f  SameSky_CUI_SJ1-352XN.pdf
+12ea2b53b77baefa45a6a542f2ceb8841bb2d482acc4ce47f96288babdaa49b1  Alps_SKHH_catalogue_TA01.pdf
+4c5de5bffa6e8d454b1699669fdc4c87b8ae7c31b0a530c022cba69d23e08469  JLCPCB_capabilities_2026-12-08.html
+935dab7f84c905a66026d680df096f413ba900e11ce38e00fca8a930b8ec1305  JLCPCB_capabilities_2026-12-08.txt
+e8c0037b1c051c52d4001bc32161147bce27fd0b426b570e7a432ef9ac33fc32  KiCad_9.0.9_stock_footprints.pretty/Jack_3.5mm_CUI_SJ1-3525N_Horizontal.kicad_mod
+743ec966fd5674b29a1c740bfe750cbc60334e6efd935203f1eeb3219872a8c4  KiCad_9.0.9_stock_footprints.pretty/LED_RGB_5050-6.kicad_mod
+3ac1576b6ab02080ac7c2c716030f13550ab602a7a0f61ae0c461ead5263ecc7  KiCad_9.0.9_stock_footprints.pretty/MountingHole_2.2mm_M2.kicad_mod
+c5fc32998f47b970155eb6a727af36f88acb673be756f0823fb4212a1673fe60  KiCad_9.0.9_stock_footprints.pretty/MountingHole_2.2mm_M2_DIN965.kicad_mod
+91f1819455534ccb30e140f459842e455426f8654868fa63b5ecd9b47b05c4b4  KiCad_9.0.9_stock_footprints.pretty/MountingHole_2.2mm_M2_ISO14580.kicad_mod
+4206aa4daf97685f16590d7ba6e2acfd46780ad149a5b6d6c354079db832c6d2  KiCad_9.0.9_stock_footprints.pretty/MountingHole_2.2mm_M2_ISO7380.kicad_mod
 ```

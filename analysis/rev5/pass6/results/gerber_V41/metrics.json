@@ -1,0 +1,309 @@
+{
+ "build_stats": {},
+ "edge": {
+  "J1": 0.4,
+  "J3": -0.65,
+  "J4": -0.65,
+  "J5": -0.7,
+  "J6": -0.65,
+  "P2": 0.7,
+  "SW1": 1.94,
+  "TAC_SHIFT_L1": 0.775,
+  "TAC_SHIFT_R1": 1.025
+ },
+ "edge_segments": 132,
+ "ep_U3": {
+  "cu": 2.9673,
+  "paste": 1.8299,
+  "ratio": 0.617,
+  "windows": 4
+ },
+ "ep_U4": {
+  "cu": 4.183,
+  "paste": 2.716,
+  "ratio": 0.649,
+  "windows": 4
+ },
+ "ep_U6": {
+  "cu": 1.44,
+  "paste": 0.975,
+  "ratio": 0.677,
+  "windows": 2
+ },
+ "j6s": {
+  "noncu_B": 3.571,
+  "noncu_F": 0.5,
+  "pad": 8.3
+ },
+ "j8": {
+  "edge_margin": 17.701,
+  "f_smd_under": [],
+  "inside": 1.0,
+  "module_holes": [
+   [
+    210.63,
+    81.05,
+    0
+   ],
+   [
+    210.63,
+    124.05,
+    0
+   ],
+   [
+    133.63,
+    81.05,
+    0
+   ],
+   [
+    133.63,
+    124.05,
+    0
+   ]
+  ],
+  "rect": [
+   131.128,
+   78.801,
+   213.128,
+   126.301
+  ],
+  "span": 48.26,
+  "tht_under": [
+   "C23",
+   "C24",
+   "SW1"
+  ]
+ },
+ "jack_slots": {
+  "below_ratio": 8,
+  "below_width": 12,
+  "n": 20,
+  "sizes": [
+   "R:0.40x1.40",
+   "RN:0.80x1.50",
+   "S:0.40x1.40",
+   "T:0.40x1.40",
+   "TN:0.80x1.50"
+  ]
+ },
+ "led_LED1": {
+  "col_x": 2.4,
+  "cover_min": 0.889,
+  "mark": "1",
+  "ph": 1.1,
+  "pitch": 1.7,
+  "pw": 2.0
+ },
+ "led_LED2": {
+  "col_x": 2.4,
+  "cover_min": 0.889,
+  "mark": "1",
+  "ph": 1.1,
+  "pitch": 1.7,
+  "pw": 2.0
+ },
+ "mask_B": {
+  "openings": 418,
+  "orphans": 0,
+  "pads_without": []
+ },
+ "mask_F": {
+  "openings": 177,
+  "orphans": 0,
+  "pads_without": [
+   "U6.9"
+  ]
+ },
+ "n_vias": 253,
+ "outline": {
+  "area": 16704.3,
+  "concave": 0,
+  "corner_r": 8.55,
+  "h": 101.6,
+  "vertices": 132,
+  "w": 165.1,
+  "x0": 89.581,
+  "y0": 61.1
+ },
+ "pads_total": 433,
+ "paste_B_apertures": 264,
+ "paste_B_on_tht": [
+  "P2.S1"
+ ],
+ "paste_B_orphans": 0,
+ "paste_F_apertures": 12,
+ "paste_F_on_tht": [],
+ "paste_F_orphans": 0,
+ "rows": 43,
+ "silk_B": {
+  "board_art_mm2": 10397.87,
+  "inside_mm2": 9775.77,
+  "outside_mm2": 699.09,
+  "over_mask_openings_mm2": 412.165,
+  "refs_with_silk_on_copper": 110,
+  "side": "B",
+  "silk_mm2": 10474.86,
+  "within_0p15_of_openings_mm2": 171.384
+ },
+ "silk_B_refs_on_copper": [
+  "A1",
+  "C1",
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C6",
+  "C7",
+  "C8",
+  "C9",
+  "C10",
+  "C11",
+  "C12",
+  "C13",
+  "C14",
+  "C15",
+  "C16",
+  "C17",
+  "C18",
+  "C19",
+  "C20",
+  "C21",
+  "C22",
+  "C23",
+  "C24",
+  "C25",
+  "C26",
+  "C27",
+  "C28",
+  "D1",
+  "D2",
+  "D3",
+  "D4",
+  "D5",
+  "ENCL1",
+  "ENCR1",
+  "FB2",
+  "FB3",
+  "FB4",
+  "FB5",
+  "FB6",
+  "Headphones1",
+  "J1",
+  "J3",
+  "J4",
+  "J5",
+  "J6",
+  "J7",
+  "J8",
+  "L1",
+  "MK1",
+  "P1",
+  "P2",
+  "Q1",
+  "Q2",
+  "Q3",
+  "Q4",
+  "Q5",
+  "Q6",
+  "R1",
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "R10",
+  "R11",
+  "R12",
+  "R13",
+  "R14",
+  "R15",
+  "R16",
+  "R17",
+  "R18",
+  "R19",
+  "R20",
+  "R21",
+  "R22",
+  "R23",
+  "R24",
+  "R25",
+  "R26",
+  "R27",
+  "R28",
+  "R29",
+  "R30",
+  "R31",
+  "R32",
+  "R33",
+  "R34",
+  "R35",
+  "R36",
+  "R37",
+  "R38",
+  "R39",
+  "R40",
+  "R41",
+  "SW1",
+  "TAC_SHIFT_L1",
+  "TAC_SHIFT_R1",
+  "TAC_SWITCH_1",
+  "TAC_SWITCH_2",
+  "U1",
+  "U2",
+  "U3",
+  "U4",
+  "U6"
+ ],
+ "silk_B_widths": {
+  "0.100": 4,
+  "0.120": 576,
+  "0.150": 3535,
+  "0.300": 245
+ },
+ "silk_F": {
+  "board_art_mm2": 15.15,
+  "inside_mm2": 50.05,
+  "outside_mm2": 0.0,
+  "over_mask_openings_mm2": 0.0,
+  "refs_with_silk_on_copper": 0,
+  "side": "F",
+  "silk_mm2": 50.05,
+  "within_0p15_of_openings_mm2": 0.0
+ },
+ "silk_F_refs_on_copper": [],
+ "silk_F_widths": {
+  "0.120": 59,
+  "0.150": 313
+ },
+ "smd_without_paste": [
+  "U6.9"
+ ],
+ "sw1_edge": 0.4105,
+ "u1_body": {
+  "nearest": 0.0,
+  "nearest_at_min_length": 0.261,
+  "nearest_pad": "R6.1",
+  "pad_overlap_mm2": 0.0017,
+  "under": [
+   "R6"
+  ]
+ },
+ "u6_holes": {
+  "d": 0.25,
+  "n": 2,
+  "open_B": true,
+  "tented_F": true,
+  "under_paste": 1.0
+ },
+ "verdicts": {
+  "JUDGMENT": 10,
+  "PASS": 8,
+  "PASS (no notch)": 1,
+  "VIOLATION": 1,
+  "info": 22,
+  "n/a": 1
+ }
+}

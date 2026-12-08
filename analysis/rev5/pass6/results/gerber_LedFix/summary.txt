@@ -1,0 +1,5 @@
+Pass 6 method B (Gerbers): Manifold_Gerb_LedFix
+[info] outline.size: 165.10 x 101.60 mm, area 16704.3 mm2 (top edge y = 61.100)
+[PASS (no notch)] outline.notch: 0
+[PASS] sw1.edge: 0.4105 mm (anchor centres (124.55,62.76), (129.00,62.76))
+[info] build.pads: 333; every hole matched

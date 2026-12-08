@@ -1,0 +1,21 @@
+ref,pad,cui_terminal,terminal_t,slot_w,slot_l,w_minus_t,l_over_w,jlc_width_ok,jlc_ratio_ok,cui_slot
+J3,R,3 ring,0.2,0.4,1.4,0.2,3.5,False,True,0.8 x 1.5
+J3,RN,11 ring switch,0.4,0.8,1.5,0.4,1.875,True,False,0.8 x 1.5
+J3,S,1 sleeve,0.2,0.4,1.4,0.2,3.5,False,True,0.8 x 1.5
+J3,T,2 tip,0.2,0.4,1.4,0.2,3.5,False,True,0.8 x 1.5
+J3,TN,10 tip switch,0.4,0.8,1.5,0.4,1.875,True,False,0.8 x 1.5
+J4,R,3 ring,0.2,0.4,1.4,0.2,3.5,False,True,0.8 x 1.5
+J4,RN,11 ring switch,0.4,0.8,1.5,0.4,1.875,True,False,0.8 x 1.5
+J4,S,1 sleeve,0.2,0.4,1.4,0.2,3.5,False,True,0.8 x 1.5
+J4,T,2 tip,0.2,0.4,1.4,0.2,3.5,False,True,0.8 x 1.5
+J4,TN,10 tip switch,0.4,0.8,1.5,0.4,1.875,True,False,0.8 x 1.5
+J5,R,3 ring,0.2,0.4,1.4,0.2,3.5,False,True,0.8 x 1.5
+J5,RN,11 ring switch,0.4,0.8,1.5,0.4,1.875,True,False,0.8 x 1.5
+J5,S,1 sleeve,0.2,0.4,1.4,0.2,3.5,False,True,0.8 x 1.5
+J5,T,2 tip,0.2,0.4,1.4,0.2,3.5,False,True,0.8 x 1.5
+J5,TN,10 tip switch,0.4,0.8,1.5,0.4,1.875,True,False,0.8 x 1.5
+J6,R,3 ring,0.2,0.4,1.4,0.2,3.5,False,True,0.8 x 1.5
+J6,RN,11 ring switch,0.4,0.8,1.5,0.4,1.875,True,False,0.8 x 1.5
+J6,S,1 sleeve,0.2,0.4,1.4,0.2,3.5,False,True,0.8 x 1.5
+J6,T,2 tip,0.2,0.4,1.4,0.2,3.5,False,True,0.8 x 1.5
+J6,TN,10 tip switch,0.4,0.8,1.5,0.4,1.875,True,False,0.8 x 1.5

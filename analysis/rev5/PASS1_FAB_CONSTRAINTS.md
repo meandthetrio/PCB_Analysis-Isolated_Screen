@@ -71,7 +71,7 @@ At ±20%, a neck can come out at 0.08 mm. Widen where the neighbours allow (JUDG
 - The `hole_clearance` rules did not report P2's 0.1946 mm NPTH-to-pad gap, so hole-to-copper results rest on B and C, which agree.
 - DRC reports one of the two U6.9 thermal holes; B and C measure both at 0.175.
 
-**Handoff to Pass 6: the M2 hole.** The new M2 mounting hole (`REF**`, 2.2 mm NPTH, R5-008) has the GND pour 0.25 mm from its edge on both layers. That meets JLCPCB's limits, but a screw head or standoff will bear on solder mask over GND copper. Pass 6 decides whether that is intended (chassis ground) or wants a keepout.
+**Handoff to Pass 6: the M2 hole.** The new M2 mounting hole (`REF**`, 2.2 mm NPTH, R5-008) has the GND pour 0.25 mm from its edge ~~on both layers~~ on B only *(corrected in Pass 6: on F the nearest copper is 2.25 mm from the hole edge, R5-038)*. That meets JLCPCB's limits, but a screw head or standoff will bear on solder mask over GND copper. Pass 6 decides whether that is intended (chassis ground) or wants a keepout.
 
 **F-005 (board rules 0.0).** Still present (R5-018): Rev5's `.kicad_pro` keeps `min_track_width` and `min_clearance` at 0.0, so Trey's DRC can't see fab limits. Fix: use `pass1/jlcpcb_2layer_1oz.kicad_dru` plus the board minimums set in `run_jlc_drc.sh`. On Rev5 that rule set reports exactly these, besides the known silk and library noise:
 - MK1 ×2 and U6.9 annular ring;

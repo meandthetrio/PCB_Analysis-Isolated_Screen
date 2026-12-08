@@ -1,0 +1,5 @@
+key,group,item,measured,verdict,rule,extra
+outline.size,outline,Board outline bounding box,"165.10 x 101.60 mm, area 16704.3 mm2",info,,top edge y = 61.100
+outline.notch,outline,Concave vertices (a notch needs at least two),0,PASS (no notch),rev-1 F-010 said SW1 sits in an Edge.Cuts notch,
+sw1.edge,outline,SW1 anchor pads to the board edge,0.4105 mm,PASS,JLCPCB copper to routed edge >= 0.20 mm,"anchor centres (124.55,62.76), (129.00,62.76)"
+build.pads,build,Pad instances built from copper X2 + drill (method B),333; every hole matched,info,pth_without_pad / pth_pad_mismatch / npth_no_mask_owner should be 0,
