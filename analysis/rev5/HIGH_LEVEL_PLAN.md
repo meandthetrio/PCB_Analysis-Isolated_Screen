@@ -92,3 +92,9 @@ Governed by `../SOURCE_OF_TRUTH.md` (§8 for Rev5). Same pass structure as the r
 - [x] Verification sweep: 0 `plausible` findings (all 38 confirmed); the last open carry-forward row (F-015/F-017) closed with an independent check (input sha256 6/6; vias 249 by pcbnew, drill file and Gerber via pads); all six `run_passN.sh` re-run and reproduce the committed evidence (only KiCad's DRC timestamp differs); every cited JLCPCB limit unchanged in the 2026-12-08 capture
 - [x] Ranked report (Tier 1: R5-003, R5-028, R5-019/R5-009, R5-013/R5-014), firmware list, V6 change list by where the change is made, and the four open questions (Q-R5-3, Q-R5-4/8, Q-R5-10a, Q-R5-7)
 - **Deliverable:** ✅ `FINAL_REPORT.md`
+- **Update 2026-12-08 (user answers):**
+  - Encoder supplied (Alpha RE111F, Tayda A-6331): R5-014's encoder tabs are now covered (`pass6/encoder_tabs.py`); fix is slot 1.5 × 3.0 in a 2.0 × 3.6 pad.
+  - LEDs are hand-soldered by Trey (Q-R5-3): R5-009 → JUDGMENT, and R5-019 moves out of Tier 1.
+  - V4.1 order history is not known (Q-R5-4/8).
+  - The adapter reading is still unknown (Q-R5-7): R5-021 is now stated against the plug voltage (`pass2/adapter_sweep.py`; UNI-ROYAL datasheet archived).
+  - Pass 2 and Pass 6 were re-run with 0 disagreements.

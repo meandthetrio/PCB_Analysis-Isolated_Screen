@@ -1,0 +1,11 @@
+item,board,RE111F-41 drawing,note
+A-C-B pitch,2.5,2.5,
+A-C-B hole,1.0,1.0 +0.2/-0,
+switch pins from A-C-B row,14.5,14.5,7.5 + 7
+switch pin pitch,5.0,5.0,
+tab line from A-C-B row,7.5,7.5,
+tab centres apart,11.2,11.6,13.4 - 1.8
+tab hole along the tab line,1.5,1.8,
+tab hole across,2.8,2.1,tab 2.0 wide (side view)
+tab hole L/W,1.87,1.17,JLCPCB >= 2
+hole span from encoder axis,4.85-6.35,4.90-6.70,

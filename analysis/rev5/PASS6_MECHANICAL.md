@@ -143,7 +143,7 @@ CUI's own 0.8 × 1.5 is itself 1.88 (L/W).
 
 The jacks are hand-fitted and not in the BOM, so this assumes the SJ1-3525N the footprint names (Q-R5-10 a).
 
-The encoder tabs in R5-014 (1.5 × 2.8, ENCL1/ENCR1) need the Alps encoder's drawing, which is not archived. Pass 6 doesn't cover them.
+~~The encoder tabs in R5-014 (1.5 × 2.8, ENCL1/ENCR1) need the Alps encoder's drawing, which is not archived. Pass 6 doesn't cover them.~~ *Covered after the pass: see "Encoder tabs" at the end.*
 
 ### J8 display module (Newhaven p3) → R5-034
 
@@ -290,7 +290,7 @@ This matches Pass 0's position-file diff (R5-012) from independent data.
 - **Final report:**
   - V6 fixes: jack slots (S/T/R 0.5 × 1.5, TN/RN 0.8 × 1.7, revised after Q-R5-10 a); Würth LED pattern; display standoff holes; U3/U6 paste per TI and U6's vias plugged or moved out of the paste; the "subtract soldermask from silkscreen" plot option; U1 land (R5-025). M2: no change needed with a plastic brace and the screw from F (answer below); a B.Cu keepout only if metal will sit on B.
   - Firmware list unchanged.
-- **Not covered:** ENCL1/ENCR1 tab slots (R5-014) need the encoder drawing. SW1's actuator vs the edge needs E-Switch's drawing (host unreachable).
+- **Not covered:** ~~ENCL1/ENCR1 tab slots (R5-014) need the encoder drawing.~~ (covered below, 2026-12-08) SW1's actuator vs the edge needs E-Switch's drawing (host unreachable).
 
 ## Questions
 
@@ -321,3 +321,27 @@ This matches Pass 0's position-file diff (R5-012) from independent data.
 - **(d) "i dont know but the boards worked".**
   - V4.1 has the same artwork, and it did not stop assembly or function there. That is a report, not an inspection.
   - R5-036 is lowered to JUDGMENT (low). The plot-setting fix still costs nothing.
+
+## Encoder tabs (added 2026-12-08) → R5-014
+
+The user supplied the encoder: "This is the encoder we are using". It is Tayda A-6331, "ROTARY ENCODER 11mm 20 Detents D shaft With Switch Vertical", ALPHA, 6.00 mm D shaft. With it came the Taiwan Alpha RE111F datasheet, archived as `rev5/datasheets/Alpha_RE111F_encoder_Tayda_A-6328.pdf`. Script: `pass6/encoder_tabs.py`, method A, run by `run_pass6.sh`. Results: `pass6/results/pcbnew/encoder_footprint.csv`, `encoder_vs_datasheet.csv` and `encoder_tab_fix.csv`. The slots themselves were measured by two methods in Pass 1.
+
+- **Footprint.** ENCL1/ENCR1 are KiCad 9.0.9's stock `RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm` pad for pad. Two things differ: S1/S2 are numbered the other way round, and the switch pads are 1.5 mm instead of 2.0.
+- **Against RE111F-41's P.C.B. mounting detail (p4):**
+
+| Item | Board | RE111F-41 |
+|---|---|---|
+| A-C-B pitch / hole | 2.5 / Ø1.0 | 2.5 / Ø1 +0.2/−0 |
+| Switch pins | 5 apart, 14.5 from A-C-B | 5 apart, 7.5 + 7 |
+| Tab line from A-C-B | 7.5 | 7.5 |
+| Tab centres | 11.2 | 11.6 (13.4 − 1.8) |
+| Tab hole (along × across the tab line) | 1.5 × 2.8, L/W 1.87 | 1.8 × 2.1, L/W 1.17 |
+| Hole span from the shaft axis | 4.85–6.35 | 4.90–6.70 |
+
+- **Fit.** The pins match exactly; the tab holes don't. This is the encoder in use, and the V4.1 boards, which have the same slots, worked (Q-R5-10 d), so the tab goes into the board's 1.5 mm width. -41 is the closer of Alpha's two vertical-with-switch drawings: -D1's tab holes are 1.8 × 2.6 at 9.3 mm centres (p5). Alpha's own hole is further from JLCPCB's 2 × rule than the board's, so copying Alpha doesn't help.
+- **Enlarge-only fix:**
+  - Slot 1.5 × 3.0 (L/W 2.0). The tab is 2.0 wide in the side view (p4), so that leaves 1.0 mm of play along the slot.
+  - Pad 2.0 × 3.6, up from 2.0 × 3.2: ring 0.25 at the sides and 0.30 at the ends. In the 3.2 mm pad, a 3.0 slot would leave only 0.10.
+  - With the larger pad, clearance to every track, via and pad on both layers is ≥ 0.80 mm; the nearest is /+3V3_D on B at ENCR1.
+  - From the 3.0 slot to the nearest track it is ≥ 1.10 mm. The tabs have no net, so the GND pour refills around them.
+
