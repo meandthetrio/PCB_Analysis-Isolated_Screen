@@ -1,0 +1,9 @@
+F_Cu     area A  10867.71 B  10866.93 mm2; differing pieces   7 (  1.72 mm2): C4_U3 0.70, J6.S 1.01; outside the windows: 0
+B_Cu     area A  13786.64 B  13784.70 mm2; differing pieces  15 (  7.29 mm2): C4_U3 6.53, J6.S 0.76; outside the windows: 0
+F_Mask   area A    395.16 B    395.16 mm2; differing pieces   0 (  0.00 mm2): ; outside the windows: 0
+B_Mask   area A    688.83 B    688.83 mm2; differing pieces   0 (  0.00 mm2): ; outside the windows: 0
+F_Paste  area A     26.40 B     26.40 mm2; differing pieces   0 (  0.00 mm2): ; outside the windows: 0
+B_Paste  area A    323.94 B    323.94 mm2; differing pieces   0 (  0.00 mm2): ; outside the windows: 0
+PTH      holes A 376 B 376; only in one set 2; outside the windows: 0
+NPTH     holes A 25 B 25; only in one set 0; outside the windows: 0
+RESULT: every difference is inside the windows

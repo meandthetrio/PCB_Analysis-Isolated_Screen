@@ -1,0 +1,46 @@
+# Pass 3 method B: rev5/ManifoldGerbs_V5_2026-12-08
+objects: F.Cu 828, B.Cu 1279; plated holes 376
+copper islands: F.Cu 206, B.Cu 270
+connected copper pieces (both layers): 128
+
+## Intent = x2: 100 nets with pins; opens 0, shorts 0
+
+## Intent = sch: 100 nets with pins; opens 1, shorts 0
+    OPEN GND: piece with 85 pads: A1.20 A1.40 C1.2 C10.1 C13.1 C14.2 C15.2 C16.2 C17.2 C18.2 ...
+    OPEN GND: piece with 1 pads: J6.S
+## Pad net attribute vs schematic: 24 differences
+    ('ENCL1.MP', 'N/C', None)
+    ('ENCR1.MP', 'N/C', None)
+    ('J1.3', 'N/C', None)
+    ('J3.RN', 'N/C', None)
+    ('J3.TN', 'N/C', None)
+    ('J4.RN', 'N/C', None)
+    ('J4.TN', 'N/C', None)
+    ('J5.RN', 'N/C', None)
+    ('J5.TN', 'N/C', None)
+    ('J6.RN', 'N/C', None)
+    ('J6.S', 'N/C', 'GND')
+    ('J6.TN', 'N/C', None)
+    ('P2.A10', None, 'unconnected-(P2-RX2--PadA10)')
+    ('P2.A11', None, 'unconnected-(P2-RX2+-PadA11)')
+    ('P2.A2', None, 'unconnected-(P2-TX1+-PadA2)')
+    ('P2.A3', None, 'unconnected-(P2-TX1--PadA3)')
+    ('P2.B10', None, 'unconnected-(P2-RX1--PadB10)')
+    ('P2.B11', None, 'unconnected-(P2-RX1+-PadB11)')
+    ('P2.B2', None, 'unconnected-(P2-TX2+-PadB2)')
+    ('P2.B3', None, 'unconnected-(P2-TX2--PadB3)')
+    ('SW1.', 'N/C', None)
+    ('SW1.3', 'N/C', None)
+    ('TAC_SHIFT_L1.', 'N/C', None)
+    ('TAC_SHIFT_R1.', 'N/C', None)
+
+## Pads with no net (N/C): 16: ENCL1.MP ENCR1.MP J1.3 J3.RN J3.TN J4.RN J4.TN J5.RN J5.TN J6.RN J6.S J6.TN SW1. SW1.3 TAC_SHIFT_L1. TAC_SHIFT_R1.; any sharing copper with a net: []
+
+## Copper pieces with no pad: 0
+
+## GND copper falls into 1 piece(s)
+    piece 2: 85 pads; pour regions 16 (22152.02 mm2); bbox 90.08, 61.60, 254.18, 162.20
+
+## Via flashes: 249; touching nothing else on one layer: 2
+    /LED_2_B at (168.534, 145.743): other objects on F 0, on B 8
+    /LED_2_R at (167.75, 145.9): other objects on F 0, on B 7

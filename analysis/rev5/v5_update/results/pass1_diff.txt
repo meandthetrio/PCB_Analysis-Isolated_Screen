@@ -1,0 +1,63 @@
+# pass1_gerber_verify.py, V5 -> update: every CSV, rows sorted (ties between equal
+# distances can name a different, equally near neighbour; those rows are not changes)
+## annular_rings.csv
+215c215
+< "via Net-(C2-Pad2) @(210.750,152.250)",Net-(C2-Pad2),0.3,0.3,F.Cu,0.15
+---
+> "via Net-(C2-Pad2) @(210.500,152.250)",Net-(C2-Pad2),0.3,0.3,F.Cu,0.15
+325c325
+< J6.S,GND,0.4,1.4,F.Cu,0.3999
+---
+> J6.S,,0.4,1.4,F.Cu,0.3999
+## copper_to_edge.csv
+191d190
+< B.Cu,pad,GND,J6.S,3.55
+267a267
+> B.Cu,pad,N/C,J6.S,3.55
+949c949,952
+< B.Cu,track,Net-(U3-BYPASS),track 0.20mm B.Cu,4.86
+---
+> B.Cu,track,Net-(U3-BYPASS),track 0.30mm B.Cu,4.745
+> B.Cu,track,Net-(U3-BYPASS),track 0.30mm B.Cu,5.705
+> B.Cu,track,Net-(U3-BYPASS),track 0.30mm B.Cu,7.05
+> B.Cu,track,Net-(U3-BYPASS),track 0.30mm B.Cu,7.575
+1238c1241
+< B.Cu,via,Net-(C2-Pad2),"via @(210.750,152.250)",10.15
+---
+> B.Cu,via,Net-(C2-Pad2),"via @(210.500,152.250)",10.15
+1276d1278
+< B.Cu,zone,GND,zone GND B.Cu,5.5863
+1358d1359
+< F.Cu,pad,GND,J6.S,3.55
+1395a1397
+> F.Cu,pad,N/C,J6.S,3.55
+2059c2061
+< F.Cu,via,Net-(C2-Pad2),"via @(210.750,152.250)",10.15
+---
+> F.Cu,via,Net-(C2-Pad2),"via @(210.500,152.250)",10.15
+## hole_to_copper.csv
+46c46
+< npth,"P2 @(120.860,66.680)",,B.Cu,0.1944,pad,GND,P2.A1
+---
+> npth,"P2 @(120.860,66.680)",,B.Cu,0.1944,pad,GND,P2.B12
+180a181,182
+> pth,J6.S,,B.Cu,0.9005,zone,GND,zone GND B.Cu
+> pth,J6.S,,F.Cu,0.9005,zone,GND,zone GND F.Cu
+615c617
+< via,"via /USB_IN_MCU_N @(109.000,148.500)",/USB_IN_MCU_N,B.Cu,0.55,via,/USB_IN_MCU_P,"via @(108.000,148.500)"
+---
+> via,"via /USB_IN_MCU_N @(109.000,148.500)",/USB_IN_MCU_N,B.Cu,0.55,via,/TAC_SWITCH_1,"via @(110.000,148.500)"
+677,678c679,680
+< via,"via Net-(C2-Pad2) @(210.750,152.250)",Net-(C2-Pad2),B.Cu,0.6505,zone,GND,zone GND B.Cu
+< via,"via Net-(C2-Pad2) @(210.750,152.250)",Net-(C2-Pad2),F.Cu,0.6505,zone,GND,zone GND F.Cu
+---
+> via,"via Net-(C2-Pad2) @(210.500,152.250)",Net-(C2-Pad2),B.Cu,0.6505,zone,GND,zone GND B.Cu
+> via,"via Net-(C2-Pad2) @(210.500,152.250)",Net-(C2-Pad2),F.Cu,0.6505,zone,GND,zone GND F.Cu
+## mask_to_track.csv
+55a56
+> B.Cu,0.25,U3.2,GND,Net-(U3-BYPASS)
+## slots.csv
+24c24
+< pth,J6.S,GND,0.4,1.4,3.5
+---
+> pth,J6.S,,0.4,1.4,3.5

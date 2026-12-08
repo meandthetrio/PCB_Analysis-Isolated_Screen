@@ -50,6 +50,9 @@ these are harmless. Everything else ERC/DRC reports is a real finding.
 - `rev5/` holds Trey's files exactly as received (sha256 in `rev5/README.md`);
   never edit them. The Rev5 pcb is geometrically identical to
   `rev5/ManifoldGerbs_V5/`, so for Rev5 the pcb is fab truth too.
+- Exception: `rev5/ManifoldGerbs_V5_2026-12-08/` is Trey's later Gerber-only update
+  (C4 rotated, J6.S off GND; `analysis/rev5/v5_update/`). No KiCad file matches it;
+  it is fab truth for those two spots until his updated pcb/sch arrive.
 - Commit baseline reports, the scripts behind findings, and every cited
   datasheet (SOURCE_OF_TRUTH lesson 3); the scratchpad is not durable.
 - Write scratch output to `kicad_out/` (git-ignored) or the session

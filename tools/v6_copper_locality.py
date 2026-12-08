@@ -8,7 +8,8 @@ is split into pieces. A piece of more than MIN_AREA outside every window fails.
 gerber_geom_diff.py compares flashes, draws and holes but not pour vertices; this
 covers the pour.
 
-Usage: v6_copper_locality.py GERBER_DIR_A GERBER_DIR_B
+Usage: v6_copper_locality.py GERBER_DIR_A GERBER_DIR_B [NAME@x0,y0,x1,y1 ...]
+  windows default to the two shift switches (V6 change 1); give others to check another change
 """
 import os
 import sys
@@ -24,6 +25,8 @@ from gerber_x2 import parse_drill, parse_gerber  # noqa: E402
 WINDOWS = {"TAC_SHIFT_L1": box(94.0, 61.0, 112.0, 73.0), "TAC_SHIFT_R1": box(233.0, 61.0, 251.0, 75.0)}
 MIN_AREA = 1e-4  # mm^2; below this is arc-segmentation noise
 A, B = sys.argv[1:3]
+if len(sys.argv) > 3:
+    WINDOWS = {a.split("@")[0]: box(*map(float, a.split("@")[1].split(","))) for a in sys.argv[3:]}
 P = "WavetableController-"
 allowed = unary_union(list(WINDOWS.values()))
 fail = 0

@@ -1,0 +1,26 @@
+# Pad net changes (X2 %TO.N), V5 -> update
+  F_Cu J6.S   at (210.5, 65.25): GND -> N/C
+  B_Cu C4.1   at (211.725, 153.75): Net-(U3-BYPASS) -> None
+  B_Cu C4.1   at (213.275, 153.75): None -> Net-(U3-BYPASS)
+  B_Cu C4.2   at (211.725, 153.75): None -> GND
+  B_Cu C4.2   at (213.275, 153.75): GND -> None
+  B_Cu J6.S   at (210.5, 65.25): GND -> N/C
+
+# Which copper piece the watched pads sit in (nets ignored when merging)
+  V5     F_Cu J6.S  net GND              piece   7497.68 mm2 = main GND pour; other-net objects in it: 0; gap to GND copper 0.0 mm
+  V5     B_Cu C4.1  net Net-(U3-BYPASS)  piece      2.19 mm2; other-net objects in it: 0; gap to GND copper 0.501 mm
+  V5     B_Cu C4.2  net GND              piece      5.02 mm2; other-net objects in it: 0; gap to GND copper 0.0 mm
+  V5     B_Cu J6.S  net GND              piece  12709.83 mm2 = main GND pour; other-net objects in it: 0; gap to GND copper 0.0 mm
+  update F_Cu J6.S  net N/C              piece      2.33 mm2; other-net objects in it: 0; gap to GND copper 0.5 mm
+  update B_Cu C4.1  net Net-(U3-BYPASS)  piece      2.67 mm2; other-net objects in it: 0; gap to GND copper 0.504 mm
+  update B_Cu C4.2  net GND              piece  12710.04 mm2 = main GND pour; other-net objects in it: 0; gap to GND copper 0.0 mm
+  update B_Cu J6.S  net N/C              piece      2.33 mm2; other-net objects in it: 0; gap to GND copper 0.5 mm
+
+# Tracks of a changed net lying wholly inside one of its pads (leftover stubs), update
+  B_Cu Net-(U3-BYPASS) 0.2 mm track (211.725,157.740)-(211.790,157.805) lies wholly inside pad U3.1: no copper effect
+
+# Silkscreen strokes, order-free
+  F_Silkscreen: 378 -> 378 strokes; only V5 0, only update 0
+  B_Silkscreen: 1089022 -> 1089022 strokes; only V5 18, only update 18
+    only V5: bbox x 214.07-215.69, y 153.12-154.17
+    only update: bbox x 209.26-210.88, y 153.20-154.24

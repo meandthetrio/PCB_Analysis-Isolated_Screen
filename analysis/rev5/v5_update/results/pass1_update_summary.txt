@@ -1,0 +1,149 @@
+# Pass 1 Gerber verification: rev5/ManifoldGerbs_V5_2026-12-08
+objects F.Cu 828, B.Cu 1279; holes 401 (slots 29); outline 165.10 x 101.60 mm, 1 closed edge loops
+
+## G1 conductor draw widths (segments): {0.1: 68, 0.2: 265, 0.3: 623, 0.5: 115}
+## G1b nets carrying 0.10 mm track
+  GND                      B.Cu   16 seg    14.39 mm
+  Net-(U4-VDD)             B.Cu    8 seg    10.15 mm
+  Net-(U4-MICBIAS)         B.Cu    8 seg     6.70 mm
+  Net-(U4-CT)              B.Cu    3 seg     6.44 mm
+  Net-(U4-TH)              B.Cu    9 seg     5.99 mm
+  /USART1_TX               F.Cu    3 seg     5.89 mm
+  /+3V3_A                  B.Cu    3 seg     4.83 mm
+  Net-(U4-CG)              B.Cu    2 seg     4.07 mm
+  Net-(U4-MICOUT)          B.Cu    3 seg     4.00 mm
+  /USB_IN_N                B.Cu    3 seg     3.11 mm
+  Net-(U4-MICIN)           B.Cu    4 seg     2.49 mm
+  Net-(U4-BIAS)            B.Cu    2 seg     2.38 mm
+  Net-(U4-VDD)             F.Cu    1 seg     1.75 mm
+  Net-(U4-MICIN)           F.Cu    1 seg     1.55 mm
+  /USB_IN_MCU_N            B.Cu    2 seg     1.13 mm
+  total 74.87 mm on 13 nets
+
+## G3 round holes by kind and diameter (drill files)
+  npth  0.650 mm x  2  P2 @(120, P2 @(126
+  npth  1.200 mm x 20  J3 @(190, J3 @(195, J3 @(200, J4 @(175, J4 @(180, J4 @(185, J5 @(160, J5 @(165, J5 @(170, 
+  npth  2.000 mm x  1  J1 @(149
+  npth  2.200 mm x  1  REF** @(175
+  pth   0.250 mm x  2  U6
+  pth   0.650 mm x  2  MK1
+  pth   0.800 mm x  4  C23, C24
+  pth   1.000 mm x 34  ENCL1, ENCR1, J8, TAC_SHIFT_L1, TAC_SHIFT_R1
+  pth   1.100 mm x 48  A1, TAC_SWITCH_1, TAC_SWITCH_2
+  pth   1.300 mm x  4  TAC_SHIFT_L1, TAC_SHIFT_R1
+  pth   1.850 mm x  5  SW1
+  via   0.300 mm x249  via
+## G3b slots: 29 (kind, label, net, width, length, L/W)
+   ['npth', 'J1 @(149.900,65.750)', '', 1.5, 2.0, 1.33]
+   ['pth', 'J3.R', 'Net-(J3-PadR)', 0.4, 1.4, 3.5]
+   ['pth', 'J3.S', 'GND', 0.4, 1.4, 3.5]
+   ['pth', 'J3.T', 'Net-(J3-PadT)', 0.4, 1.4, 3.5]
+   ['pth', 'J4.R', 'GND', 0.4, 1.4, 3.5]
+   ['pth', 'J4.S', 'GND', 0.4, 1.4, 3.5]
+   ['pth', 'J4.T', 'AUDIO_IN_L', 0.4, 1.4, 3.5]
+   ['pth', 'J5.R', 'HEADPHONE_OUT_R', 0.4, 1.4, 3.5]
+   ['pth', 'J5.S', 'GND', 0.4, 1.4, 3.5]
+   ['pth', 'J5.T', 'HEADPHONE_OUT_L', 0.4, 1.4, 3.5]
+   ['pth', 'J6.R', '/MIDI_IN_RING', 0.4, 1.4, 3.5]
+   ['pth', 'J6.S', '', 0.4, 1.4, 3.5]
+   ['pth', 'J6.T', '/MIDI_IN_TIP', 0.4, 1.4, 3.5]
+   ['pth', 'P2.S1', 'GND', 0.6, 1.4, 2.33]
+   ['pth', 'P2.S1', 'GND', 0.6, 1.7, 2.83]
+   ['pth', 'P2.S1', 'GND', 0.6, 1.4, 2.33]
+   ['pth', 'P2.S1', 'GND', 0.6, 1.7, 2.83]
+   ['pth', 'J3.RN', '', 0.8, 1.5, 1.87]
+   ['pth', 'J3.TN', '', 0.8, 1.5, 1.87]
+   ['pth', 'J4.RN', '', 0.8, 1.5, 1.87]
+   ['pth', 'J4.TN', '', 0.8, 1.5, 1.87]
+   ['pth', 'J5.RN', '', 0.8, 1.5, 1.88]
+   ['pth', 'J5.TN', '', 0.8, 1.5, 1.88]
+   ['pth', 'J6.RN', '', 0.8, 1.5, 1.87]
+   ['pth', 'J6.TN', '', 0.8, 1.5, 1.87]
+   ['pth', 'ENCL1.MP', '', 1.5, 2.8, 1.87]
+   ['pth', 'ENCL1.MP', '', 1.5, 2.8, 1.87]
+   ['pth', 'ENCR1.MP', '', 1.5, 2.8, 1.87]
+   ['pth', 'ENCR1.MP', '', 1.5, 2.8, 1.87]
+
+## G4 plated annular rings (pad flashes containing the hole, both layers) below 0.25 mm
+   ['U6.9', 'GND', 0.25, 0.25, 'F.Cu', 0.1746]
+   ['MK1.1', 'GND', 0.65, 0.65, 'F.Cu', 0.1749]
+   ['MK1.2', '/MIC_HOT', 0.65, 0.65, 'F.Cu', 0.1749]
+   ['U6.9', 'GND', 0.25, 0.25, 'F.Cu', 0.1754]
+   ['P2.S1', 'GND', 0.6, 1.4, 'F.Cu', 0.1999]
+   ['P2.S1', 'GND', 0.6, 1.7, 'F.Cu', 0.1999]
+   ['P2.S1', 'GND', 0.6, 1.4, 'F.Cu', 0.1999]
+   ['P2.S1', 'GND', 0.6, 1.7, 'F.Cu', 0.1999]
+   ['ENCL1.MP', '', 1.5, 2.8, 'F.Cu', 0.2]
+   ['ENCL1.MP', '', 1.5, 2.8, 'F.Cu', 0.2]
+   ['ENCR1.MP', '', 1.5, 2.8, 'F.Cu', 0.2]
+   ['ENCR1.MP', '', 1.5, 2.8, 'F.Cu', 0.2]
+   ['ENCL1.S1', '/ENCL_CLICK', 1.0, 1.0, 'F.Cu', 0.2499]
+   ['ENCL1.S2', 'GND', 1.0, 1.0, 'F.Cu', 0.2499]
+   ['ENCR1.S1', '/ENCR_CLICK', 1.0, 1.0, 'F.Cu', 0.2499]
+   ['ENCR1.S2', 'GND', 1.0, 1.0, 'F.Cu', 0.2499]
+   PTH holes: 127, min 0.1746; vias: 249, min ring 0.1494
+
+## G5 hole-to-hole: min gap per category (holes within 1 mm)
+   ['via-via', 0.4993, 'via /LED_1_B @(156.713,151.597)', 'via /LED_1_R @(156.758,152.395)']
+   ['pth-pth', 0.75, 'U6.9', 'U6.9']
+   ['npth-pth', 0.805, 'P2.S1', 'P2 @(120.860,66.680)']
+   ['pth-via', 1.1028, 'via /TAC_SHIFT_R @(135.500,132.750)', 'TAC_SWITCH_1.4']
+
+## G6 hole edge to nearest other-net copper (NPTH: any copper), min per (hole kind, copper kind)
+   ['npth', 'P2 @(120.860,66.680)', '', 'B.Cu', 0.1944, 'pad', 'GND', 'P2.B12']
+   ['npth', 'P2 @(120.860,66.680)', '', 'F.Cu', 0.2505, 'zone', 'GND', 'zone GND F.Cu']
+   ['via', 'via /LED_1_R @(156.758,152.395)', '/LED_1_R', 'F.Cu', 0.3496, 'via', '/LED_1_B', 'via @(156.713,151.597)']
+   ['via', 'via /CS_SPI @(131.250,133.850)', '/CS_SPI', 'F.Cu', 0.35, 'track', '/RES_SPI', 'track 0.30mm F.Cu']
+   ['via', 'via /SD_D3 @(101.750,139.500)', '/SD_D3', 'B.Cu', 0.44, 'pad', '/SD_D2', 'P1.1']
+   ['pth', 'U6.9', 'GND', 'B.Cu', 0.5974, 'pad', '/+9V_FLAG', 'U6.3']
+   ['pth', 'A1.40', 'GND', 'F.Cu', 0.649, 'track', '/+3V3_D', 'track 0.30mm F.Cu']
+   ['via', 'via /+3V3_D @(248.750,96.286)', '/+3V3_D', 'F.Cu', 0.6501, 'zone', 'GND', 'zone GND F.Cu']
+   ['pth', 'MK1.2', '/MIC_HOT', 'F.Cu', 0.6754, 'zone', 'GND', 'zone GND F.Cu']
+   ['pth', 'TAC_SWITCH_1.4', '/TAC_SWITCH_1', 'F.Cu', 0.9528, 'via', '/TAC_SHIFT_R', 'via @(135.500,132.750)']
+   ['npth', 'REF** @(175.750,153.500)', '', 'F.Cu', 2.9926, 'track', '/ENCL_CLICK', 'track 0.30mm F.Cu']
+
+## G7 copper to board edge (Edge.Cuts centreline): items < 0.5 mm
+   ['F.Cu', 'pad', '', 'SW1.', 0.4105]
+   ['F.Cu', 'pad', '', 'SW1.', 0.4105]
+   ['B.Cu', 'pad', '', 'SW1.', 0.4105]
+   ['B.Cu', 'pad', '', 'SW1.', 0.4105]
+   ['F.Cu', 'track', '/+3V3_D', 'track 0.30mm F.Cu', 0.451]
+   ['F.Cu', 'track', '/+3V3_D', 'track 0.30mm F.Cu', 0.451]
+   ['F.Cu', 'track', '/+3V3_D', 'track 0.30mm F.Cu', 0.451]
+   copper outside the outline: []
+   min zone-to-edge: ['F.Cu', 'zone', 'GND', 'zone GND F.Cu', 0.5005]
+
+## G8 SMD pad-to-pad gaps, different nets: 84 pairs within 0.5 mm; min 0.15
+   ['B.Cu', 0.15, 'U3.1', 'Net-(U3-BYPASS)', 'U3.2', 'GND']
+   ['B.Cu', 0.15, 'U3.3', 'GND', 'U3.4', 'Net-(U3-IN2-)']
+   ['B.Cu', 0.15, 'U3.5', 'Net-(U3-VO2)', 'U3.6', '/+3V3_A']
+   ['B.Cu', 0.15, 'U3.6', '/+3V3_A', 'U3.7', 'Net-(U3-VO1)']
+   ['B.Cu', 0.15, 'U3.7', 'Net-(U3-VO1)', 'U3.8', 'Net-(U3-IN1-)']
+   ['B.Cu', 0.15, 'U4.1', 'Net-(U4-CT)', 'U4.2', 'Net-(U4-VDD)']
+   ['B.Cu', 0.15, 'U4.2', 'Net-(U4-VDD)', 'U4.3', 'Net-(U4-CG)']
+   ['B.Cu', 0.15, 'U4.3', 'Net-(U4-CG)', 'U4.4', 'GND']
+   ['B.Cu', 0.15, 'U4.4', 'GND', 'U4.5', 'Net-(U4-VDD)']
+   ['B.Cu', 0.15, 'U4.5', 'Net-(U4-VDD)', 'U4.6', 'Net-(U4-MICOUT)']
+   ['B.Cu', 0.15, 'U4.6', 'Net-(U4-MICOUT)', 'U4.7', 'GND']
+   ['B.Cu', 0.15, 'U4.8', 'Net-(U4-MICIN)', 'U4.9', 'GND']
+   ['B.Cu', 0.15, 'U4.9', 'GND', 'U4.10', '/+3V3_A']
+   ['B.Cu', 0.15, 'U4.10', '/+3V3_A', 'U4.11', 'GND']
+   ['B.Cu', 0.15, 'U4.11', 'GND', 'U4.12', 'Net-(U4-BIAS)']
+   ['B.Cu', 0.15, 'U4.12', 'Net-(U4-BIAS)', 'U4.13', 'Net-(U4-MICBIAS)']
+   ['B.Cu', 0.15, 'U4.13', 'Net-(U4-MICBIAS)', 'U4.14', 'Net-(U4-TH)']
+
+## G9 copper-to-copper, different nets, all object kinds: 53 pairs <= 0.2 mm (17 below 0.1995; the rest are at Trey's 0.200 clearance)
+   B.Cu pad-pad      0.1500 mm x17
+   F.Cu track-via    0.2000 mm x5
+   F.Cu track-track  0.2000 mm x6
+   B.Cu pad-pad      0.2000 mm x10
+   B.Cu pad-track    0.2000 mm x10
+   B.Cu track-via    0.2000 mm x3
+   B.Cu track-track  0.2000 mm x2
+   pairs below 0.1995 mm that are not SMD pad-pad: []
+
+## G10 solder mask: expansion (mask - copper)/2 per matched pad flash: {(0.0, 0.0): 111, (0.0,): 414}
+   openings that overlap (web 0): 4; separate openings with web < 0.10 mm: 0
+   min mask-opening-to-other-net-track: ['B.Cu', 0.2, 'P2.A5', 'Net-(P2-CC1)', '/USB_IN_N']
+
+## G11 vias without same-net copper on both layers (KiCad via_dangling): [['via /LED_2_R @(167.750,145.900)', 'connected on: B.Cu'], ['via /LED_2_B @(168.534,145.743)', 'connected on: B.Cu']]

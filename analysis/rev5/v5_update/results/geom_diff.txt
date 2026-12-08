@@ -1,0 +1,31 @@
+F_Cu       flashes A=  389 B=  389 onlyA=   1 onlyB=   1 | draws A=   427 B=   427 onlyA=   0 onlyB=   0 | regions A=12 B=12
+     flash only in A: (210.75, -152.25, 'C', (0.6,))
+     flash only in B: (210.5, -152.25, 'C', (0.6,))
+B_Cu       flashes A=  631 B=  631 onlyA=   3 onlyB=   3 | draws A=   641 B=   644 onlyA=   1 onlyB=   4 | regions A=5 B=4
+     flash only in A: (211.725, -153.75, 'RoundRect', (0.225, -0.225, -0.25, 0.225, -0.25, 0.225, 0.25, -0.225, 0.25, 0.0))
+     flash only in A: (213.275, -153.75, 'RoundRect', (0.225, -0.225, -0.25, 0.225, -0.25, 0.225, 0.25, -0.225, 0.25, 0.0))
+     flash only in A: (210.75, -152.25, 'C', (0.6,))
+     flash only in B: (213.275, -153.75, 'RoundRect', (0.225, 0.225, 0.25, -0.225, 0.25, -0.225, -0.25, 0.225, -0.25, 0.0))
+     flash only in B: (211.725, -153.75, 'RoundRect', (0.225, 0.225, 0.25, -0.225, 0.25, -0.225, -0.25, 0.225, -0.25, 0.0))
+     flash only in B: (210.5, -152.25, 'C', (0.6,))
+     draw only in A: ((211.725, -157.74), (211.725, -153.75), (0.2,))
+     draw only in B: ((212.75, -156.845), (212.75, -155.5), (0.3,))
+     draw only in B: ((211.79, -157.805), (212.75, -156.845), (0.3,))
+     draw only in B: ((213.275, -154.975), (213.275, -153.75), (0.3,))
+F_Mask     flashes A=  162 B=  162 onlyA=   0 onlyB=   0 | draws A=     0 B=     0 onlyA=   0 onlyB=   0 | regions A=0 B=0
+B_Mask     flashes A=  405 B=  405 onlyA=   2 onlyB=   2 | draws A=     0 B=     0 onlyA=   0 onlyB=   0 | regions A=0 B=0
+     flash only in A: (211.725, -153.75, 'RoundRect', (0.225, -0.225, -0.25, 0.225, -0.25, 0.225, 0.25, -0.225, 0.25, 0.0))
+     flash only in A: (213.275, -153.75, 'RoundRect', (0.225, -0.225, -0.25, 0.225, -0.25, 0.225, 0.25, -0.225, 0.25, 0.0))
+     flash only in B: (213.275, -153.75, 'RoundRect', (0.225, 0.225, 0.25, -0.225, 0.25, -0.225, -0.25, 0.225, -0.25, 0.0))
+     flash only in B: (211.725, -153.75, 'RoundRect', (0.225, 0.225, 0.25, -0.225, 0.25, -0.225, -0.25, 0.225, -0.25, 0.0))
+F_Paste    flashes A=   12 B=   12 onlyA=   0 onlyB=   0 | draws A=     0 B=     0 onlyA=   0 onlyB=   0 | regions A=0 B=0
+B_Paste    flashes A=  266 B=  266 onlyA=   2 onlyB=   2 | draws A=     0 B=     0 onlyA=   0 onlyB=   0 | regions A=0 B=0
+     flash only in A: (211.725, -153.75, 'RoundRect', (0.225, -0.225, -0.25, 0.225, -0.25, 0.225, 0.25, -0.225, 0.25, 0.0))
+     flash only in A: (213.275, -153.75, 'RoundRect', (0.225, -0.225, -0.25, 0.225, -0.25, 0.225, 0.25, -0.225, 0.25, 0.0))
+     flash only in B: (213.275, -153.75, 'RoundRect', (0.225, 0.225, 0.25, -0.225, 0.25, -0.225, -0.25, 0.225, -0.25, 0.0))
+     flash only in B: (211.725, -153.75, 'RoundRect', (0.225, 0.225, 0.25, -0.225, 0.25, -0.225, -0.25, 0.225, -0.25, 0.0))
+Edge_Cuts  flashes A=    0 B=    0 onlyA=   0 onlyB=   0 | draws A=   132 B=   132 onlyA=   0 onlyB=   0 | regions A=0 B=0
+PTH   holes A=348 B=348 onlyA=1 onlyB=1 slots A=28 B=28
+     hole only in A: (210.75, -152.25, 0.3)
+     hole only in B: (210.5, -152.25, 0.3)
+NPTH  holes A=24 B=24 onlyA=0 onlyB=0 slots A=1 B=1

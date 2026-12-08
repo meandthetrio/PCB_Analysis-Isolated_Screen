@@ -1,0 +1,45 @@
+## rev5/ManifoldGerbs_V5
+F_Cu  Net-(C2-Pad2)  track (207.500,152.250)-(210.750,152.250) nearest other-net copper  0.500 mm: GND pour
+F_Cu  N/C            pad J6.R (205.50,70.25)          nearest other-net copper  0.500 mm: GND pour
+F_Cu  N/C            pad J6.RN (208.00,70.25)         nearest other-net copper  0.500 mm: GND pour
+F_Cu  N/C            pad J6.S (210.50,65.25)          nearest other-net copper 99.000 mm: 
+F_Cu  N/C            pad J6.T (215.50,70.25)          nearest other-net copper  0.500 mm: GND pour
+F_Cu  N/C            pad J6.TN (213.00,70.25)         nearest other-net copper  0.500 mm: GND pour
+B_Cu  Net-(U3-BYPASS) pad C4.1 (211.72,153.75)         nearest other-net copper  0.501 mm: GND pour
+B_Cu  Net-(U3-BYPASS) pad C4.2 (213.28,153.75)         nearest other-net copper  0.550 mm: AUDIO_OUT_L pad C2.1
+B_Cu  Net-(U3-BYPASS) track (211.725,153.750)-(211.725,157.740) nearest other-net copper  0.365 mm: GND pad U3.2
+B_Cu  Net-(U3-BYPASS) track (211.725,157.740)-(211.790,157.805) nearest other-net copper  0.300 mm: GND pad U3.2
+B_Cu  Net-(C2-Pad2)  pad C2.1 (213.27,152.25)         nearest other-net copper  0.501 mm: GND pour
+B_Cu  Net-(C2-Pad2)  pad C2.2 (211.72,152.25)         nearest other-net copper  0.501 mm: GND pour
+B_Cu  Net-(C2-Pad2)  track (210.750,152.250)-(211.725,152.250) nearest other-net copper  0.681 mm: GND pour
+B_Cu  N/C            pad J6.R (205.50,70.25)          nearest other-net copper  0.500 mm: Net-(J3-PadR) track
+B_Cu  N/C            pad J6.RN (208.00,70.25)         nearest other-net copper  0.500 mm: GND pour
+B_Cu  N/C            pad J6.S (210.50,65.25)          nearest other-net copper  0.750 mm: HEADPHONE_OUT_R track
+B_Cu  N/C            pad J6.T (215.50,70.25)          nearest other-net copper  0.500 mm: GND pour
+B_Cu  N/C            pad J6.TN (213.00,70.25)         nearest other-net copper  0.500 mm: GND pour
+smallest gap: 0.300 mm (net class Default clearance 0.2; JLCPCB 2-layer min 0.1)
+
+## rev5/ManifoldGerbs_V5_2026-12-08
+F_Cu  Net-(C2-Pad2)  track (207.500,152.250)-(210.750,152.250) nearest other-net copper  0.500 mm: GND pour
+F_Cu  N/C            pad J6.R (205.50,70.25)          nearest other-net copper  0.500 mm: GND pour
+F_Cu  N/C            pad J6.RN (208.00,70.25)         nearest other-net copper  0.500 mm: GND pour
+F_Cu  N/C            pad J6.S (210.50,65.25)          nearest other-net copper  0.500 mm: GND pour
+F_Cu  N/C            pad J6.T (215.50,70.25)          nearest other-net copper  0.500 mm: GND pour
+F_Cu  N/C            pad J6.TN (213.00,70.25)         nearest other-net copper  0.500 mm: GND pour
+B_Cu  Net-(U3-BYPASS) pad C4.1 (213.27,153.75)         nearest other-net copper  0.504 mm: GND pour
+B_Cu  Net-(U3-BYPASS) pad C4.2 (211.72,153.75)         nearest other-net copper  0.550 mm: Net-(C2-Pad2) pad C2.2
+B_Cu  Net-(U3-BYPASS) track (212.750,156.845)-(212.750,155.500) nearest other-net copper  0.417 mm: AUDIO_OUT_R pad C3.1
+B_Cu  Net-(U3-BYPASS) track (211.790,157.805)-(212.750,156.845) nearest other-net copper  0.250 mm: GND pad U3.2
+B_Cu  Net-(U3-BYPASS) track (213.275,154.975)-(213.275,153.750) nearest other-net copper  0.500 mm: GND pour
+B_Cu  Net-(U3-BYPASS) track (212.750,155.500)-(213.275,154.975) nearest other-net copper  0.500 mm: GND pour
+B_Cu  Net-(U3-BYPASS) track (211.725,157.740)-(211.790,157.805) nearest other-net copper  0.300 mm: GND pad U3.2
+B_Cu  Net-(C2-Pad2)  pad C2.1 (213.27,152.25)         nearest other-net copper  0.501 mm: GND pour
+B_Cu  Net-(C2-Pad2)  pad C2.2 (211.72,152.25)         nearest other-net copper  0.501 mm: GND pour
+B_Cu  Net-(C2-Pad2)  track (210.750,152.250)-(211.725,152.250) nearest other-net copper  0.619 mm: GND pour
+B_Cu  N/C            pad J6.R (205.50,70.25)          nearest other-net copper  0.500 mm: Net-(J3-PadR) track
+B_Cu  N/C            pad J6.RN (208.00,70.25)         nearest other-net copper  0.500 mm: GND pour
+B_Cu  N/C            pad J6.S (210.50,65.25)          nearest other-net copper  0.500 mm: GND pour
+B_Cu  N/C            pad J6.T (215.50,70.25)          nearest other-net copper  0.500 mm: GND pour
+B_Cu  N/C            pad J6.TN (213.00,70.25)         nearest other-net copper  0.500 mm: GND pour
+smallest gap: 0.250 mm (net class Default clearance 0.2; JLCPCB 2-layer min 0.1)
+

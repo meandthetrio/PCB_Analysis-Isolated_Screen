@@ -21,6 +21,11 @@ sleeve (R5-028), and the jack and encoder slots (R5-013/014). Neither is the res
 its V6 change list. Trey's own KiCad project also needs each change, or he can take
 these files. The board silkscreen still says "v5.0".
 
+**Built on the 2026-12-04 Rev5 pcb.** Trey's 2026-12-08 Gerbers
+(`rev5/ManifoldGerbs_V5_2026-12-08/`) fix C4 (R5-003) and the MIDI sleeve (R5-028), but
+he sent no KiCad files, so those two fixes are **not** in v6. When his updated
+`.kicad_pcb`/`.kicad_sch` arrive, add them to `rev5/` as a new input and rebuild v6 on them.
+
 | File | sha256 | from |
 |---|---|---|
 | `WavetableController.kicad_pro` | b2ede00d1a71af01f98730569b473ae917ea50fc9d2a78021a8f1b9353a087e2 | `rev5/` unchanged |

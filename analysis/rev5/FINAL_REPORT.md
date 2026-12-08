@@ -23,6 +23,8 @@ V5 also fixes most of what the rev-1 review found (list below).
 2. **The MIDI IN sleeve is tied to ground** (on every build so far): lift it.
 3. **The jack and encoder slots break JLCPCB's slot rules**: enlarging the slots fixes them.
 
+**Update 2026-12-08:** Trey's new Gerbers (`rev5/ManifoldGerbs_V5_2026-12-08/`, Gerbers only) fix items 1 and 2, and change nothing else. This was checked from the Gerbers (`v5_update/`). Item 3 is still open. His KiCad files for this update haven't been received, so the 2026-12-04 pcb and schematic in `rev5/` no longer match the latest fab files, and neither does `v6/`.
+
 **The adapter voltage, plainly** (R5-021, item 8):
 - **As the LEDs are actually run (about 1/4 brightness when on, user), the LED resistors are well inside their rating at 9 V and at 12 V:** at most 24 mW at 9 V and 50 mW at 12 V, against 100 mW.
 - **Only full brightness held on for a long stretch would go over,** from about 9.8 V at the plug, and no mode does that (user). Brief full-brightness flashes are fine.
@@ -37,10 +39,12 @@ Everything else is margin, robustness or tidiness (Tiers 2–4), and the V6 chan
 **1. C4, the headphone amp's midrail capacitor, has no ground on V5.** (R5-003; new in V5, grounded on V4.1)
 C4.2 sits on a 4.6 mm² island of the B.Cu GND pour, boxed in by the reworked AUDIO_OUT_L/R tracks. It is KiCad DRC's one unconnected item. TI: BYPASS needs 0.1–1 µF to ground; it sets the start-up rate that keeps the turn-on pop inaudible and keeps supply noise off the outputs (SLOS314B p2, p15). Expect a pop at power-on and more /+3V3_A noise on the headphones.
 *Fix:* a GND via inside the island (a 0.6 mm via fits at (212.83, 155.36), over the F.Cu GND pour), or reroute AUDIO_OUT_L/R so the pour reaches C4.2. DRC should then report 0 unconnected items.
+*Status 2026-12-08: fixed in Trey's Gerbers.* C4 is rotated 180° in place so C4.2 faces the pour, BYPASS is rerouted at 0.3 mm, and one C2-net via moved 0.25 mm. C4.2 is on the main GND pour, and connectivity from the Gerbers shows 0 opens and 0 shorts. Checked from the Gerbers only.
 
 **2. The MIDI IN jack's sleeve is tied to ground.** (R5-028; also on V4.1 and rev-1)
 J6.S (DIN pin 2 and the cable shield) is on GND. MIDI CA-033 p3: "Do not connect any pins of the MIDI IN jack directly to ground". Joining the sender's ground to this board's ground through the shield defeats the opto-isolator and makes a ground loop when both devices are grounded. No hum has been reported on V4.1 (Q-R5-9a). That means no grounded sender so far, not compliance.
 *Fix:* no DC path from J6.S to GND; 100 nF from J6.S to GND is optional (CA-033 p3; Seed3 p35 Fig. 7.3). There is room: J6.S is 3.57 mm from other copper on F.
+*Status 2026-12-08: fixed in Trey's Gerbers.* J6.S has no net and keeps 0.5 mm from GND copper on both layers; the optional 100 nF wasn't added. **Fix it in the schematic too.** The pad's net reads `N/C`, which in these files means a net cleared in the PCB editor; an unconnected schematic pin would read `unconnected-(…)`. If the schematic still ties the sleeve to GND, the next "Update PCB from Schematic" puts it back.
 
 **3. The jack and encoder slots are below JLCPCB's slot rules.** (R5-013 VIOLATION, R5-014 marginal; also on V4.1 and rev-1)
 - **Too narrow.** J3–J6 tip/ring/sleeve slots are 0.40 × 1.40 mm; JLCPCB's 2-layer minimum plated slot is 0.5 mm wide.
@@ -252,10 +256,10 @@ The MAX9814 datasheet came from a mirror (analog.com refused automated fetches).
 
 ## V6 change list (by where the change is made)
 
-`v6/` holds Rev5 with the changes made so far, built by `tools/v6_build.sh` and checked by `tools/v6_verify.sh` (see `v6/README.md`). Done so far: the shift buttons moved 5 mm outward (user request, not a finding). None of the items below is in it yet.
+`v6/` is built on the 2026-12-04 pcb, so it does not have Trey's 2026-12-08 C4 and J6.S fixes (Gerbers only). Rebuild it on his updated KiCad files when they arrive. It holds Rev5 with the changes made so far, built by `tools/v6_build.sh` and checked by `tools/v6_verify.sh` (see `v6/README.md`). Done so far: the shift buttons moved 5 mm outward (user request, not a finding). None of the items below is in it yet.
 
 **Schematic**
-- [ ] J6.S off GND, optional 100 nF to GND (R5-028)
+- [x] J6.S off GND, optional 100 nF to GND (R5-028): in Trey's 2026-12-08 Gerbers. Still needs doing in the schematic (see Tier 1 item 2)
 - [ ] LED1/LED2 → Würth 150505M173300 with its pin names (R5-019)
 - [ ] P2 on the 16-pin USB2.0 symbol; MPN/LCSC fields on P2 and J1 (R5-008a, R5-024)
 - [ ] MountingHole symbol for `REF**` (R5-008b)
@@ -275,7 +279,7 @@ The MAX9814 datasheet came from a mirror (analog.com refused automated fetches).
 - [ ] MK1 pad ≥ 1.01 mm, 1.15 mm for the recommended ring, clearance permitting (R5-016); P2 peg clearance (R5-017)
 
 **Layout**
-- [ ] GND via in C4's island; DRC 0 unconnected (R5-003)
+- [x] GND via in C4's island; DRC 0 unconnected (R5-003): done another way in Trey's 2026-12-08 Gerbers (C4 rotated); confirm DRC 0 unconnected in his pcb
 - [ ] U6:
   - C25 at VIN/PGND;
   - GND pins at the exposed pad;

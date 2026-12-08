@@ -1,0 +1,34 @@
+# pass3_gerber.py summary, V5 -> update (intent: X2 pad nets, then the Rev5 schematic)
+1,3c1,3
+< # Pass 3 method B: rev5/ManifoldGerbs_V5
+< objects: F.Cu 828, B.Cu 1277; plated holes 376
+< copper islands: F.Cu 205, B.Cu 270
+---
+> # Pass 3 method B: rev5/ManifoldGerbs_V5_2026-12-08
+> objects: F.Cu 828, B.Cu 1279; plated holes 376
+> copper islands: F.Cu 206, B.Cu 270
+6,8c6
+< ## Intent = x2: 100 nets with pins; opens 1, shorts 0
+<     OPEN GND: piece with 85 pads: A1.20 A1.40 C1.2 C10.1 C13.1 C14.2 C15.2 C16.2 C17.2 C18.2 ...
+<     OPEN GND: piece with 1 pads: C4.2
+---
+> ## Intent = x2: 100 nets with pins; opens 0, shorts 0
+12,13c10,11
+<     OPEN GND: piece with 1 pads: C4.2
+< ## Pad net attribute vs schematic: 23 differences
+---
+>     OPEN GND: piece with 1 pads: J6.S
+> ## Pad net attribute vs schematic: 24 differences
+23a22
+>     ('J6.S', 'N/C', 'GND')
+38c37
+< ## Pads with no net (N/C): 15: ENCL1.MP ENCR1.MP J1.3 J3.RN J3.TN J4.RN J4.TN J5.RN J5.TN J6.RN J6.TN SW1. SW1.3 TAC_SHIFT_L1. TAC_SHIFT_R1.; any sharing copper with a net: []
+---
+> ## Pads with no net (N/C): 16: ENCL1.MP ENCR1.MP J1.3 J3.RN J3.TN J4.RN J4.TN J5.RN J5.TN J6.RN J6.S J6.TN SW1. SW1.3 TAC_SHIFT_L1. TAC_SHIFT_R1.; any sharing copper with a net: []
+42,44c41,42
+< ## GND copper falls into 2 piece(s)
+<     piece 1: 85 pads; pour regions 16 (22152.28 mm2); bbox 90.08, 61.60, 254.18, 162.20
+<     piece 117: 1 pads: C4.2; pour regions 1 (4.60 mm2); bbox 212.33, 152.85, 215.80, 157.11
+---
+> ## GND copper falls into 1 piece(s)
+>     piece 2: 85 pads; pour regions 16 (22152.02 mm2); bbox 90.08, 61.60, 254.18, 162.20

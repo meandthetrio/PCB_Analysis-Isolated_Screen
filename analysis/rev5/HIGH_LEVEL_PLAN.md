@@ -105,3 +105,8 @@ Governed by `../SOURCE_OF_TRUTH.md` (§8 for Rev5). Same pass structure as the r
 **Status: change 1 done** → `v6/README.md`; build `tools/v6_build.sh`, checks `tools/v6_verify.sh` (results in `analysis/v6/results/`)
 - [x] Change 1: TAC_SHIFT_L1/R1 5 mm outward (user request), two F.Cu stubs rerouted. Gerbers differ from V5 only at the two switches (pour included); DRC, schematic parity and Gerber-only connectivity as V5; smallest gap to other-net copper 0.425 mm (as V5)
 - [ ] The FINAL_REPORT V6 change list (Tier 1 first): not started
+
+## Trey's 2026-12-08 Gerber-only update
+**Status: checked (2026-12-08)** → `v5_update/` (`run_v5_update.sh`, method B only: no KiCad files came with it)
+- [x] Differs from V5 only at C4/U3 and J6.S (copper, pour, mask, paste, drill, silk); R5-003 and R5-028 fixed in the fab files; 0 opens and 0 shorts vs X2 nets; no new Pass 1 fab-limit items
+- [ ] Get Trey's matching `.kicad_pcb`/`.kicad_sch` (J6.S reads `N/C`, so the schematic likely still ties it to GND); then rebuild `v6/` on them
